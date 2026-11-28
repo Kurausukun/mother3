@@ -57,7 +57,7 @@ _08030BDC:
 	add r0, sp, #4
 	adds r1, r4, #0
 	add r2, sp, #0xc
-	bl sub_080357D0
+	bl isObjInCameraRect
 _08030BE8:
 	lsls r0, r0, #0x10
 	mov sb, r4

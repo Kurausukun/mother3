@@ -86,7 +86,7 @@ _0803567A:
 	adds r2, #0x14
 	adds r0, r5, #0
 	mov r1, sp
-	bl sub_080357D0
+	bl isObjInCameraRect
 	b _080357C2
 _080356A8:
 	movs r0, #2
@@ -106,7 +106,7 @@ _080356A8:
 	adds r2, #0x14
 	adds r0, r5, #0
 	mov r1, sp
-	bl sub_080357D0
+	bl isObjInCameraRect
 	b _080357C2
 _080356D0:
 	ldrh r1, [r4, #0x14]
@@ -120,7 +120,7 @@ _080356D0:
 	strh r0, [r2, #2]
 	adds r0, r5, #0
 	mov r1, sp
-	bl sub_080357D0
+	bl isObjInCameraRect
 	lsls r0, r0, #0x10
 	cmp r0, #0
 	beq _0803577E
@@ -155,7 +155,7 @@ _08035706:
 	strh r0, [r2, #2]
 	adds r0, r5, #0
 	mov r1, sp
-	bl sub_080357D0
+	bl isObjInCameraRect
 	b _080357C2
 _08035732:
 	movs r1, #2
@@ -174,7 +174,7 @@ _08035732:
 	strh r0, [r2, #2]
 	adds r0, r5, #0
 	mov r1, sp
-	bl sub_080357D0
+	bl isObjInCameraRect
 	b _080357C2
 _08035758:
 	movs r1, #2
@@ -193,7 +193,7 @@ _08035758:
 	strh r0, [r2, #2]
 	adds r0, r5, #0
 	mov r1, sp
-	bl sub_080357D0
+	bl isObjInCameraRect
 	b _080357C2
 _0803577E:
 	ldr r0, [r4, #0x3c]
@@ -219,7 +219,7 @@ _08035794:
 	adds r2, #0x14
 	adds r0, r5, #0
 	mov r1, sp
-	bl sub_080357D0
+	bl isObjInCameraRect
 	b _080357C2
 	.align 2, 0
 _080357B0: .4byte gGame

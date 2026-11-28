@@ -1242,7 +1242,22 @@ extern "C" ASM_FUNC("asm/non_matching/code_08021920/sub_080354CC.inc", void sub_
 extern "C" ASM_FUNC("asm/non_matching/code_08021920/sub_080355AC.inc", void sub_080355AC());
 extern "C" ASM_FUNC("asm/non_matching/code_08021920/sub_080355CC.inc", void sub_080355CC());
 extern "C" ASM_FUNC("asm/non_matching/code_08021920/sub_08035600.inc", void sub_08035600());
-extern "C" ASM_FUNC("asm/non_matching/code_08021920/sub_080357D0.inc", void sub_080357D0());
+
+extern "C" s32 isObjInCameraRect(Rectangle* camera, Vector2i* obj_pos, Vector2u* obj_size) {
+    u16 obj_width;
+
+    if ((camera->pos.x) > (obj_pos->x + (obj_width = obj_size->x >> 1)))
+        return 0;
+    if ((camera->pos.x + camera->size.x) < (obj_pos->x - obj_width))
+        return 0;
+    if ((camera->pos.y) > (obj_pos->y))
+        return 0;
+    if ((camera->pos.y + camera->size.y) < (obj_pos->y - obj_size->y))
+        return 0;
+    
+    return 1;
+}
+
 extern "C" ASM_FUNC("asm/non_matching/code_08021920/sub_08035820.inc", void sub_08035820());
 extern "C" ASM_FUNC("asm/non_matching/code_08021920/sub_08035940.inc", void sub_08035940());
 extern "C" ASM_FUNC("asm/non_matching/code_08021920/sub_080359DC.inc", void sub_080359DC());
