@@ -18,6 +18,6 @@ sub_080307DC:
 	bx r0
 	.align 2, 0
 _08030804: .4byte gSomeBlend
-_08030808: .4byte gUnknown_02001004
+_08030808: .4byte gCameraPos
 _0803080C: .4byte gUnknown_0200DEBC
 	.syntax divided

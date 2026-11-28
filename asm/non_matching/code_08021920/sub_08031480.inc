@@ -121,7 +121,7 @@ _0803154A:
 	bl getMapLayerWidthInPixels
 	b _08031584
 	.align 2, 0
-_0803156C: .4byte gUnknown_02001004
+_0803156C: .4byte gCameraPos
 _08031570: .4byte 0x0000FFFF
 _08031574: .4byte gGame
 _08031578: .4byte gUnknown_080C2112

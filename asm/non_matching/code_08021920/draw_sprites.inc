@@ -73,7 +73,7 @@ _080307BA:
 	pop {r0}
 	bx r0
 	.align 2, 0
-_080307C0: .4byte gUnknown_02001004
+_080307C0: .4byte gCameraPos
 _080307C4: .4byte gGame
 _080307C8: .4byte 0x000082B6
 _080307CC: .4byte 0x00007C18

@@ -17,7 +17,7 @@
 . = 0x00000FFC; gObjectContinue = .;
 . = 0x00001000; gUnknown_02001000 = .;
 . = 0x00001002; gUnknown_02001002 = .;
-. = 0x00001004; gUnknown_02001004 = .;
+. = 0x00001004; gCameraPos = .;
 . = 0x00001008; gUnknown_02001008 = .;
 . = 0x0000100C; gUnknown_0200100C = .;
 . = 0x00001010; gUnknown_02001010 = .;

@@ -85,7 +85,7 @@ _080309A0:
 	strb r1, [r0]
 	b _080309F8
 	.align 2, 0
-_080309D8: .4byte gUnknown_02001004
+_080309D8: .4byte gCameraPos
 _080309DC: .4byte 0xFFFF0000
 _080309E0:
 	adds r2, r4, #0
