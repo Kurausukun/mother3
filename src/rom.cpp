@@ -2533,8 +2533,8 @@ extern "C" void sub_0801A530(Vector2u* pos) {
 }
 
 extern "C" void sub_0801A548(u16 layer, Vector2u* pos) {
-    pos->x = gGame.mapBgLayerStates[layer]._4 >> 4;
-    pos->y = gGame.mapBgLayerStates[layer]._6 >> 4;
+    pos->x = gGame.mapBgLayerStates[layer]._4.x >> 4;
+    pos->y = gGame.mapBgLayerStates[layer]._4.y >> 4;
 }
 
 extern "C" void sub_0801A57C(Vector2u* pos) {
