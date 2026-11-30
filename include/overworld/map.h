@@ -87,8 +87,7 @@ typedef struct DoorDestinationInfo {
 
 typedef struct BgLayerState {
     Vector2u _0;
-    s16 _4;
-    s16 _6;
+    Vector2i _4;
     u16 _8;
     u16 _a;
     u16 _c;
