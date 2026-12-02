@@ -371,8 +371,8 @@ public:
     void sub_080710BC(ComboRoot* other);
 };
 
-extern ClockData callback_sub_080710B0;
-extern ClockData callback_sub_08072518;
+extern const ClockData callback_sub_080710B0;
+extern const ClockData callback_sub_08072518;
 
 ComboRoot::ComboRoot(u32 flag1, u32 flag2, u32 flag3, u32 flag4)
     : Combo(0, flag1, flag2, flag3, flag4) {
@@ -471,27 +471,27 @@ KeyFocusManager::KeyFocusManager() {
     KeyPad* keypad = KeyPadManager::get();
     keypad->set_20(0x1E);
     keypad->set_22(6);
-    ClockData c;
-    listen(keypad, UpKeyPress(), c = callback_sub_08072518);
-    listen(keypad, UpKeyLongPress(), c);
-    listen(keypad, DownKeyPress(), c);
-    listen(keypad, DownKeyLongPress(), c);
-    listen(keypad, LeftKeyPress(), c);
-    listen(keypad, LeftKeyLongPress(), c);
-    listen(keypad, RightKeyPress(), c);
-    listen(keypad, RightKeyLongPress(), c);
-    listen(keypad, AKeyPress(), c);
-    listen(keypad, AKeyLongPress(), c);
-    listen(keypad, BKeyPress(), c);
-    listen(keypad, BKeyLongPress(), c);
-    listen(keypad, LKeyPress(), c);
-    listen(keypad, LKeyLongPress(), c);
-    listen(keypad, RKeyPress(), c);
-    listen(keypad, RKeyLongPress(), c);
-    listen(keypad, StartKeyPress(), c);
-    listen(keypad, StartKeyLongPress(), c);
-    listen(keypad, SelectKeyPress(), c);
-    listen(keypad, SelectKeyLongPress(), c);
+
+    listen(keypad, UpKeyPress(), callback_sub_08072518);
+    listen(keypad, UpKeyLongPress(), callback_sub_08072518);
+    listen(keypad, DownKeyPress(), callback_sub_08072518);
+    listen(keypad, DownKeyLongPress(), callback_sub_08072518);
+    listen(keypad, LeftKeyPress(), callback_sub_08072518);
+    listen(keypad, LeftKeyLongPress(), callback_sub_08072518);
+    listen(keypad, RightKeyPress(), callback_sub_08072518);
+    listen(keypad, RightKeyLongPress(), callback_sub_08072518);
+    listen(keypad, AKeyPress(), callback_sub_08072518);
+    listen(keypad, AKeyLongPress(), callback_sub_08072518);
+    listen(keypad, BKeyPress(), callback_sub_08072518);
+    listen(keypad, BKeyLongPress(), callback_sub_08072518);
+    listen(keypad, LKeyPress(), callback_sub_08072518);
+    listen(keypad, LKeyLongPress(), callback_sub_08072518);
+    listen(keypad, RKeyPress(), callback_sub_08072518);
+    listen(keypad, RKeyLongPress(), callback_sub_08072518);
+    listen(keypad, StartKeyPress(), callback_sub_08072518);
+    listen(keypad, StartKeyLongPress(), callback_sub_08072518);
+    listen(keypad, SelectKeyPress(), callback_sub_08072518);
+    listen(keypad, SelectKeyLongPress(), callback_sub_08072518);
 }
 
 KeyFocusManager::~KeyFocusManager() {}
