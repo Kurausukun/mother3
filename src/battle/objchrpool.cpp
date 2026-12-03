@@ -51,7 +51,7 @@ u16 ObjChrPool::acquire(u32 key) {
         return mPools[pool][index].value;
     }
     
-    return 255;
+    return 0xFFFF;
 }
 
 s32 ObjChrPool::find(u32 key) {
