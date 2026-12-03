@@ -1,16 +1,12 @@
 #include "battle/objengine.h"
 #include "battle/clock.h"
+#include "battle/gengine.h"
 #include "global.h"
+#include "gba/io_reg.h"
 
 extern ClockData callback_sub_0806C1D8;
 extern ClockData callback_sub_0806C3DC;
 
-// genengine
-extern "C" void* makeInstance__14GEngineManager();
-extern "C" void* get__14GEngineManager();
-extern "C" void destroy__14GEngineManager();
-extern "C" void sub_0806AFA4(void*, int);
-extern "C" void sub_0806AF58(void*, int);
 
 // objchrpool
 extern "C" void makeInstance__17ObjChrPoolManager();
@@ -38,9 +34,9 @@ ObjEngine::ObjEngine() {
     _944 = 0;
     _b4c = 0;
 
-    void* temp_r0_3 = makeInstance__14GEngineManager();
-    sub_0806AFA4(temp_r0_3, 0xEF9F);
-    sub_0806AF58(temp_r0_3, 0x1040);
+    GEngine* gengine = GEngineManager::makeInstance();
+    gengine->andDispCnt(~(DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_HOFF));
+    gengine->orDispCnt(DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
 
     listen(ClockManager::get(), SysClock(), callback_sub_0806C1D8);
     listen(ClockManager::get(), PostSysClock(), callback_sub_0806C3DC);
@@ -55,8 +51,8 @@ extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806BE68.inc", void __9ObjEn
 ObjEngine::~ObjEngine() {
     destroy__17ObjPltPoolManager();
     destroy__17ObjChrPoolManager();
-    sub_0806AFA4(get__14GEngineManager(), 0xEF9F);
-    destroy__14GEngineManager();
+    GEngineManager::get()->andDispCnt(~(DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_HOFF));
+    GEngineManager::destroy();
 
     UnkBar* temp = &this->_938;
     delete[] temp->_940;
