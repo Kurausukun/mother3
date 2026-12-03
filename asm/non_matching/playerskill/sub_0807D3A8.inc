@@ -10,7 +10,7 @@ sub_0807D3A8:
 	adds r5, r0, #0
 	adds r0, r6, #0
 	adds r1, r5, #0
-	bl sub_0806C9A0__10ObjPltPooli
+	bl acquire__10ObjPltPooli
 	lsls r0, r0, #0x10
 	lsrs r4, r0, #0x10
 	ldr r0, _0807D3F0
@@ -25,7 +25,7 @@ sub_0807D3A8:
 	adds r0, r6, #0
 	adds r1, r4, #0
 	adds r2, r5, #0
-	bl sub_0806C898
+	bl add__10ObjPltPooliUi
 _0807D3E8:
 	adds r0, r4, #0
 	pop {r4, r5, r6}

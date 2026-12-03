@@ -47,6 +47,14 @@ struct Vector {
         }
     }
 
+    static void copyBackward(T* src, T* dest, s32 size) {
+        src += size - 1;
+        dest += size - 1;
+        for (int i = 0; i < size; i++) {
+            *dest-- = *src--;
+        }
+    }
+
     void clear() { mSize = 0; }
 
     bool remove(const T& value) {
@@ -91,6 +99,22 @@ struct Vector {
         }
 
         mStorage[mSize++] = data;
+    }
+
+    void insert(s32 index, const T& data) {
+        s32 new_size = mSize + 1;
+        if (mCapacity < new_size) {
+            new_size = max(4, new_size * 2);
+            T* dest = new T[new_size];
+            copy(mStorage, dest, mSize);
+            delete[] mStorage;
+            mCapacity = new_size;
+            mStorage = dest;
+        }
+
+        copyBackward(&mStorage[index], &mStorage[index + 1], mSize - index);
+        mStorage[index] = data;
+        mSize++;
     }
 
     void popFront() {

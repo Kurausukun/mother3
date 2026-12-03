@@ -1,16 +1,82 @@
-// Auto-generated source file
-#include "global.h"
+#include "battle/objpool.h"
+#include "battle/clock.h"
 
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C420.inc", void sub_0806C420());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C428.inc", void makeInstance__17ObjChrPoolManager());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C458.inc", void sub_0806C458());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C464.inc", void destroy__17ObjChrPoolManager());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C4A0.inc", void getRTTI__10ObjChrPool());  // ObjChrPool::getRTTI()
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C4AC.inc", void __10ObjChrPool());         // ObjChrPool::ObjChrPool()
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C51C.inc", void sub_0806C51C());           // _._10ObjChrPool aka ObjChrPool::~ObjChrPool()
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C55C.inc", void sub_0806C55C());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C634.inc", void sub_0806C634());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C680.inc", void sub_0806C680());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C6C4.inc", void sub_0806C6C4());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C738.inc", void sub_0806C738());
-extern "C" ASM_FUNC("asm/non_matching/objchrpool/sub_0806C750.inc", void _GLOBAL_I_ObjChrPoolManager());
+MANAGER_IMPL(ObjChrPool)
+
+ObjChrPool::ObjChrPool() {
+    listen(ClockManager::get(), SysClock(), callback_clear__10ObjChrPool);
+}
+
+ObjChrPool::~ObjChrPool() {}
+
+void ObjChrPool::add(s32 value, u32 key) {
+    s32 index = lowerBound(key);
+
+    PoolElement element;
+    element.refCount = 1;
+    element.value = value;
+    element.key = key;
+
+    mPools[filterKey(key)].insert(index, element);
+}
+
+s32 ObjChrPool::lowerBound(u32 key) {
+    u32 pool = filterKey(key);
+    s32 count = mPools[pool].size();
+    
+    if (count <= 0)
+        return count;
+
+    s32 left = 0;
+    s32 right = count;
+    
+    while (left < right) {
+        s32 mid = (left + right) / 2;
+        
+        if (mPools[pool][mid].key < key)
+            left = mid + 1;
+        else
+            right = mid;
+    }
+    
+    return left;
+}
+
+u16 ObjChrPool::acquire(u32 key) {
+    u32 pool = filterKey(key);
+    s32 index = find(key);
+
+    if (index < mPools[pool].size()) {
+        mPools[pool][index].refCount++;
+        return mPools[pool][index].value;
+    }
+    
+    return 255;
+}
+
+s32 ObjChrPool::find(u32 key) {
+    u32 pool = filterKey(key);
+    s32 count = mPools[pool].size();
+    
+    if (count <= 0)
+        return count;
+
+    s32 left = 0;
+    s32 right = count - 1;
+    
+    while (left < right) {
+        s32 mid = (left + right) / 2;
+        
+        if (mPools[pool][mid].key < key)
+            left = mid + 1;
+        else
+            right = mid;
+    }
+    
+    return mPools[pool][left].key == key ? left : count;
+}
+
+void ObjChrPool::clear() {
+    for (int pool = 0; pool < 4; pool++)
+        mPools[pool].clear();
+}
