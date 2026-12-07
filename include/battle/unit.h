@@ -201,8 +201,6 @@ struct UnitJoin : UnitMove {
     inline virtual ~UnitJoin();
 
     virtual void* getRTTI();
-
-    u32 t;
 };
 
 struct UnitRevive : UnitMove {
@@ -211,8 +209,6 @@ struct UnitRevive : UnitMove {
     inline virtual ~UnitRevive();
 
     virtual void* getRTTI();
-
-    u32 t;
 };
 
 struct UnitEscape : UnitMove {
@@ -221,8 +217,6 @@ struct UnitEscape : UnitMove {
     inline virtual ~UnitEscape();
 
     virtual void* getRTTI();
-
-    u32 t;
 };
 
 struct UnitDie : UnitMove {
@@ -231,9 +225,16 @@ struct UnitDie : UnitMove {
     inline virtual ~UnitDie();
 
     virtual void* getRTTI();
-
-    u32 t;
 };
+
+// Since the inline destructors live in the linkonce section (inst2.inc right now)
+// this is a temp hack so they don't get emitted in unit.o
+#ifndef BATTLE_UNIT_LINKONCE_HACK
+inline UnitJoin::~UnitJoin() {}
+inline UnitRevive::~UnitRevive() {}
+inline UnitEscape::~UnitEscape() {}
+inline UnitDie::~UnitDie() {}
+#endif
 
 struct UnitCmd : Base {
     virtual ~UnitCmd();
