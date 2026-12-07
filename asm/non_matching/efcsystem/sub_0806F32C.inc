@@ -9,7 +9,7 @@ sub_0806F32C:
 	lsls r1, r1, #0x10
 	lsrs r1, r1, #0x10
 	adds r2, r5, #0
-	bl sub_0806BA20
+	bl getPalette__8BGEngineUsi
 	pop {r4, r5}
 	pop {r1}
 	bx r1

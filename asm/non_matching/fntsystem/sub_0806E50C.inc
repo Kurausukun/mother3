@@ -82,11 +82,11 @@ _0806E576:
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #1
-	bl sub_0806BA74
+	bl setVisible__8BGEngineUsb
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #0
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	adds r0, r7, #0
 	bl sub_0806E640
 	bl get__12ClockManager

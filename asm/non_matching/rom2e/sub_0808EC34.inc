@@ -32,7 +32,7 @@ _0808EC66:
 	adds r2, r6, r2
 	adds r0, r7, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r2, r0, #0
 	adds r4, #1
 	adds r0, r5, #0

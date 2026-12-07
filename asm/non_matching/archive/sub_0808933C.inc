@@ -21,7 +21,7 @@ sub_0808933C:
 	mov r0, sp
 	adds r1, r4, #0
 	movs r2, #0
-	bl sub_0806BB34
+	bl getMapSize__8BGEngineUs
 	ldr r0, [sp]
 	lsls r0, r0, #0x10
 	asrs r0, r0, #0x10
@@ -52,7 +52,7 @@ _0808939C:
 	adds r2, r0, r2
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0806B828
+	bl getTileAddr__8BGEngineUsi
 	adds r3, r0, #0
 	ldr r4, [sp, #0xc]
 	movs r0, #0

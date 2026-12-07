@@ -100,11 +100,11 @@ _0806B908:
 	adds r0, r5, #0
 	mov r1, r8
 	movs r2, #0
-	bl sub_0806BA20
+	bl getPalette__8BGEngineUsi
 	adds r4, r0, #0
 	adds r0, r5, #0
 	mov r1, r8
-	bl sub_0806BA0C
+	bl getPaletteCount__8BGEngineUs
 	lsls r3, r0, #5
 	cmp r3, #0
 	ble _0806B93A

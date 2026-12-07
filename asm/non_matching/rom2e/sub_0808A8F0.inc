@@ -80,7 +80,7 @@ _0808A95C:
 	bl get__15BGEngineManager
 	adds r1, r0, #0
 	add r0, sp, #8
-	bl sub_0806BAEC
+	bl get_28__8BGEngine
 	ldr r0, [sp, #8]
 	str r0, [sp, #4]
 	movs r2, #0x34
@@ -119,11 +119,11 @@ _0808A95C:
 	str r0, [sp, #4]
 	bl get__15BGEngineManager
 	adds r1, r5, #0
-	bl sub_0806BA6C
+	bl set_28__8BGEngineRC5Point
 	bl get__16ObjEngineManager
 	adds r1, r0, #0
 	add r0, sp, #0x14
-	bl sub_0806C034
+	bl getOffset__9ObjEngine
 	ldr r0, [sp, #0x14]
 	str r0, [sp, #4]
 	mov r0, sp
@@ -159,11 +159,11 @@ _0808A95C:
 	str r0, [sp, #4]
 	bl get__16ObjEngineManager
 	adds r1, r5, #0
-	bl sub_0806C028
+	bl setOffset__9ObjEngineRC5Point
 	bl get__14GEngineManager
 	adds r1, r0, #0
 	add r0, sp, #0x20
-	bl sub_0806AC10
+	bl getWindowOrigin__7GEngine
 	ldr r0, [sp, #0x20]
 	str r0, [sp, #4]
 	mov r0, sp
@@ -198,7 +198,7 @@ _0808A95C:
 	str r0, [sp, #4]
 	bl get__14GEngineManager
 	adds r1, r5, #0
-	bl sub_0806ABB8
+	bl setWindowOrigin__7GEngineRC5Point
 	ldr r0, [sp]
 	str r0, [r7, #0x34]
 	ldrh r0, [r7, #0x38]

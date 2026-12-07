@@ -3,7 +3,7 @@ bgengine_updateScrollHorizontal:
 	push {r4, r5, r6, r7, lr}
 	sub sp, #4
 	adds r6, r0, #0
-	bl sub_0806BC3C
+	bl updateRegisters__8BGEngine
 	movs r7, #0
 	ldr r0, [r6, #0x2c]
 	cmp r7, r0

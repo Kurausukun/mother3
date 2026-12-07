@@ -19,7 +19,7 @@ sub_08071A78:
 	bl get__16ObjEngineManager
 	movs r1, #1
 	adds r2, r5, #0
-	bl sub_0806C174
+	bl addPalettes__9ObjEngineiPC11PaletteBank
 	lsls r0, r0, #0x10
 	lsrs r4, r0, #0x10
 	adds r0, r6, #0

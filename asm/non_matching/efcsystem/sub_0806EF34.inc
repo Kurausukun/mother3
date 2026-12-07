@@ -8,32 +8,32 @@ sub_0806EF34:
 	bl get__14GEngineManager
 	adds r4, r0, #0
 	movs r1, #1
-	bl sub_0806AB98
+	bl setBlendMode__7GEnginei
 	adds r0, r4, #0
 	movs r1, #4
-	bl sub_0806AB9C
+	bl setBlendTarget1__7GEngineUs
 	adds r0, r4, #0
 	movs r1, #8
-	bl sub_0806ABA0
+	bl setBlendTarget2__7GEngineUs
 	ldr r0, [r7, #0x30]
 	ldrh r1, [r0, #4]
 	adds r0, r4, #0
-	bl sub_0806ABA4
+	bl setEva__7GEngineUs
 	ldr r0, [r7, #0x30]
 	ldrh r1, [r0, #6]
 	adds r0, r4, #0
-	bl sub_0806ABA8
+	bl setEvb__7GEngineUs
 	adds r0, r4, #0
 	movs r1, #0x33
-	bl sub_0806ABB4
+	bl setWinOut__7GEngineUs
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #1
-	bl sub_0806ABC0
+	bl setWindowEnabled__7GEngineUsUc
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #0x3f
-	bl sub_0806ABCC
+	bl setWinIn__7GEngineUsUs
 	ldrh r3, [r7, #0x34]
 	mov r2, sp
 	movs r1, #0x78
@@ -43,7 +43,7 @@ sub_0806EF34:
 	strh r3, [r2, #2]
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0806ABD8
+	bl setWindowPos__7GEngineUsRC5Point
 	ldrh r1, [r7, #0x36]
 	ldrh r0, [r7, #0x34]
 	subs r1, r1, r0
@@ -54,7 +54,7 @@ sub_0806EF34:
 	strh r1, [r2, #2]
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0806ABE4
+	bl setWindowSize__7GEngineUsRC5Point
 	bl get__15BGEngineManager
 	mov r8, r0
 	movs r6, #0
@@ -66,7 +66,7 @@ _0806EFC8:
 	lsrs r1, r5, #0x10
 	mov r0, r8
 	adds r2, r4, #0
-	bl sub_0806BAB8
+	bl setPosition__8BGEngineUsRC5Point
 	adds r4, #4
 	movs r0, #0x80
 	lsls r0, r0, #9

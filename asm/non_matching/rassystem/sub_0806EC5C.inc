@@ -35,11 +35,11 @@ __9RasSystem:
 	adds r0, r4, #0
 	movs r1, #2
 	movs r2, #1
-	bl sub_0806BA74
+	bl setVisible__8BGEngineUsb
 	adds r0, r4, #0
 	movs r1, #2
 	movs r2, #6
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	add r2, sp, #4
 	strh r5, [r2]
 	strh r5, [r2, #2]
@@ -57,11 +57,11 @@ __9RasSystem:
 	adds r0, r4, #0
 	movs r1, #3
 	movs r2, #1
-	bl sub_0806BA74
+	bl setVisible__8BGEngineUsb
 	adds r0, r4, #0
 	movs r1, #3
 	movs r2, #6
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	adds r0, r6, #0
 	add sp, #8
 	pop {r4, r5, r6}

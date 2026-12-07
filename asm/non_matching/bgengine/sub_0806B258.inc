@@ -9,11 +9,11 @@ dt__8BGEngine:
 	str r0, [r6, #0x1c]
 	bl get__14GEngineManager
 	adds r4, r0, #0
-	bl sub_0806AFF0
+	bl getDispCnt__7GEngine
 	ldr r1, _0806B2C8
 	ands r1, r0
 	adds r0, r4, #0
-	bl sub_0806AF2C
+	bl setDispCnt__7GEngineUs
 	bl destroy__14GEngineManager
 	adds r7, r6, #0
 	adds r7, #0x2c

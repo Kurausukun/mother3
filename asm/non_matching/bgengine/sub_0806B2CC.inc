@@ -105,11 +105,11 @@ _0806B388:
 	adds r0, r6, #0
 	mov r1, sb
 	movs r2, #0
-	bl sub_0806B680
+	bl getMapEntry__8BGEngineUsi
 	adds r4, r0, #0
 	adds r0, r6, #0
 	mov r1, sb
-	bl sub_0806B66C
+	bl getMapLength__8BGEngineUs
 	lsls r3, r0, #1
 	cmp r3, #0
 	ble _0806B3BA

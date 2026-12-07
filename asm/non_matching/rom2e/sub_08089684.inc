@@ -26,7 +26,7 @@ sub_08089684:
 	strh r0, [r1]
 	bl get__15BGEngineManager
 	movs r1, #1
-	bl sub_0806BB20
+	bl getPriority__8BGEngineUs
 	str r0, [r5, #0x48]
 	bl get__12ClockManager
 	adds r6, r0, #0

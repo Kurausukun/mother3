@@ -28,7 +28,7 @@ sub_08088BA8:
 	adds r2, r2, r3
 	ldrb r1, [r2]
 	adds r2, r6, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r4, r0, #0
 	adds r0, r7, #0
 	adds r1, r4, #0

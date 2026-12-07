@@ -9,23 +9,23 @@ sub_0806E640:
 	bl get__15BGEngineManager
 	mov r8, r0
 	movs r1, #0
-	bl sub_0806B95C
+	bl getPaletteStart__8BGEngineUs
 	lsls r0, r0, #0x1c
 	lsrs r0, r0, #0x10
 	mov sb, r0
 	mov r0, r8
 	movs r1, #0
 	movs r2, #0
-	bl sub_0806B680
+	bl getMapEntry__8BGEngineUsi
 	adds r5, r0, #0
 	mov r0, r8
 	movs r1, #0
 	movs r2, #0
-	bl sub_0806B828
+	bl getTileAddr__8BGEngineUsi
 	adds r4, r0, #0
 	mov r0, r8
 	movs r1, #0
-	bl sub_0806B744
+	bl getTileStart__8BGEngineUs
 	adds r1, r0, #0
 	movs r0, #0
 	mov sl, r0
@@ -59,7 +59,7 @@ _0806E692:
 	ble _0806E68C
 	mov r0, r8
 	movs r1, #0
-	bl sub_0806B3F4
+	bl markMapDirty__8BGEngineUs
 	add sp, #8
 	pop {r3, r4, r5}
 	mov r8, r3

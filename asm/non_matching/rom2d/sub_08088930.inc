@@ -17,11 +17,11 @@ sub_08088930:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	mov r2, r8
-	bl sub_0806BFB0
+	bl allocOam__9ObjEngineii
 	adds r2, r0, #0
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_0806C010
+	bl getOam__9ObjEngineii
 	adds r7, r0, #0
 	mov r0, sb
 	movs r1, #0

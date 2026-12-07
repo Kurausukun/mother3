@@ -18,7 +18,7 @@ sub_080716CC:
 	bl get__16ObjEngineManager
 	movs r1, #1
 	adds r2, r5, #0
-	bl sub_0806C174
+	bl addPalettes__9ObjEngineiPC11PaletteBank
 	adds r4, r0, #0
 	adds r0, r6, #0
 	adds r1, r4, #0
