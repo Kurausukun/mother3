@@ -132,4 +132,21 @@ protected:
     T* mStorage;
 };
 
+template <class T, int N>
+struct FixedArray {
+    FixedArray() : mSize(0) {}
+    
+    T& operator[](s32 index) { return mStorage[index]; }
+    const T& operator[](s32 index) const { return mStorage[index]; }
+
+    T* data() { return mStorage; }
+    T* data(s32 index) { return &mStorage[index]; }
+
+    s32 size() const { return mSize; }
+    void setSize(s32 size) { mSize = size; }
+
+    s32 mSize;
+    T mStorage[N];
+};
+
 #endif  // VECTOR_H
