@@ -4,21 +4,7 @@
 #include "base.h"
 #include "singleton.h"
 #include "vector.h"
-#include "battle/bgengine.h"
-#include "battle/fader.h"
-#include "battle/gengine.h"
-
-struct ObjAffineMatrix {
-    s16 pa;
-    s16 pb;
-    s16 pc;
-    s16 pd;
-};
-
-struct ObjTileUpload {
-    u16 mCount;
-    const BgTile* mSrc;
-};
+#include "battle/graphics.h"
 
 class ObjEngine : public Base {
 public:
@@ -58,7 +44,7 @@ private:
     Vector<ObjTileUpload> mTileUploads;             // 0x938
     u16 mTileCount;                                 // 0x944
     FixedArray<PaletteBank, 16> mPalettes;          // 0x948
-    BattleFader* mFader;                            // 0xB4C,
+    BattleFader* mFader;                            // 0xB4C
 };
 MANAGER_DECL(ObjEngine);
 

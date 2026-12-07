@@ -1,17 +1,8 @@
 #ifndef BATTLE_GENGINE_H
 #define BATTLE_GENGINE_H
 
-#include "base.h"
 #include "singleton.h"
-#include "structs.h"
-
-// Same as Vector2i, but with a default ctor since GEngine ctor needs it
-struct Point {
-    Point() : x(0), y(0) {}
-
-    s16 x;
-    s16 y;
-};
+#include "battle/graphics.h"
 
 enum GEngineBlendMode {
     GENGINE_BLEND_NONE = 0,
