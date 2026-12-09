@@ -1,5 +1,5 @@
 	.syntax unified
-sub_0806B698:
+sub_0806B698__8BGEngineUsUs:
 	push {r4, r5, r6, lr}
 	sub sp, #8
 	adds r4, r0, #0

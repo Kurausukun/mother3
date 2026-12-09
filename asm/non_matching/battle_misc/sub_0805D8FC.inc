@@ -114,15 +114,15 @@ _0805D9C6:
 	strh r5, [r2, #2]
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0806B2CC
+	bl sub_0806B2CC__8BGEngineUsR5Point
 	adds r0, r4, #0
 	movs r1, #1
 	adds r2, r5, #0
-	bl sub_0806B698
+	bl sub_0806B698__8BGEngineUsUs
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #2
-	bl sub_0806B850
+	bl sub_0806B850__8BGEngineUsi
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #1
@@ -151,7 +151,7 @@ _0805D9C6:
 	bl get__16ObjEngineManager
 	ldr r1, [r7, #0x2c]
 	bl setFader__9ObjEngineP11BattleFader
-	bl sub_0806EBD8
+	bl makeInstance__16RasSystemManager
 	adds r5, r0, #0
 	ldr r4, [r5, #0x1c]
 	adds r4, #0x68
