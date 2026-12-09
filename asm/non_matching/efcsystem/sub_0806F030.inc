@@ -29,7 +29,7 @@ sub_0806F030:
 	adds r0, r4, #0
 	adds r1, r7, #0
 	bl _call_via_r2
-	bl sub_0806EC08
+	bl get__16RasSystemManager
 	adds r4, r0, #0
 	movs r0, #0
 	mov r8, r0

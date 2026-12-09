@@ -20,7 +20,7 @@ sub_0807EBA0:
 	str r4, [r5, #8]
 	mov r0, sl
 	adds r0, #0x48
-	bl sub_08083BBC
+	bl __12TextAccessor
 	movs r0, #0x9a
 	lsls r0, r0, #1
 	add r0, sl

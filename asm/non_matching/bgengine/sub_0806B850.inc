@@ -1,5 +1,5 @@
 	.syntax unified
-sub_0806B850:
+sub_0806B850__8BGEngineUsi:
 	push {r4, r5, r6, r7, lr}
 	mov r7, sl
 	mov r6, sb
@@ -100,11 +100,11 @@ _0806B908:
 	adds r0, r5, #0
 	mov r1, r8
 	movs r2, #0
-	bl sub_0806BA20
+	bl getPalette__8BGEngineUsi
 	adds r4, r0, #0
 	adds r0, r5, #0
 	mov r1, r8
-	bl sub_0806BA0C
+	bl getPaletteCount__8BGEngineUs
 	lsls r3, r0, #5
 	cmp r3, #0
 	ble _0806B93A

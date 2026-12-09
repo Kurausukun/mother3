@@ -24563,11 +24563,11 @@ _._5Event:
 	.byte	0x1b
 	.4byte	0xda1e
 	.byte	0x1
-	.ascii	"battle_160\000"
+	.ascii	"isOverworldFight\000"
 
 	.byte	0x5
 	.byte	0xac
-	.ascii	"battle_160__6Battle\000"
+	.ascii	"isOverworldFight__6Battle\000"
 
 	.4byte	0x2dc
 	.byte	0x1
@@ -24603,11 +24603,11 @@ _._5Event:
 	.byte	0x1b
 	.4byte	0xda94
 	.byte	0x1
-	.ascii	"isFightBoss\000"
+	.ascii	"isBattleGroupFight\000"
 
 	.byte	0x5
 	.byte	0xae
-	.ascii	"isFightBoss__6Battle\000"
+	.ascii	"isBattleGroupFight__6Battle\000"
 
 	.4byte	0x2dc
 	.byte	0x1
@@ -24643,11 +24643,11 @@ _._5Event:
 	.byte	0x1b
 	.4byte	0xdb0a
 	.byte	0x1
-	.ascii	"battle_180\000"
+	.ascii	"isBattleMemoryFight\000"
 
 	.byte	0x5
 	.byte	0xb0
-	.ascii	"battle_180__6Battle\000"
+	.ascii	"isBattleMemoryFight__6Battle\000"
 
 	.4byte	0x2dc
 	.byte	0x1

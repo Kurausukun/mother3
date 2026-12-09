@@ -345,7 +345,7 @@ vt_09F80770* Battle::battle_158() {
     return _34;
 }
 
-bool Battle::battle_160() {
+bool Battle::isOverworldFight() {
     return gEncounter._0 == 0;
 }
 
@@ -353,7 +353,7 @@ Struct160* Battle::battle_168() {
     return &gUnknown_080C7D28[gEncounter._c];
 }
 
-bool Battle::isFightBoss() {
+bool Battle::isBattleGroupFight() {
     return gEncounter._0 == 1;
 }
 
@@ -361,7 +361,7 @@ BattleGroup* Battle::battleGroup() {
     return &gBattleGroupTable[gEncounter._a];
 }
 
-bool Battle::battle_180() {
+bool Battle::isBattleMemoryFight() {
     return gEncounter._0 == 2;
 }
 
@@ -382,11 +382,11 @@ bool Battle::battle_1a0() {
 }
 
 bool Battle::battle_1a8() {
-    if (battle_160() == true) {
+    if (isOverworldFight() == true) {
         return gEncounter._4 == false;
-    } else if (isFightBoss() == true) {
+    } else if (isBattleGroupFight() == true) {
         return gEncounter._4 == false || battleGroup()->can_run == true;
-    } else if (battle_180() == true) {
+    } else if (isBattleMemoryFight() == true) {
         return true;
     }
     return true;
@@ -421,22 +421,22 @@ bool Battle::battle_1e0() {
 }
 
 u16 Battle::battle_1e8() {
-    if (battle_160() == true) {
+    if (isOverworldFight() == true) {
         return battle_168()->_e;
-    } else if (isFightBoss() == true) {
+    } else if (isBattleGroupFight() == true) {
         return battleGroup()->music_battle;
-    } else if (battle_180() == true) {
+    } else if (isBattleMemoryFight() == true) {
         return battle_188()->_e;
     }
     return false;
 }
 
 u16 Battle::battle_1f0() {
-    if (battle_160() == true) {
+    if (isOverworldFight() == true) {
         return battle_168()->_10;
-    } else if (isFightBoss() == true) {
+    } else if (isBattleGroupFight() == true) {
         return battleGroup()->music_victory;
-    } else if (battle_180() == true) {
+    } else if (isBattleMemoryFight() == true) {
         return battle_188()->_10;
     }
     return false;

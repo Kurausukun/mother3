@@ -102,56 +102,56 @@ _0805D9C6:
 	adds r2, r0, #0
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0806BA38
+	bl setFader__8BGEngineUsP11BattleFader
 	adds r0, r7, #0
 	bl battle_150__6Battle
 	adds r2, r0, #0
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0806BA38
+	bl setFader__8BGEngineUsP11BattleFader
 	add r2, sp, #0x3c
 	strh r5, [r2]
 	strh r5, [r2, #2]
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0806B2CC
+	bl sub_0806B2CC__8BGEngineUsR5Point
 	adds r0, r4, #0
 	movs r1, #1
 	adds r2, r5, #0
-	bl sub_0806B698
+	bl sub_0806B698__8BGEngineUsUs
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #2
-	bl sub_0806B850
+	bl sub_0806B850__8BGEngineUsi
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #1
-	bl sub_0806BA74
+	bl setVisible__8BGEngineUsb
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #0
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	adds r0, r7, #0
 	bl battle_140__6Battle
 	adds r2, r0, #0
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0806BA38
+	bl setFader__8BGEngineUsP11BattleFader
 	adds r0, r7, #0
 	bl battle_140__6Battle
 	adds r2, r0, #0
 	adds r0, r4, #0
 	movs r1, #3
-	bl sub_0806BA38
+	bl setFader__8BGEngineUsP11BattleFader
 	adds r0, r7, #0
 	bl battle_140__6Battle
 	adds r1, r0, #0
 	adds r0, r4, #0
-	bl sub_0806BA68
+	bl setBackdropFader__8BGEngineP11BattleFader
 	bl get__16ObjEngineManager
 	ldr r1, [r7, #0x2c]
-	bl sub_0806C1C0
-	bl sub_0806EBD8
+	bl setFader__9ObjEngineP11BattleFader
+	bl makeInstance__16RasSystemManager
 	adds r5, r0, #0
 	ldr r4, [r5, #0x1c]
 	adds r4, #0x68

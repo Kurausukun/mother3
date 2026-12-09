@@ -69,7 +69,7 @@ sub_08088044__11Unk08088018UsPvT2:
 	bl get__15BGEngineManager
 	adds r6, r0, #0
 	adds r1, r7, #0
-	bl sub_0806B814
+	bl getTileCount__8BGEngineUs
 	adds r2, r0, #0
 	subs r2, #1
 	ldr r0, _080881A4
@@ -77,18 +77,18 @@ sub_08088044__11Unk08088018UsPvT2:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	movs r3, #1
-	bl sub_0806B758
+	bl fillTiles__8BGEngineUsiiPC6BgTile
 	adds r4, r0, #0
 	adds r0, r6, #0
 	adds r1, r7, #0
-	bl sub_0806B744
+	bl getTileStart__8BGEngineUs
 	adds r0, r0, r4
 	lsls r0, r0, #0x10
 	lsrs r0, r0, #0x10
 	mov r8, r0
 	adds r0, r6, #0
 	adds r1, r7, #0
-	bl sub_0806B95C
+	bl getPaletteStart__8BGEngineUs
 	lsls r0, r0, #0xc
 	mov r1, r8
 	orrs r1, r0
@@ -98,16 +98,16 @@ sub_08088044__11Unk08088018UsPvT2:
 	adds r0, r6, #0
 	adds r1, r7, #0
 	adds r2, r5, #0
-	bl sub_0806B410
+	bl getMapIndex__8BGEngineUsRC5Point
 	adds r2, r0, #0
 	adds r0, r6, #0
 	adds r1, r7, #0
-	bl sub_0806B680
+	bl getMapEntry__8BGEngineUsi
 	adds r4, r0, #0
 	add r0, sp, #0x28
 	adds r1, r6, #0
 	adds r2, r7, #0
-	bl sub_0806BB34
+	bl getMapSize__8BGEngineUs
 	ldr r0, [sp, #0x28]
 	lsls r0, r0, #0x10
 	asrs r0, r0, #0x10
@@ -160,7 +160,7 @@ _0808817A:
 _0808818C:
 	adds r0, r6, #0
 	adds r1, r7, #0
-	bl sub_0806B3F4
+	bl markMapDirty__8BGEngineUs
 	add sp, #0x2c
 	pop {r3, r4, r5}
 	mov r8, r3

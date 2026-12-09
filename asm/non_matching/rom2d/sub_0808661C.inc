@@ -9,17 +9,17 @@ sub_0808661C:
 	mov r1, sp
 	strh r4, [r1]
 	strh r4, [r2, #2]
-	bl sub_0806BA6C
+	bl set_28__8BGEngineRC5Point
 	bl get__16ObjEngineManager
 	add r1, sp, #4
 	strh r4, [r1]
 	strh r4, [r1, #2]
-	bl sub_0806C028
+	bl setOffset__9ObjEngineRC5Point
 	bl get__14GEngineManager
 	add r1, sp, #8
 	strh r4, [r1]
 	strh r4, [r1, #2]
-	bl sub_0806ABB8
+	bl setWindowOrigin__7GEngineRC5Point
 	ldr r1, [r5, #0x1c]
 	adds r1, #0xc0
 	movs r2, #0

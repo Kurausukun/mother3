@@ -25,7 +25,7 @@ __16UnitTargetChoiceUsP4Unit:
 	str r2, [r0, #4]
 	str r2, [r0, #8]
 	adds r0, #0x18
-	bl sub_08083BBC
+	bl __12TextAccessor
 	ldr r1, [sp, #0x48]
 	movs r2, #0xaa
 	lsls r2, r2, #1

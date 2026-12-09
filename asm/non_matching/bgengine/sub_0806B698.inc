@@ -1,5 +1,5 @@
 	.syntax unified
-sub_0806B698:
+sub_0806B698__8BGEngineUsUs:
 	push {r4, r5, r6, lr}
 	sub sp, #8
 	adds r4, r0, #0
@@ -43,11 +43,11 @@ _0806B6E2:
 	adds r0, r4, #0
 	adds r1, r5, #0
 	movs r2, #0
-	bl sub_0806B828
+	bl getTileAddr__8BGEngineUsi
 	adds r6, r0, #0
 	adds r0, r4, #0
 	adds r1, r5, #0
-	bl sub_0806B814
+	bl getTileCount__8BGEngineUs
 	lsls r3, r0, #5
 	cmp r3, #0
 	ble _0806B714

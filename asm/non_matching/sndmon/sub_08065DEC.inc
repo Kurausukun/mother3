@@ -80,60 +80,60 @@ _08065E8A:
 	strh r5, [r2]
 	strh r5, [r2, #2]
 	movs r1, #1
-	bl sub_0806B2CC
+	bl sub_0806B2CC__8BGEngineUsR5Point
 	adds r0, r4, #0
 	movs r1, #1
 	adds r2, r5, #0
-	bl sub_0806B698
+	bl sub_0806B698__8BGEngineUsUs
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #4
-	bl sub_0806B850
+	bl sub_0806B850__8BGEngineUsi
 	adds r0, r7, #0
 	bl sub_08066254
 	adds r2, r0, #0
 	adds r0, r4, #0
 	movs r1, #1
-	bl sub_0806BA38
+	bl setFader__8BGEngineUsP11BattleFader
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #1
-	bl sub_0806BA74
+	bl setVisible__8BGEngineUsb
 	adds r0, r4, #0
 	movs r1, #1
 	movs r2, #4
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	add r2, sp, #0x2c
 	strh r5, [r2]
 	strh r5, [r2, #2]
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0806B2CC
+	bl sub_0806B2CC__8BGEngineUsR5Point
 	adds r0, r4, #0
 	movs r1, #2
 	adds r2, r5, #0
-	bl sub_0806B698
+	bl sub_0806B698__8BGEngineUsUs
 	adds r0, r4, #0
 	movs r1, #2
 	movs r2, #4
-	bl sub_0806B850
+	bl sub_0806B850__8BGEngineUsi
 	adds r0, r7, #0
 	bl sub_0806624C
 	adds r2, r0, #0
 	adds r0, r4, #0
 	movs r1, #2
-	bl sub_0806BA38
+	bl setFader__8BGEngineUsP11BattleFader
 	adds r0, r4, #0
 	movs r1, #2
 	movs r2, #1
-	bl sub_0806BA74
+	bl setVisible__8BGEngineUsb
 	adds r0, r4, #0
 	movs r1, #2
 	movs r2, #6
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	bl get__16ObjEngineManager
 	ldr r1, [r7, #0x28]
-	bl sub_0806C1C0
+	bl setFader__9ObjEngineP11BattleFader
 	bl get__16SndSystemManager
 	ldr r1, [r0, #0x1c]
 	adds r1, #0x68

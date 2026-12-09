@@ -97,7 +97,7 @@ sub_08088C54:
 	bl get__16ObjEngineManager
 	movs r1, #1
 	mov r2, sp
-	bl sub_0806C054
+	bl addMatrices__9ObjEngineiPC15ObjAffineMatrix
 	add sp, #8
 	pop {r3, r4, r5}
 	mov r8, r3

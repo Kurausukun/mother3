@@ -89,7 +89,7 @@ sub_080881AC:
 	mov r1, sl
 	movs r2, #0
 	adds r3, r4, #0
-	bl sub_0806B7B8
+	bl copyTiles__8BGEngineUsiiPC6BgTile
 	ldr r0, [sp, #0x60]
 	bl count__9CCLHandle
 	adds r4, r0, #0
@@ -100,7 +100,7 @@ sub_080881AC:
 	mov r1, sl
 	movs r2, #0
 	adds r3, r4, #0
-	bl sub_0806B9C0
+	bl copyPalettes__8BGEngineUsiiPC11PaletteBank
 	ldr r0, [sp, #0x2c]
 	add r1, sp, #4
 	bl sub_08087FE8
@@ -118,12 +118,12 @@ _080882AA:
 	asrs r5, r0, #3
 	mov r0, r8
 	mov r1, sl
-	bl sub_0806B744
+	bl getTileStart__8BGEngineUs
 	lsls r0, r0, #0x10
 	lsrs r6, r0, #0x10
 	mov r0, r8
 	mov r1, sl
-	bl sub_0806B95C
+	bl getPaletteStart__8BGEngineUs
 	lsls r0, r0, #0xc
 	orrs r6, r0
 	lsls r0, r6, #0x10
@@ -131,16 +131,16 @@ _080882AA:
 	mov r0, r8
 	mov r1, sl
 	adds r2, r7, #0
-	bl sub_0806B410
+	bl getMapIndex__8BGEngineUsRC5Point
 	adds r2, r0, #0
 	mov r0, r8
 	mov r1, sl
-	bl sub_0806B680
+	bl getMapEntry__8BGEngineUsi
 	str r0, [sp, #0x38]
 	add r0, sp, #0x28
 	mov r1, r8
 	mov r2, sl
-	bl sub_0806BB34
+	bl getMapSize__8BGEngineUs
 	ldr r0, [sp, #0x28]
 	lsls r0, r0, #0x10
 	asrs r0, r0, #0x10
@@ -201,7 +201,7 @@ _08088338:
 _08088352:
 	mov r0, r8
 	mov r1, sl
-	bl sub_0806B3F4
+	bl markMapDirty__8BGEngineUs
 	add sp, #0x40
 	pop {r3, r4, r5}
 	mov r8, r3

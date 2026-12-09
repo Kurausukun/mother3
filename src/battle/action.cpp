@@ -26,29 +26,27 @@ extern "C" void InitHeal(Unit*, u32, u32);
 extern "C" void sub_08073D98(Unit*, u32, u32);
 extern "C" bool IsPlayer(Unit*);
 
-extern ClockData callback_unit_join_callback;
-extern ClockData callback_unit_leave_callback;
+extern const ClockData callback_unit_join_callback;
+extern const ClockData callback_unit_leave_callback;
 
-extern "C" NONMATCH("asm/non_matching/skill/__5SkillUi.inc",
-                    void __6ActionP4Unit(Action* thisx, Unit* user)) {
-    thisx->mUser = user;
-    thisx->_40 = 0;
-    thisx->_44 = 0;
+Action::Action(Unit* user) {
+    mUser = user;
+    _40 = 0;
+    _44 = 0;
 
-    thisx->listen(getPartyInfo(), UnitJoin(), callback_unit_join_callback);
-    thisx->listen(getGuestInfo(), UnitJoin(), callback_unit_join_callback);
-    thisx->listen(getMonsterInfo(), UnitJoin(), callback_unit_join_callback);
-    thisx->listen(getPartyInfo(), UnitRevive(), callback_unit_join_callback);
-    thisx->listen(getGuestInfo(), UnitRevive(), callback_unit_join_callback);
-    thisx->listen(getMonsterInfo(), UnitRevive(), callback_unit_join_callback);
-    thisx->listen(getPartyInfo(), UnitEscape(), callback_unit_leave_callback);
-    thisx->listen(getGuestInfo(), UnitEscape(), callback_unit_leave_callback);
-    thisx->listen(getMonsterInfo(), UnitEscape(), callback_unit_leave_callback);
-    thisx->listen(getPartyInfo(), UnitDie(), callback_unit_leave_callback);
-    thisx->listen(getGuestInfo(), UnitDie(), callback_unit_leave_callback);
-    thisx->listen(getMonsterInfo(), UnitDie(), callback_unit_leave_callback);
+    listen(getPartyInfo(), UnitJoin(), callback_unit_join_callback);
+    listen(getGuestInfo(), UnitJoin(), callback_unit_join_callback);
+    listen(getMonsterInfo(), UnitJoin(), callback_unit_join_callback);
+    listen(getPartyInfo(), UnitRevive(), callback_unit_join_callback);
+    listen(getGuestInfo(), UnitRevive(), callback_unit_join_callback);
+    listen(getMonsterInfo(), UnitRevive(), callback_unit_join_callback);
+    listen(getPartyInfo(), UnitEscape(), callback_unit_leave_callback);
+    listen(getGuestInfo(), UnitEscape(), callback_unit_leave_callback);
+    listen(getMonsterInfo(), UnitEscape(), callback_unit_leave_callback);
+    listen(getPartyInfo(), UnitDie(), callback_unit_leave_callback);
+    listen(getGuestInfo(), UnitDie(), callback_unit_leave_callback);
+    listen(getMonsterInfo(), UnitDie(), callback_unit_leave_callback);
 }
-END_NONMATCH
 
 Action::~Action() {}
 

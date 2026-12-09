@@ -2,23 +2,34 @@
 #define BATTLE_ARCHIVE_H
 
 #include "base.h"
+#include "gba/types.h"
 #include "global.h"
 #include "vector.h"
+#include "battle/graphics.h"
 
 #define HEADER_BG  0x20206762
 #define HEADER_BXT 0x20747862
 #define HEADER_CCG 0x20676363
 #define HEADER_CCL 0x206C6363
+#define HEADER_RAS 0x20736172 // "ras "
+#define FOOTER_RAS 0x7361727E // "~ras"
 
 #define RESOURCE(ref) (reinterpret_cast<Resource*>(ref.address))
+#define RAS(ref) (reinterpret_cast<RASResource*>(ref.address))
 
 struct Resource {
-    u32 header;     //0
-    u16 type;       //4
-    u16 _6;         //6
-    u16 count;      //8
-    u16 _a;         //A
-    u8 block[0];    //C
+    u32 header;     // 0x0
+    u16 type;       // 0x4
+    u16 _6;         // 0x6
+    u16 count;      // 0x8
+    u16 _a;         // 0xA
+    u8 block[0];    // 0xC
+};
+
+struct RASResource {
+    u32 header;             // 0x0
+    u16 layer_entry_count;  // 0x4
+    u16 master_entry_count; // 0x6
 };
 
 class ResPtr {
@@ -26,7 +37,7 @@ public:
     ResPtr();
     virtual ~ResPtr();
 
-    bool set(ResPtr& ref);
+    bool32 set(ResPtr& ref);
     s32 type() const;
     
     char* address;

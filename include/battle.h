@@ -193,11 +193,11 @@ public:
     virtual BattleFader* battle_148();
     virtual BattleFader* battle_150();
     virtual vt_09F80770* battle_158();
-    virtual bool battle_160();
+    virtual bool isOverworldFight();
     virtual Struct160* battle_168();
-    virtual bool isFightBoss();
+    virtual bool isBattleGroupFight();
     virtual BattleGroup* battleGroup();
-    virtual bool battle_180();
+    virtual bool isBattleMemoryFight();
     virtual Struct160* battle_188();
     virtual bool battle_190();
     virtual bool battle_198();
@@ -230,7 +230,7 @@ public:
     bool sub_0805E9BC();
 
     s32 _20;
-    s32 _24;
+    u16 _24;
     BattleFader* _28;
     BattleFader* _2c;
     BattleFader* _30;

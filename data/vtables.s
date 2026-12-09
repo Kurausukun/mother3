@@ -276,19 +276,19 @@ _vt.6Battle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -869,19 +869,19 @@ _vt.16MaskedManBattleB::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -1132,19 +1132,19 @@ _vt.16MaskedManBattleA::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -1428,19 +1428,19 @@ _vt.11PorkyBattle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -1703,19 +1703,19 @@ _vt.14PorkyBotBattle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -1981,19 +1981,19 @@ _vt.16MasterEddyBattle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -2235,19 +2235,19 @@ _vt.13DefaultBattle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -90010,7 +90010,7 @@ _vt.7GEngine::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__7GEngine
+	.4byte _._7GEngine
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7GEngine
@@ -90166,7 +90166,7 @@ _vt.10ObjChrPool::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806C51C
+	.4byte _._10ObjChrPool
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__10ObjChrPool
@@ -91812,10 +91812,10 @@ _vt.9RasSystem::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED00
+	.4byte _._9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte getRTTI_9RasSystem
+	.4byte getRTTI__9RasSystem
 	.2byte 0
 	.2byte 0
 	.4byte base_1c__4Base
@@ -91848,25 +91848,25 @@ _vt.9RasSystem::
 	.4byte clearNullOutgoing__4Base
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED2C
+	.4byte init__9RasSystemRC11ResPtrSizedR6ResPtr
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED94
+	.4byte getMasterEntryCount__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED98
+	.4byte getMasterEntry__9RasSystemi
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDA4
+	.4byte getLayerEntryCount__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDA8
+	.4byte getLayerEntry__9RasSystemi
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDB4
+	.4byte type__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDC0
+	.4byte loadEntry__9RasSystemUi
 
 _vt.16RasSystemManager::
 	.2byte 0

@@ -167,7 +167,7 @@ _08089E72:
 	bl get__15BGEngineManager
 	movs r1, #1
 	mov r2, sl
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	bl get__12ClockManager
 	adds r5, r0, #0
 	add r0, sp, #4

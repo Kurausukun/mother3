@@ -69,24 +69,24 @@ _0806E576:
 	adds r0, r4, #0
 	movs r1, #0
 	mov r2, sl
-	bl sub_0806B2CC
+	bl sub_0806B2CC__8BGEngineUsR5Point
 	movs r2, #0xb0
 	lsls r2, r2, #2
 	adds r0, r4, #0
 	movs r1, #0
-	bl sub_0806B698
+	bl sub_0806B698__8BGEngineUsUs
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #1
-	bl sub_0806B850
+	bl sub_0806B850__8BGEngineUsi
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #1
-	bl sub_0806BA74
+	bl setVisible__8BGEngineUsb
 	adds r0, r4, #0
 	movs r1, #0
 	movs r2, #0
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	adds r0, r7, #0
 	bl sub_0806E640
 	bl get__12ClockManager

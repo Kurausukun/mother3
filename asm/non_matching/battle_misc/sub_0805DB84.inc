@@ -17,7 +17,7 @@ dt__6Battle:
 	bl _call_via_r2
 _0805DBA4:
 	bl destroy__16EfcSystemManager
-	bl sub_0806EC14
+	bl destroy__16RasSystemManager
 	ldr r2, [r4, #0x30]
 	cmp r2, #0
 	beq _0805DBC6

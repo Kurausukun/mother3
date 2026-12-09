@@ -6,7 +6,7 @@ sub_08071A5C:
 	adds r4, #0x64
 	movs r1, #4
 	adds r2, r4, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	lsls r0, r0, #0x10
 	lsrs r0, r0, #0x10
 	pop {r4}

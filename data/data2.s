@@ -72,45 +72,45 @@ const_classname_Clock:
 const_classname_GEngine:
     .incbin "baserom.gba", 0x000FF134, 0x68
 
-    .global callback_sub_0806AC48
-callback_sub_0806AC48:
+    .global callback_update__7GEngineP5Clock
+callback_update__7GEngineP5Clock:
     .4byte 0xFFFF0000
-    .4byte sub_0806AC48+1
+    .4byte update__7GEngineP5Clock+1
     .incbin "baserom.gba", 0x000FF1A4, 0xD4
 
     .global const_classname_BGEngine
 const_classname_BGEngine:
     .incbin "baserom.gba", 0x000FF278, 0x54
 
-    .global callback_bgengine_updateScrollHorizontal
-callback_bgengine_updateScrollHorizontal:
+    .global callback_update__8BGEngineP5Clock
+callback_update__8BGEngineP5Clock:
     .4byte 0xFFFF0000
-    .4byte bgengine_updateScrollHorizontal+1
+    .4byte update__8BGEngineP5Clock+1
     .incbin "baserom.gba", 0x000FF2D4, 0xEC
 
     .global const_classname_ObjEngine
 const_classname_ObjEngine:
     .incbin "baserom.gba", 0x000FF3C0, 0x3C
 
-    .global callback_sub_0806C1D8
-callback_sub_0806C1D8:
+    .global callback_update__9ObjEngineP5Clock
+callback_update__9ObjEngineP5Clock:
     .4byte 0xFFFF0000
-    .4byte sub_0806C1D8+1
+    .4byte update__9ObjEngineP5Clock+1
 
-    .global callback_sub_0806C3DC
-callback_sub_0806C3DC:
+    .global callback_updateFader__9ObjEngineP5Clock
+callback_updateFader__9ObjEngineP5Clock:
     .4byte 0xFFFF0000
-    .4byte sub_0806C3DC+1
+    .4byte updateFader__9ObjEngineP5Clock+1
     .incbin "baserom.gba", 0x000FF40C, 0x104
 
     .global const_classname_ObjChrPool
 const_classname_ObjChrPool:
     .incbin "baserom.gba", 0x000FF510, 0x24
 
-    .global callback_sub_0806C738
-callback_sub_0806C738:
+    .global callback_clear__10ObjChrPool
+callback_clear__10ObjChrPool:
     .4byte 0xFFFF0000
-    .4byte sub_0806C738+1
+    .4byte clear__10ObjChrPool+1
     .incbin "baserom.gba", 0x000FF53C, 0x11C
 
     .global const_classname_ObjPltPool

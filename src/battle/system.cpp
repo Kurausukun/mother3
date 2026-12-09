@@ -105,7 +105,7 @@ ResPtr::ResPtr() : address(0) {}
 
 ResPtr::~ResPtr() {}
 
-bool ResPtr::set(ResPtr& ref) {
+bool32 ResPtr::set(ResPtr& ref) {
     address = ref.address;
     return true;
 }

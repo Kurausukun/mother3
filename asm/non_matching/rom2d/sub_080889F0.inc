@@ -18,11 +18,11 @@ sub_080889F0:
 	adds r0, r5, #0
 	adds r1, r4, #0
 	ldr r2, [sp, #4]
-	bl sub_0806BFB0
+	bl allocOam__9ObjEngineii
 	adds r2, r0, #0
 	adds r0, r5, #0
 	adds r1, r4, #0
-	bl sub_0806C010
+	bl getOam__9ObjEngineii
 	adds r7, r0, #0
 	asrs r4, r4, #1
 	str r4, [sp, #8]

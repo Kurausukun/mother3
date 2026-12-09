@@ -1,82 +1,130 @@
 #include "battle/objengine.h"
+#include "battle/objpool.h"
 #include "battle/clock.h"
+#include "battle/gengine.h"
 #include "global.h"
+#include "gba/gba.h"
 
-extern ClockData callback_sub_0806C1D8;
-extern ClockData callback_sub_0806C3DC;
-
-// genengine
-extern "C" void* makeInstance__14GEngineManager();
-extern "C" void* get__14GEngineManager();
-extern "C" void destroy__14GEngineManager();
-extern "C" void sub_0806AFA4(void*, int);
-extern "C" void sub_0806AF58(void*, int);
-
-// objchrpool
-extern "C" void makeInstance__17ObjChrPoolManager();
-extern "C" void makeInstance__17ObjPltPoolManager();
-extern "C" void destroy__17ObjPltPoolManager();
-extern "C" void destroy__17ObjChrPoolManager();
+extern const ClockData callback_update__9ObjEngineP5Clock;
+extern const ClockData callback_updateFader__9ObjEngineP5Clock;
 
 MANAGER_IMPL(ObjEngine);
 
-#ifdef NON_MATCHING
 ObjEngine::ObjEngine() {
-    UnkObjEngine* ptr = _20;
-    for (int i = 3; i != -1; i--) {
-        ptr->_0 = 0;
-        ptr++;
-    }
+    mTileCount = 0;
+    mFader = NULL;
 
-    _830 = 0;
-    _832 = 0;
-    _834 = 0;
-    _938 = 0;
-    _93c = 0;
-    _940 = 0;
-    _948 = 0;
-    _944 = 0;
-    _b4c = 0;
+    GEngine* gengine = GEngineManager::makeInstance();
+    gengine->andDispCnt(~(DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_HOFF));
+    gengine->orDispCnt(DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
 
-    void* temp_r0_3 = makeInstance__14GEngineManager();
-    sub_0806AFA4(temp_r0_3, 0xEF9F);
-    sub_0806AF58(temp_r0_3, 0x1040);
+    listen(ClockManager::get(), SysClock(), callback_update__9ObjEngineP5Clock);
+    listen(ClockManager::get(), PostSysClock(), callback_updateFader__9ObjEngineP5Clock);
 
-    listen(ClockManager::get(), SysClock(), callback_sub_0806C1D8);
-    listen(ClockManager::get(), PostSysClock(), callback_sub_0806C3DC);
-
-    makeInstance__17ObjChrPoolManager();
-    makeInstance__17ObjPltPoolManager();
+    ObjChrPoolManager::makeInstance();
+    ObjPltPoolManager::makeInstance();
 }
-#else
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806BE68.inc", void __9ObjEngine());
-#endif
 
 ObjEngine::~ObjEngine() {
-    destroy__17ObjPltPoolManager();
-    destroy__17ObjChrPoolManager();
-    sub_0806AFA4(get__14GEngineManager(), 0xEF9F);
-    destroy__14GEngineManager();
-
-    UnkBar* temp = &this->_938;
-    delete[] temp->_940;
+    ObjPltPoolManager::destroy();
+    ObjChrPoolManager::destroy();
+    GEngineManager::get()->andDispCnt(~(DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_HOFF));
+    GEngineManager::destroy();
 }
 
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806BFB0.inc", void sub_0806BFB0());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806BFCC.inc", void sub_0806BFCC());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C010.inc", void sub_0806C010());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C028.inc", void sub_0806C028());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C034.inc", void sub_0806C034());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C040.inc", void sub_0806C040());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C054.inc", void sub_0806C054());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C090.inc", void sub_0806C090());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C0A0.inc", void sub_0806C0A0());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C0B4.inc", void sub_0806C0B4());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C154.inc", void sub_0806C154());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C160.inc", void sub_0806C160());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C174.inc", void sub_0806C174());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C1B0.inc", void sub_0806C1B0());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C1C0.inc", void sub_0806C1C0());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C1CC.inc", void sub_0806C1CC());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C1D8.inc", void sub_0806C1D8());
-extern "C" ASM_FUNC("asm/non_matching/objengine/sub_0806C3DC.inc", void sub_0806C3DC());
+u32 ObjEngine::allocOam(s32 layer, s32 count) {
+    s32 start = mOamLayers[layer >> 1].size();
+    mOamLayers[layer >> 1].setSize(start + count);
+    return start;
+}
+
+s32 ObjEngine::addOam(s32 layer, s32 count, const OamData* src) {
+    s32 start = mOamLayers[layer >> 1].size();
+    mOamLayers[layer >> 1].setSize(start + count);
+    
+    OamData* dst = &mOamLayers[layer >> 1][start];
+    s32 size = count * sizeof(OamData);
+
+    if (size > 0)
+        DmaCopy32(3, src, dst, size);
+
+    return start;
+}
+
+OamData* ObjEngine::getOam(s32 layer, s32 index) {
+    return &mOamLayers[layer >> 1][index];
+}
+
+void ObjEngine::setOffset(const Point& offset) {
+    mOffset = offset;
+}
+
+Point ObjEngine::getOffset() {
+    return mOffset;
+}
+
+s32 ObjEngine::allocMatrices(s32 count) {
+    s32 start = mMatrices.size();
+    mMatrices.setSize(start + count);
+    return start;
+}
+
+s32 ObjEngine::addMatrices(s32 count, const ObjAffineMatrix* src) {
+    s32 start = mMatrices.size();
+    mMatrices.setSize(start + 1);
+    ObjAffineMatrix* dst = &mMatrices[start];
+    s32 size = count * sizeof(ObjAffineMatrix);
+
+    if (size > 0)
+        DmaCopy32(3, src, dst, size);
+
+    return start;
+}
+
+ObjAffineMatrix* ObjEngine::getMatrix(s32 index) {
+    return &mMatrices[index];
+}
+
+ASM_FUNC("asm/non_matching/objengine/sub_0806C0A0.inc", u16 ObjEngine::allocTiles(s32 count));
+ASM_FUNC("asm/non_matching/objengine/sub_0806C0B4.inc", u16 ObjEngine::addTiles(u16 count, const BgTile* src));
+
+BgTile* ObjEngine::getTileAddr(s32 tile) {
+    BgTile* obj_vram = (BgTile*)OBJ_VRAM0;
+    return &obj_vram[tile];
+}
+
+s32 ObjEngine::allocPalettes(s32 count) {
+    s32 start = mPalettes.size();
+    mPalettes.setSize(start + count);
+    return start;
+}
+
+s32 ObjEngine::addPalettes(s32 count, const PaletteBank* src) {
+    s32 start = mPalettes.size();
+    mPalettes.setSize(start + count);
+    PaletteBank* dst = &mPalettes[start];
+    s32 size = count * sizeof(PaletteBank);
+
+    if (size > 0)
+        DmaCopy32(3, src, dst, size);
+
+    return start;
+}
+
+PaletteBank* ObjEngine::getPalette(s32 index) {
+    return &mPalettes[index];
+}
+
+void ObjEngine::setFader(BattleFader* fader) {
+    mFader = fader;
+}
+
+BattleFader* ObjEngine::getFader() {
+    return mFader;
+}
+
+ASM_FUNC("asm/non_matching/objengine/sub_0806C1D8.inc", void ObjEngine::update(Clock* clock));
+
+void ObjEngine::updateFader(Clock* clock) {
+    mFader->sub_0806A67C(mPalettes.mSize * 16, (u16*)&mPalettes.mStorage, (u16*)&mPalettes.mStorage);
+}

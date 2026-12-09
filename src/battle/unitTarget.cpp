@@ -15,14 +15,14 @@ extern "C" Player* getPlayerByID(u16);
 extern "C" s32 Remainder(s32, s32);
 extern "C" PartyInfo* getPartyInfo();
 
-extern ClockData callback_sub_080775E8;
-extern ClockData callback_sub_0807762C;
-extern ClockData callback_sub_08077670;
-extern ClockData callback_sub_080776AC;
-extern ClockData callback_sub_080776E8;
-extern ClockData callback_sub_08077704;
-extern ClockData callback_sub_08077898;
-extern ClockData callback_sub_08077A48;
+extern const ClockData callback_sub_080775E8;
+extern const ClockData callback_sub_0807762C;
+extern const ClockData callback_sub_08077670;
+extern const ClockData callback_sub_080776AC;
+extern const ClockData callback_sub_080776E8;
+extern const ClockData callback_sub_08077704;
+extern const ClockData callback_sub_08077898;
+extern const ClockData callback_sub_08077A48;
 
 UnitTarget::UnitTarget(u16 target, Unit* unit) {
     mInfo = &gUnitTargetData[target];
