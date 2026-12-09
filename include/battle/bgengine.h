@@ -13,19 +13,25 @@ public:
     virtual ~BGEngine();
     virtual void* getRTTI();
 
+    u16 sub_0806B2CC(u16 arg1, Point& point);
+    
     u16 getScreenBase(u16 bg);
     void markMapDirty(u16 bg);
     s32 getMapIndex(u16 bg, const Point& pixel);
     s32 getMapLength(u16 bg);
     u16* getMapEntry(u16 bg, s32 i);
 
+    u16 sub_0806B698(u16 arg1, u16 arg2);
+    
     u16 getCharBase(u16 bg);
     u16 getTileStart(u16 bg);
     s32 fillTiles(u16 bg, s32 start, s32 count, const BgTile* tile);
     s32 copyTiles(u16 bg, s32 start, s32 count, const BgTile* tiles);
     u16 getTileCount(u16 bg);
     BgTile* getTileAddr(u16 bg, s32 tile);
-
+    
+    void sub_0806B850(u16 arg1, s32 arg2);
+    
     u16 getPaletteStart(u16 bg);
     s32 fillPalettes(u16 bg, s32 start, s32 count, const PaletteBank* palette);
     s32 copyPalettes(u16 bg, s32 start, s32 count, const PaletteBank* src);

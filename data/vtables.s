@@ -91812,10 +91812,10 @@ _vt.9RasSystem::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED00
+	.4byte _._9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte getRTTI_9RasSystem
+	.4byte getRTTI__9RasSystem
 	.2byte 0
 	.2byte 0
 	.4byte base_1c__4Base
@@ -91848,25 +91848,25 @@ _vt.9RasSystem::
 	.4byte clearNullOutgoing__4Base
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED2C
+	.4byte init__9RasSystemRC11ResPtrSizedR6ResPtr
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED94
+	.4byte getMasterEntryCount__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED98
+	.4byte getMasterEntry__9RasSystemi
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDA4
+	.4byte getLayerEntryCount__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDA8
+	.4byte getLayerEntry__9RasSystemi
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDB4
+	.4byte type__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDC0
+	.4byte loadEntry__9RasSystemUi
 
 _vt.16RasSystemManager::
 	.2byte 0

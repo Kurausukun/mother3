@@ -27,6 +27,7 @@ struct ObjTileUpload {
 // Same as Vector2i but with a default ctor
 struct Point {
     Point() : x(0), y(0) {}
+    Point(s16 x, s16 y) : x(x), y(y) {}
 
     s16 x;
     s16 y;
