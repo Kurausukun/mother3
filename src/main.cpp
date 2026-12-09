@@ -588,7 +588,7 @@ void sub_08000BE8() {
     sub_0805B528();
 }
 
-extern "C" u8 get_enginemode_flag_1() {
+extern "C" u16 get_enginemode_flag_1() {
     return gEngineMode.flags_u8._1;
 }
 

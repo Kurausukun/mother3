@@ -230,7 +230,7 @@ public:
     bool sub_0805E9BC();
 
     s32 _20;
-    s32 _24;
+    u16 _24;
     BattleFader* _28;
     BattleFader* _2c;
     BattleFader* _30;

@@ -9,7 +9,8 @@ MANAGER_IMPL(BGEngine);
 
 extern "C" ASM_FUNC("asm/non_matching/bgengine/sub_0806B0C4.inc", void __8BGEngine());
 extern "C" ASM_FUNC("asm/non_matching/bgengine/sub_0806B258.inc", void dt__8BGEngine());
-extern "C" ASM_FUNC("asm/non_matching/bgengine/sub_0806B2CC.inc", void sub_0806B2CC());
+
+ASM_FUNC("asm/non_matching/bgengine/sub_0806B2CC.inc", u16 BGEngine::sub_0806B2CC(u16 arg1, Point& point));
 
 u16 BGEngine::getScreenBase(u16 bg) {
     return mLayers[bg].mScreenBase;
@@ -36,7 +37,7 @@ u16* BGEngine::getMapEntry(u16 bg, s32 i) {
     return &mLayers[bg].mMap[i];
 }
 
-extern "C" ASM_FUNC("asm/non_matching/bgengine/sub_0806B698.inc", void sub_0806B698());
+ASM_FUNC("asm/non_matching/bgengine/sub_0806B698.inc", u16 BGEngine::sub_0806B698(u16 arg1, u16 arg2));
 
 u16 BGEngine::getCharBase(u16 bg) {
     return mLayers[bg].mCharBase;
@@ -92,7 +93,7 @@ BgTile* BGEngine::getTileAddr(u16 bg, s32 tile) {
     return tiles + layer.mTileStart + tile;
 }
 
-extern "C" ASM_FUNC("asm/non_matching/bgengine/sub_0806B850.inc", void sub_0806B850());
+ASM_FUNC("asm/non_matching/bgengine/sub_0806B850.inc", void BGEngine::sub_0806B850(u16 arg1, s32 arg2));
 
 u16 BGEngine::getPaletteStart(u16 bg) {
     return mLayers[bg].mPaletteStart;
