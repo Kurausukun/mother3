@@ -41,6 +41,7 @@ public:
     virtual Action* action_1c0();
     virtual u16 id() const;
     virtual Msg name() const;
+    virtual Msg action_1d8() const;
     virtual u32 action_1e0();
     virtual u32 effect() const;
     virtual u32 element() const;

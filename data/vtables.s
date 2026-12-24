@@ -6473,7 +6473,7 @@ _vt.5Sniff::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Sniff
+	.4byte _._5Sniff
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -6727,7 +6727,7 @@ _vt.11SirenBeetle::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11SirenBeetle
+	.4byte _._11SirenBeetle
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -6877,7 +6877,7 @@ _vt.11SirenBeetle::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -6889,7 +6889,7 @@ _vt.11SirenBeetle::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -6898,13 +6898,13 @@ _vt.11SirenBeetle::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -6976,7 +6976,7 @@ _vt.11SirenBeetle::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.9QuickFlip::
 	.2byte 0
@@ -6984,7 +6984,7 @@ _vt.9QuickFlip::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9QuickFlip
+	.4byte _._9QuickFlip
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -7134,7 +7134,7 @@ _vt.9QuickFlip::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -7146,7 +7146,7 @@ _vt.9QuickFlip::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -7155,13 +7155,13 @@ _vt.9QuickFlip::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -7233,7 +7233,7 @@ _vt.9QuickFlip::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.19CantAttackMaskedMan::
 	.2byte 0
@@ -7241,7 +7241,7 @@ _vt.19CantAttackMaskedMan::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19CantAttackMaskedMan
+	.4byte _._19CantAttackMaskedMan
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -7495,7 +7495,7 @@ _vt.3Run::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__3Run
+	.4byte _._3Run
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -7749,7 +7749,7 @@ _vt.5Dance::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Dance
+	.4byte _._5Dance
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -7848,7 +7848,7 @@ _vt.5Dance::
 	.4byte onSuccess__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte onSuccess__5DanceP4Unit
+	.4byte onInflictStatus__5DanceP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte calcStatusInflict__6ActionP4UnitUsib
@@ -7899,7 +7899,7 @@ _vt.5Dance::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F724
+	.4byte fire__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -7911,7 +7911,7 @@ _vt.5Dance::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F710
+	.4byte action_1c0__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8003,7 +8003,7 @@ _vt.9MakeLaugh::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9MakeLaugh
+	.4byte _._9MakeLaugh
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -8153,7 +8153,7 @@ _vt.9MakeLaugh::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F724
+	.4byte fire__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -8165,7 +8165,7 @@ _vt.9MakeLaugh::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F710
+	.4byte action_1c0__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8257,7 +8257,7 @@ _vt.9Apologize::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9Apologize
+	.4byte _._9Apologize
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -8407,7 +8407,7 @@ _vt.9Apologize::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F724
+	.4byte fire__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -8419,7 +8419,7 @@ _vt.9Apologize::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F710
+	.4byte action_1c0__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8511,7 +8511,7 @@ _vt.11TickleStick::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11TickleStick
+	.4byte _._11TickleStick
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -8661,7 +8661,7 @@ _vt.11TickleStick::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -8673,7 +8673,7 @@ _vt.11TickleStick::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8682,13 +8682,13 @@ _vt.11TickleStick::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -8760,7 +8760,7 @@ _vt.11TickleStick::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.9ScaryMask::
 	.2byte 0
@@ -8768,7 +8768,7 @@ _vt.9ScaryMask::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9ScaryMask
+	.4byte _._9ScaryMask
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -8918,7 +8918,7 @@ _vt.9ScaryMask::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -8930,7 +8930,7 @@ _vt.9ScaryMask::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8939,13 +8939,13 @@ _vt.9ScaryMask::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -9017,7 +9017,7 @@ _vt.9ScaryMask::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.9SmokeBomb::
 	.2byte 0
@@ -9025,7 +9025,7 @@ _vt.9SmokeBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9SmokeBomb
+	.4byte _._9SmokeBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -9175,7 +9175,7 @@ _vt.9SmokeBomb::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -9187,7 +9187,7 @@ _vt.9SmokeBomb::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -9196,13 +9196,13 @@ _vt.9SmokeBomb::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -9274,7 +9274,7 @@ _vt.9SmokeBomb::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.13HypnoPendulum::
 	.2byte 0
@@ -9282,7 +9282,7 @@ _vt.13HypnoPendulum::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13HypnoPendulum
+	.4byte _._13HypnoPendulum
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -9432,7 +9432,7 @@ _vt.13HypnoPendulum::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -9444,7 +9444,7 @@ _vt.13HypnoPendulum::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -9453,13 +9453,13 @@ _vt.13HypnoPendulum::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -9531,7 +9531,7 @@ _vt.13HypnoPendulum::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.10WallStaple::
 	.2byte 0
@@ -9539,7 +9539,7 @@ _vt.10WallStaple::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10WallStaple
+	.4byte _._10WallStaple
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -9689,7 +9689,7 @@ _vt.10WallStaple::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -9701,7 +9701,7 @@ _vt.10WallStaple::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -9710,13 +9710,13 @@ _vt.10WallStaple::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -9788,7 +9788,7 @@ _vt.10WallStaple::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.4Bash::
 	.2byte 0
@@ -9796,7 +9796,7 @@ _vt.4Bash::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__4Bash
+	.4byte _._4Bash
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -10027,7 +10027,7 @@ _vt.4Bash::
 	.4byte sfxNo__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte hitChance__C4BashP4Unit
+	.4byte hitChance__C4Bash
 	.2byte 0
 	.2byte 0
 	.4byte critChance__C11PlayerSkill
@@ -10045,13 +10045,13 @@ _vt.4Bash::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809ED04__4Bash
+	.4byte sub_0809ED04__C4BashP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809EC44__4Bash
+	.4byte sub_0809EC44__C4Bash
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809EC04__4Bash
+	.4byte sub_0809EC04__C4Bash
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809EBBC__4Bash
@@ -10063,13 +10063,13 @@ _vt.4Bash::
 	.4byte sub_0809EB94__4Bash
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809EAF0__4Bash
+	.4byte sub_0809EAF0__4BashP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809EAA4__4Bash
+	.4byte sub_0809EAA4__4BashP7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809E954__4Bash
+	.4byte sub_0809E954__4BashP7Monster
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809E910__4Bash
@@ -10083,7 +10083,7 @@ _vt.18DefaultPlayerSkill::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18DefaultPlayerSkill
+	.4byte _._18DefaultPlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill

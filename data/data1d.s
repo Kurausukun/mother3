@@ -146,22 +146,22 @@ gUnknown_080F52D8:
     .global gUnknown_080F5FE4
 gUnknown_080F5FE4:
     .4byte 0xFFFF0000
-    .4byte sub_0809D838+1
+    .4byte sub_0809D838__FP4BaseP5Clock+1
 
     .global gUnknown_080F5FEC
 gUnknown_080F5FEC:
     .4byte 0xFFFF0000
-    .4byte sub_0809D7D4+1
+    .4byte sub_0809D7D4__FP4BaseP5Clock+1
 
     .global gUnknown_080F5FF4
 gUnknown_080F5FF4:
     .4byte 0xFFFF0000
-    .4byte sub_0809D728+1
+    .4byte sub_0809D728__FP4BaseP5Clock+1
 
     .global gUnknown_080F5FFC
 gUnknown_080F5FFC:
     .4byte 0xFFFF0000
-    .4byte sub_0809D6B8+1
+    .4byte sub_0809D6B8__FP4BaseP5Clock+1
 
     .global gUnknown_080F6004
 gUnknown_080F6004:
