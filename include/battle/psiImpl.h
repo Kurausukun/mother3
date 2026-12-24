@@ -175,20 +175,20 @@ public:
     static void* create(u16 id, Unit* user);
 };
 
-FACTORY_INLINE(DefaultPsi, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(PkThunderAB, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(PkThunderGO, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(PkGround, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(PsiMagnet, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(LifeupG, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(PkFlash, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(Shield, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(Counter, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(PsiShield, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(PsiCounter, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(HealingA, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(HealingB, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(HealingGO, (u16 id, Unit* user), (id, user));
+FACTORY(DefaultPsi, (u16 id, Unit* user), (id, user));
+FACTORY(PkThunderAB, (u16 id, Unit* user), (id, user));
+FACTORY(PkThunderGO, (u16 id, Unit* user), (id, user));
+FACTORY(PkGround, (u16 id, Unit* user), (id, user));
+FACTORY(PsiMagnet, (u16 id, Unit* user), (id, user));
+FACTORY(LifeupG, (u16 id, Unit* user), (id, user));
+FACTORY(PkFlash, (u16 id, Unit* user), (id, user));
+FACTORY(Shield, (u16 id, Unit* user), (id, user));
+FACTORY(Counter, (u16 id, Unit* user), (id, user));
+FACTORY(PsiShield, (u16 id, Unit* user), (id, user));
+FACTORY(PsiCounter, (u16 id, Unit* user), (id, user));
+FACTORY(HealingA, (u16 id, Unit* user), (id, user));
+FACTORY(HealingB, (u16 id, Unit* user), (id, user));
+FACTORY(HealingGO, (u16 id, Unit* user), (id, user));
 
 inline DefaultPsi::DefaultPsi(u16 id, Unit* user) : Psi(id, user) {}
 inline PkThunderAB::PkThunderAB(u16 id, Unit* user) : DefaultPsi(id, user) {}

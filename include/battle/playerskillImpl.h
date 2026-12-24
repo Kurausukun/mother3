@@ -206,8 +206,8 @@ public:
     /* 0x60 */ Sound mSound;
 };  // size: 0x98
 
-FACTORY_INLINE(DefaultPlayerSkill, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(Bash, (u16 id, Unit* user), (id, user));
+FACTORY(DefaultPlayerSkill, (u16 id, Unit* user), (id, user));
+FACTORY(Bash, (u16 id, Unit* user), (id, user));
 
 ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809D838.inc", inline void sub_0809D838(Base* base, Clock* clock));
 ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809D7D4.inc", inline void sub_0809D7D4(Base* base, Clock* clock));
@@ -219,19 +219,19 @@ ClockData playerSkillThing2 = {0xFFFF0000, sub_0809D7D4};
 ClockData playerSkillThing3 = {0xFFFF0000, sub_0809D728};
 ClockData playerSkillThing4 = {0xFFFF0000, sub_0809D6B8};
 
-FACTORY_INLINE(WallStaple, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(HypnoPendulum, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(SmokeBomb, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(ScaryMask, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(TickleStick, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(Apologize, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(MakeLaugh, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(Dance, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(Run, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(CantAttackMaskedMan, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(QuickFlip, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(SirenBeetle, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(Sniff, (u16 id, Unit* user), (id, user));
+FACTORY(WallStaple, (u16 id, Unit* user), (id, user));
+FACTORY(HypnoPendulum, (u16 id, Unit* user), (id, user));
+FACTORY(SmokeBomb, (u16 id, Unit* user), (id, user));
+FACTORY(ScaryMask, (u16 id, Unit* user), (id, user));
+FACTORY(TickleStick, (u16 id, Unit* user), (id, user));
+FACTORY(Apologize, (u16 id, Unit* user), (id, user));
+FACTORY(MakeLaugh, (u16 id, Unit* user), (id, user));
+FACTORY(Dance, (u16 id, Unit* user), (id, user));
+FACTORY(Run, (u16 id, Unit* user), (id, user));
+FACTORY(CantAttackMaskedMan, (u16 id, Unit* user), (id, user));
+FACTORY(QuickFlip, (u16 id, Unit* user), (id, user));
+FACTORY(SirenBeetle, (u16 id, Unit* user), (id, user));
+FACTORY(Sniff, (u16 id, Unit* user), (id, user));
 
 inline DefaultPlayerSkill::DefaultPlayerSkill(u16 id, Unit* user) : PlayerSkill(id, user) {}
 inline DefaultPlayerSkill::~DefaultPlayerSkill() {}

@@ -109,7 +109,7 @@ public:
     virtual ~Claus();
 };
 
-FACTORY_INLINE(DefaultPlayer, (u16 idx, u16 id), (idx, id));
+FACTORY(DefaultPlayer, (u16 idx, u16 id), (idx, id));
 
 // hack: should really be (DefaultPlayer*, Unit*) but callback format requires we do it like this for now
 inline void sub_0809BED4(Base* base, Clock* clock) {
@@ -124,13 +124,13 @@ inline void sub_0809BEB4(Base* base, Clock* clock) {
 ClockData playerThing = {0xFFFF0000, sub_0809BED4};
 ClockData playerThing2 = {0xFFFF0000, sub_0809BEB4};
 
-FACTORY_INLINE(Flint, (u16 idx, u16 id), (idx, id));
-FACTORY_INLINE(Lucas, (u16 idx, u16 id), (idx, id));
-FACTORY_INLINE(Kumatora, (u16 idx, u16 id), (idx, id));
-FACTORY_INLINE(Duster, (u16 idx, u16 id), (idx, id));
-FACTORY_INLINE(Boney, (u16 idx, u16 id), (idx, id));
-FACTORY_INLINE(Salsa, (u16 idx, u16 id), (idx, id));
-FACTORY_INLINE(Claus, (u16 idx, u16 id), (idx, id));
+FACTORY(Flint, (u16 idx, u16 id), (idx, id));
+FACTORY(Lucas, (u16 idx, u16 id), (idx, id));
+FACTORY(Kumatora, (u16 idx, u16 id), (idx, id));
+FACTORY(Duster, (u16 idx, u16 id), (idx, id));
+FACTORY(Boney, (u16 idx, u16 id), (idx, id));
+FACTORY(Salsa, (u16 idx, u16 id), (idx, id));
+FACTORY(Claus, (u16 idx, u16 id), (idx, id));
 
 inline DefaultPlayer::DefaultPlayer(u16 idx, u16 id) : Player(idx, id) {
     listen(BattleManager::get(), UnitTurnBegin(), callback_unitturnbegin_DefaultPlayer);

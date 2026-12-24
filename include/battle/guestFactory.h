@@ -98,7 +98,7 @@ public:
     static void* create(u16 id);
 };
 
-FACTORY_INLINE(DefaultGuest, (u16 id), (id));
+FACTORY(DefaultGuest, (u16 id), (id));
 
 ASM_FUNC("asm/non_matching/guestImpl/sub_0809FD08.inc", inline void sub_0809FD08(Base* base, Clock* clock));
 ASM_FUNC("asm/non_matching/guestImpl/sub_0809FCE8.inc", inline void sub_0809FCE8(Base* base, Clock* clock));
@@ -106,12 +106,12 @@ ASM_FUNC("asm/non_matching/guestImpl/sub_0809FCE8.inc", inline void sub_0809FCE8
 ClockData thing = {0xFFFF0000, sub_0809FD08}; // hack: reference the callback funcs so they get emitted in the first place
 ClockData thing2 = {0xFFFF0000, sub_0809FCE8};
 
-FACTORY_INLINE(Thomas, (u16 id), (id));
-FACTORY_INLINE(Fuel, (u16 id), (id));
-FACTORY_INLINE(Alec, (u16 id), (id));
-FACTORY_INLINE(Wess, (u16 id), (id));
-FACTORY_INLINE(Fassad, (u16 id), (id));
-FACTORY_INLINE(Ionia, (u16 id), (id));
+FACTORY(Thomas, (u16 id), (id));
+FACTORY(Fuel, (u16 id), (id));
+FACTORY(Alec, (u16 id), (id));
+FACTORY(Wess, (u16 id), (id));
+FACTORY(Fassad, (u16 id), (id));
+FACTORY(Ionia, (u16 id), (id));
 
 inline DefaultGuest::DefaultGuest(u16 id) : Guest(id), _104(0) {
     listen(BattleManager::get(), UnitTurnBegin(), callback_unitturnbegin_DefaultGuest);

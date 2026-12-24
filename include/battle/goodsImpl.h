@@ -936,28 +936,28 @@ public:
     static void* create(u16 id, Unit* user, u16 a2);
 };
 
-FACTORY_INLINE(DefaultGoods, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(NewYearsEveBomb, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(SaltwaterGun, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(HoneyShower, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(AncientBanana, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(BugSpray, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(PeculiarCheese, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(DoggyFood, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(LottoMeal, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(EnemyBufferizer, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(EnemyWimperizer, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(AttackAttractor, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(MadeYouLook, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(PaperFan, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(SecretHerb, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(CupOfLifenoodles, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(ShieldSnatcher, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(DragoFang, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(TriviaCard1, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(TriviaCard2, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(TriviaCard3, (u16 id, Unit* user, u16 a2), (id, user, a2));
-FACTORY_INLINE(TriviaCard4, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(DefaultGoods, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(NewYearsEveBomb, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(SaltwaterGun, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(HoneyShower, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(AncientBanana, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(BugSpray, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(PeculiarCheese, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(DoggyFood, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(LottoMeal, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(EnemyBufferizer, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(EnemyWimperizer, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(AttackAttractor, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(MadeYouLook, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(PaperFan, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(SecretHerb, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(CupOfLifenoodles, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(ShieldSnatcher, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(DragoFang, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(TriviaCard1, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(TriviaCard2, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(TriviaCard3, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(TriviaCard4, (u16 id, Unit* user, u16 a2), (id, user, a2));
 
 inline DefaultGoods::DefaultGoods(u16 id, Unit* user, u16 r2) : Goods(id, user, r2) {}
 inline NewYearsEveBomb::NewYearsEveBomb(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3), _50(0) {}

@@ -51,11 +51,11 @@ public:
     static void* create(u16 id, Unit* user);
 };
 
-FACTORY_INLINE(DefaultGuestSkill, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(FassadPunishizer, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(AlecShakeWakeUp, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(AlecAttack, (u16 id, Unit* user), (id, user));
-FACTORY_INLINE(GuestSkill24, (u16 id, Unit* user), (id, user));
+FACTORY(DefaultGuestSkill, (u16 id, Unit* user), (id, user));
+FACTORY(FassadPunishizer, (u16 id, Unit* user), (id, user));
+FACTORY(AlecShakeWakeUp, (u16 id, Unit* user), (id, user));
+FACTORY(AlecAttack, (u16 id, Unit* user), (id, user));
+FACTORY(GuestSkill24, (u16 id, Unit* user), (id, user));
 
 inline DefaultGuestSkill::DefaultGuestSkill(u16 id, Unit* user) : GuestSkill(id, (Unit*)user) {}
 inline FassadPunishizer::FassadPunishizer(u16 id, Unit* user) : DefaultGuestSkill(id, user) {}
