@@ -10075,7 +10075,7 @@ _vt.4Bash::
 	.4byte sub_0809E910__4Bash
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809E8F0__4Bash
+	.4byte sub_0809E8F0__4Bashib
 
 _vt.18DefaultPlayerSkill::
 	.2byte 0
@@ -11055,10 +11055,10 @@ _vt.5Ionia::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -11395,10 +11395,10 @@ _vt.6Fassad::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__6Fassad
+	.4byte _e8__6FassadP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -11744,10 +11744,10 @@ _vt.4Wess::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -12087,10 +12087,10 @@ _vt.4Alec::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -12433,10 +12433,10 @@ _vt.4Fuel::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -12773,10 +12773,10 @@ _vt.6Thomas::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -13113,10 +13113,10 @@ _vt.12DefaultGuest::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -14964,10 +14964,10 @@ _vt.12MaskedMan3rd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -15418,12 +15418,12 @@ _vt.12MaskedMan2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__12MaskedMan2nd
+	.4byte monster_3f0__12MaskedMan2ndP4Unit
 
 vt_09F4EDB0::
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__12MaskedMan2nd
+	.4byte monster_3f8__12MaskedMan2ndP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -15898,10 +15898,10 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -16352,10 +16352,10 @@ _vt.5Porky::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -16854,10 +16854,10 @@ _vt.14MechaPorky0607::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14MechaPorky0607
+	.4byte monster_3f0__14MechaPorky0607P4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -17317,10 +17317,10 @@ _vt.10MechaPorky::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__10MechaPorky
+	.4byte monster_3f0__10MechaPorkyP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -17780,10 +17780,10 @@ _vt.19NaturalKillerCyborg::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__19NaturalKillerCyborg
+	.4byte monster_3f0__19NaturalKillerCyborgP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -18258,10 +18258,10 @@ _vt.14PorkColonel2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -18712,10 +18712,10 @@ _vt.12NuclearRobot::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -19169,10 +19169,10 @@ _vt.12UpgradedRobo::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -19623,10 +19623,10 @@ _vt.14PorkLieutenant::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -20077,10 +20077,10 @@ _vt.13MiracleFassad::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__13MiracleFassad
+	.4byte monster_3f8__13MiracleFassadP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -20543,10 +20543,10 @@ _vt.12MaskedMan1st::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -21000,10 +21000,10 @@ _vt.9HuggyBomb::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -21472,10 +21472,10 @@ _vt.7TLCTree::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -21926,10 +21926,10 @@ _vt.11BarrierTrio::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__11BarrierTrio
+	.4byte monster_3f0__11BarrierTrioP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -22401,10 +22401,10 @@ _vt.9Dragonfly::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -22855,10 +22855,10 @@ _vt.13EerieSmile4th::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__13EerieSmile4th
+	.4byte monster_3f0__13EerieSmile4thP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -23309,10 +23309,10 @@ _vt.8Titanian::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -23763,10 +23763,10 @@ _vt.13EerieSmile2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__13EerieSmile2nd
+	.4byte monster_3f0__13EerieSmile2ndP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -24217,10 +24217,10 @@ _vt.9Monkalrus::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -24671,10 +24671,10 @@ _vt.13EerieSmile1st::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__13EerieSmile1st
+	.4byte monster_3f0__13EerieSmile1stP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -25125,10 +25125,10 @@ _vt.13EerieSmile3rd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__13EerieSmile3rd
+	.4byte monster_3f0__13EerieSmile3rdP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -25579,10 +25579,10 @@ _vt.12Zombieshroom::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -26033,10 +26033,10 @@ _vt.10MasterEddy::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -26487,10 +26487,10 @@ _vt.10FishRoeMan::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -26941,10 +26941,10 @@ _vt.10NavySqueal::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -27395,10 +27395,10 @@ _vt.9NewFassad::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__9NewFassad
+	.4byte monster_3f0__9NewFassadP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -27864,10 +27864,10 @@ _vt.7Hothead::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -28318,10 +28318,10 @@ _vt.8Blazefly::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -28772,10 +28772,10 @@ _vt.10ScaredyBot::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -29226,10 +29226,10 @@ _vt.12SteelGorilla::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -29689,10 +29689,10 @@ _vt.7TenYeti::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -30143,10 +30143,10 @@ _vt.9ChillyDog::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -30597,10 +30597,10 @@ _vt.13PorkCommander::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -31051,10 +31051,10 @@ _vt.15AlmostMechaLion::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -31508,10 +31508,10 @@ _vt.7BroTeam::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -31962,10 +31962,10 @@ _vt.9MrGenetor::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__9MrGenetor
+	.4byte monster_3f0__9MrGenetorP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -32428,10 +32428,10 @@ _vt.15MissMarshmallow::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__15MissMarshmallow
+	.4byte monster_3f0__15MissMarshmallowP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -32891,10 +32891,10 @@ _vt.11SurpriseBox::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -33345,10 +33345,10 @@ _vt.10BatteryMan::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -33799,10 +33799,10 @@ _vt.9MinorRobo::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__9MinorRobo
+	.4byte monster_3f0__9MinorRoboP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -34262,10 +34262,10 @@ _vt.11SadJunkHeap::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -34719,10 +34719,10 @@ _vt.11AtomicRobot::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -35173,10 +35173,10 @@ _vt.9Barricade::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -35627,10 +35627,10 @@ _vt.20WomanizingPigMask2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__20WomanizingPigMask2nd
+	.4byte monster_3f0__20WomanizingPigMask2ndP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -36093,10 +36093,10 @@ _vt.20WomanizingPigMask1st::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -36547,10 +36547,10 @@ _vt.11WoundupBear::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -37001,10 +37001,10 @@ _vt.11MechaTurtle::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__11MechaTurtle
+	.4byte monster_3f0__11MechaTurtleP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -37455,10 +37455,10 @@ _vt.11JealousBass::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__11JealousBass
+	.4byte monster_3f0__11JealousBassP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -37918,10 +37918,10 @@ _vt.10BeatenDrum::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -38372,10 +38372,10 @@ _vt.13WailingGuitar::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -38826,10 +38826,10 @@ _vt.10StickySlug::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -39280,10 +39280,10 @@ _vt.8Pigtunia::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -39734,10 +39734,10 @@ _vt.11Cattlesnake::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -40188,10 +40188,10 @@ _vt.10StickyGlop::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__10StickyGlop
+	.4byte monster_3f8__10StickyGlopP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -40651,10 +40651,10 @@ _vt.10SandLizard::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -41105,10 +41105,10 @@ _vt.8PorkTank::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__8PorkTank
+	.4byte monster_3f8__8PorkTankP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -41568,10 +41568,10 @@ _vt.11PorkSoldier::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -42022,10 +42022,10 @@ _vt.8Pseudoor::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -42476,10 +42476,10 @@ _vt.12RockingGhost::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -42930,10 +42930,10 @@ _vt.8Arachnid::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -43384,10 +43384,10 @@ _vt.11MobileGrave::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -43838,10 +43838,10 @@ _vt.9OhSoSnake::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -44304,10 +44304,10 @@ _vt.7Clayman::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__7Clayman
+	.4byte monster_3f0__7ClaymanP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -44770,10 +44770,10 @@ _vt.9MrPassion::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__9MrPassion
+	.4byte monster_3f0__9MrPassionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -45233,10 +45233,10 @@ _vt.4Tree::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -45687,10 +45687,10 @@ _vt.12BaldingEagle::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -46141,10 +46141,10 @@ _vt.13WalkingBushie::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -46595,10 +46595,10 @@ _vt.9PotatoBug::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -47049,10 +47049,10 @@ _vt.12SootDumpling::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -47503,10 +47503,10 @@ _vt.15BakedYammonster::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -47957,10 +47957,10 @@ _vt.10MechaDrago::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -48414,10 +48414,10 @@ _vt.20ReconstructedCaribou::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -48868,10 +48868,10 @@ _vt.14DefaultMonster::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster

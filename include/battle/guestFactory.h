@@ -13,8 +13,8 @@ public:
     DefaultGuest(u16 id);
     virtual ~DefaultGuest() {}
 
-    ASM_FUNC("asm/non_matching/guestImpl/_e8__12DefaultGuest.inc", virtual void _e8());
-    ASM_FUNC("asm/non_matching/guestImpl/_f0__12DefaultGuest.inc", virtual void _f0());
+    ASM_FUNC("asm/non_matching/guestImpl/_e8__12DefaultGuest.inc", virtual void _e8(Unit* unit));
+    ASM_FUNC("asm/non_matching/guestImpl/_f0__12DefaultGuest.inc", virtual void _f0(Unit* unit));
     ASM_FUNC("asm/non_matching/guestImpl/onAction__12DefaultGuestP6Action.inc", bool onAction(Action* a) override);
     ASM_FUNC("asm/non_matching/guestImpl/_f8__12DefaultGuest.inc", virtual void _f8());
     ASM_FUNC("asm/non_matching/guestImpl/_100__12DefaultGuest.inc", virtual void _100());
@@ -72,7 +72,7 @@ public:
     Fassad(u16 id);
     virtual ~Fassad() {}
 
-    ASM_FUNC("asm/non_matching/guestImpl/_e8__6Fassad.inc", void _e8() override);
+    ASM_FUNC("asm/non_matching/guestImpl/_e8__6Fassad.inc", void _e8(Unit* unit) override);
     ASM_FUNC("asm/non_matching/guestImpl/guest_2c0__6Fassad.inc", Action* guest_2c0() override);
     ASM_FUNC("asm/non_matching/guestImpl/_108__6Fassad.inc", virtual void _108());
     ASM_FUNC("asm/non_matching/guestImpl/_110__6Fassad.inc", virtual void _110());
@@ -100,8 +100,14 @@ public:
 
 FACTORY(DefaultGuest, (u16 id), (id));
 
-ASM_FUNC("asm/non_matching/guestImpl/sub_0809FD08.inc", inline void sub_0809FD08(Base* base, Clock* clock));
-ASM_FUNC("asm/non_matching/guestImpl/sub_0809FCE8.inc", inline void sub_0809FCE8(Base* base, Clock* clock));
+// hack: should really be DefaultGuest::callback(UnitTurnBegin/End&) but callback format requires we do it like this for now
+inline void sub_0809FD08(Base* base, Event* event) {
+    static_cast<DefaultGuest*>(base)->_e8(reinterpret_cast<UnitTurnBegin*>(event)->unit());
+}
+
+inline void sub_0809FCE8(Base* base, Event* event) {
+    static_cast<DefaultGuest*>(base)->_f0(reinterpret_cast<UnitTurnEnd*>(event)->unit());
+}
 
 ClockData thing = {0xFFFF0000, sub_0809FD08}; // hack: reference the callback funcs so they get emitted in the first place
 ClockData thing2 = {0xFFFF0000, sub_0809FCE8};

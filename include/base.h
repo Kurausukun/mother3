@@ -18,7 +18,9 @@ public:
     ~SafeVector() { mSize = 0; }
 };
 
-typedef void (*Callback)(Base*, Clock*);
+struct Event;
+
+typedef void (*Callback)(Base*, Event*);
 
 struct Listener {
     ~Listener() {}

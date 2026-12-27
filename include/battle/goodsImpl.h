@@ -16,7 +16,7 @@ extern "C" void PlaySoundBlocking(u32);
 extern "C" Monster* sub_08072EE4(u16);
 extern "C" void playSound(u16);
 extern "C" s32 sub_0807066C(s32, s32);
-extern "C" void sub_08073E3C(Unit*, u32, u32);
+extern "C" bool sub_08073E3C(Unit*, u32, u32);
 extern "C" s32 randS32(s32, s32);
 extern "C" bool IsBossBattle();
 extern "C" void InitHeal(Unit*, u32, u32);

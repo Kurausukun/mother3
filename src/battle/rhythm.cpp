@@ -70,7 +70,7 @@ extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073ABC.inc", void sub_08073AB
 extern "C" ASM_FUNC("asm/non_matching/rhythm/InitHeal.inc", void InitHeal());
 extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073CF0.inc", void sub_08073CF0());
 extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073D98.inc", void sub_08073D98());
-extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073E3C.inc", void sub_08073E3C());
+extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073E3C.inc", bool sub_08073E3C(Unit*, u32, u32));
 
 bool statusWearOff(Unit* unit, Status::Type type, bool print) {
     if (unit->hasStatus(type) == 1) {
@@ -225,8 +225,8 @@ extern "C" void sub_0807459C__FUsiii(u16 songNum, void* arg1, void* arg2, bool a
         sub_080725C8()->sub_08070478(arg1, 0, arg2, songNum);
     }
 }
-extern "C" void* sub_08074614() {
-    return sub_080725C8()->sub_0807058C();
+extern "C" Sound* sub_08074614() {
+    return static_cast<Sound*>(sub_080725C8()->sub_0807058C());
 }
 
 RTTI_IMPL(RhythmIn);

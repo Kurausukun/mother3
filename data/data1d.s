@@ -132,12 +132,12 @@ gUnknown_080F4C28:
     .global callback_unitturnbegin_DefaultPlayer
 callback_unitturnbegin_DefaultPlayer:
     .4byte 0xFFFF0000
-    .4byte sub_0809BED4__FP4BaseP5Clock+1
+    .4byte sub_0809BED4__FP4BaseP5Event+1
 
     .global callback_unitturnend_DefaultPlayer
 callback_unitturnend_DefaultPlayer:
     .4byte 0xFFFF0000
-    .4byte sub_0809BEB4__FP4BaseP5Clock+1
+    .4byte sub_0809BEB4__FP4BaseP5Event+1
 
     .global gUnknown_080F52D8
 gUnknown_080F52D8:
@@ -146,22 +146,22 @@ gUnknown_080F52D8:
     .global gUnknown_080F5FE4
 gUnknown_080F5FE4:
     .4byte 0xFFFF0000
-    .4byte sub_0809D838__FP4BaseP5Clock+1
+    .4byte sub_0809D838__FP4BaseP5Event+1
 
     .global gUnknown_080F5FEC
 gUnknown_080F5FEC:
     .4byte 0xFFFF0000
-    .4byte sub_0809D7D4__FP4BaseP5Clock+1
+    .4byte sub_0809D7D4__FP4BaseP5Event+1
 
     .global gUnknown_080F5FF4
 gUnknown_080F5FF4:
     .4byte 0xFFFF0000
-    .4byte sub_0809D728__FP4BaseP5Clock+1
+    .4byte sub_0809D728__FP4BaseP5Event+1
 
     .global gUnknown_080F5FFC
 gUnknown_080F5FFC:
     .4byte 0xFFFF0000
-    .4byte sub_0809D6B8__FP4BaseP5Clock+1
+    .4byte sub_0809D6B8__FP4BaseP5Event+1
 
     .global gUnknown_080F6004
 gUnknown_080F6004:
@@ -195,12 +195,12 @@ gUnknown_080F6D94:
     .global callback_unitturnbegin_DefaultGuest
 callback_unitturnbegin_DefaultGuest:
     .4byte 0xFFFF0000
-    .4byte sub_0809FD08__FP4BaseP5Clock+1
+    .4byte sub_0809FD08__FP4BaseP5Event+1
 
     .global callback_unitturnend_DefaultGuest
 callback_unitturnend_DefaultGuest:
     .4byte 0xFFFF0000
-    .4byte sub_0809FCE8__FP4BaseP5Clock+1
+    .4byte sub_0809FCE8__FP4BaseP5Event+1
     .incbin "baserom.gba", 0x000F742C, 0xD00
 
     .global gUnknown_080F812C
@@ -220,12 +220,12 @@ gUnknown_080F87C8:
     .global callback_unitturnbegin_DefaultMonster
 callback_unitturnbegin_DefaultMonster:
     .4byte 0xFFFF0000
-    .4byte sub_080A187C__FP4BaseP5Clock+1
+    .4byte sub_080A187C__FP4BaseP5Event+1
 
     .global callback_unitturnend_DefaultMonster
 callback_unitturnend_DefaultMonster:
     .4byte 0xFFFF0000
-    .4byte sub_080A184C__FP4BaseP5Clock+1
+    .4byte sub_080A184C__FP4BaseP5Event+1
 
     .global gUnknown_080F8E6C
 gUnknown_080F8E6C:

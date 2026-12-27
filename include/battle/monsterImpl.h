@@ -25,7 +25,7 @@ extern "C" u8 IsMonsterSkillAndType(Action*, u32);
 extern "C" bool IsGoodsAndType(Action*, u32);
 extern "C" s32 GetMonsterCount();
 extern "C" Unit* GetMonster(s32);
-extern "C" void sub_08073E3C(Unit*, u32, u32);
+extern "C" bool sub_08073E3C(Unit*, u32, u32);
 
 class DefaultMonster : public Monster {
 public:
@@ -38,8 +38,8 @@ public:
     NAKED virtual void monster_3e0() {}
     NAKED virtual void monster_3e8() {}
 
-    virtual void monster_3f0() {}
-    virtual void monster_3f8() {}
+    virtual void monster_3f0(Unit* unit) {}
+    virtual void monster_3f8(Unit* unit) {}
 
     Action* calcAction() override {
         if (numSkills() > 0) {
@@ -554,7 +554,7 @@ public:
     MrPassion(u16 idx, u16 id);
     virtual ~MrPassion() override {}
 
-    void monster_3f0() override {
+    void monster_3f0(Unit* unit) override {
         if (hpReal() < getHealthPercent(50)) {
             setPhase(1, false);
         }
@@ -638,7 +638,7 @@ public:
     Clayman(u16 idx, u16 id);
     virtual ~Clayman() override {}
 
-    void monster_3f0() override {
+    void monster_3f0(Unit* unit) override {
         if (hpReal() < getHealthPercent(40) && mPhase == 0) {
             m_450(1, false);
         }
@@ -803,7 +803,7 @@ public:
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080ACC04.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080ACBD4.inc", virtual void sub_080ACBD4());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080ACB58.inc", virtual void sub_080ACB58());
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080ACAEC.inc", void monster_3f8() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080ACAEC.inc", void monster_3f8(Unit* unit) override);
 
 private:
     s32 _148;
@@ -825,7 +825,7 @@ public:
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC9D4.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC9A8.inc", virtual void sub_080AC9A8());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC954.inc", virtual void sub_080AC954());
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC928.inc", void monster_3f8() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC928.inc", void monster_3f8(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC8E8.inc", virtual void sub_080AC8E8());
 
 private:
@@ -883,7 +883,7 @@ public:
     JealousBass(u16 idx, u16 id);
     virtual ~JealousBass() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC548.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC548.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC4A8.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC408.inc", virtual void sub_080AC408());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC3BC.inc", virtual void sub_080AC3BC());
@@ -898,7 +898,7 @@ public:
     MechaTurtle(u16 idx, u16 id);
     virtual ~MechaTurtle() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC2FC.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC2FC.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC2A0.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC260.inc", u32 calcItemDrop() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AC22C.inc", s32 getElementWeakness(u32 idx) const override);
@@ -933,7 +933,7 @@ public:
     WomanizingPigMask2nd(u16 idx, u16 id);
     virtual ~WomanizingPigMask2nd() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080ABE0C.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080ABE0C.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080ABDBC.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080ABD3C.inc", virtual void sub_080ABD3C());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080ABD28.inc", virtual void sub_080ABD28());
@@ -987,7 +987,7 @@ public:
     MinorRobo(u16 idx, u16 id);
     virtual ~MinorRobo() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB758.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB758.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB6B8.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB660.inc", virtual void sub_080AB660());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB650.inc", virtual void sub_080AB650());
@@ -1019,7 +1019,7 @@ public:
     MissMarshmallow(u16 idx, u16 id);
     virtual ~MissMarshmallow() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB2C4.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB2C4.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB284.inc", virtual void sub_080AB284());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB1E4.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB1B0.inc", virtual void sub_080AB1B0());
@@ -1034,7 +1034,7 @@ public:
     MrGenetor(u16 idx, u16 id);
     virtual ~MrGenetor() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB100.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB100.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AB03C.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AAFD8.inc", virtual void sub_080AAFD8());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AAFA4.inc", virtual void sub_080AAFA4());
@@ -1136,7 +1136,7 @@ public:
     NewFassad(u16 idx, u16 id);
     virtual ~NewFassad() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AA314.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080AA314.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AA2D4.inc", virtual void sub_080AA2D4());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AA1F8.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080AA19C.inc", virtual void sub_080AA19C());
@@ -1191,7 +1191,7 @@ public:
     EerieSmile3rd(u16 idx, u16 id);
     virtual ~EerieSmile3rd() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9B14.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9B14.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9A90.inc", Action* calcAction() override);
 };
 
@@ -1200,7 +1200,7 @@ public:
     EerieSmile1st(u16 idx, u16 id);
     virtual ~EerieSmile1st() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9A0C.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9A0C.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A99AC.inc", Action* calcAction() override);
 };
 
@@ -1217,7 +1217,7 @@ public:
     EerieSmile2nd(u16 idx, u16 id);
     virtual ~EerieSmile2nd() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A98E0.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A98E0.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9890.inc", Action* calcAction() override);
 };
 
@@ -1234,7 +1234,7 @@ public:
     EerieSmile4th(u16 idx, u16 id);
     virtual ~EerieSmile4th() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A97CC.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A97CC.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9748.inc", Action* calcAction() override);
 };
 
@@ -1251,7 +1251,7 @@ public:
     BarrierTrio(u16 idx, u16 id);
     virtual ~BarrierTrio() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9648.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9648.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9544.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9518.inc", virtual void sub_080A9518());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A9424.inc", virtual void sub_080A9424());
@@ -1324,7 +1324,7 @@ public:
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A820C.inc", virtual void sub_080A820C());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A80B4.inc", virtual void sub_080A80B4());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A7EFC.inc", bool onAction(Action* a) override);
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A7DE0.inc", void monster_3f8() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A7DE0.inc", void monster_3f8(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A7DA0.inc", virtual void sub_080A7DA0());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A7D14.inc", bool removeOneStatus(Status::Type type) override);
 
@@ -1392,7 +1392,7 @@ public:
     NaturalKillerCyborg(u16 idx, u16 id);
     virtual ~NaturalKillerCyborg() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A7648.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A7648.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A7608.inc", virtual void sub_080A7608());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A751C.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A74E4.inc", virtual void sub_080A74E4());
@@ -1417,7 +1417,7 @@ public:
     virtual ~MechaPorky() override {}
 
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6CB0.inc", void onKill() override);
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6C40.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6C40.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6C00.inc", virtual void sub_080A6C00());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6BC4.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6B9C.inc", virtual void sub_080A6B9C());
@@ -1435,7 +1435,7 @@ public:
     virtual ~MechaPorky0607() override {}
 
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6B18.inc", void onKill() override);
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6AA8.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6AA8.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6A68.inc", virtual void sub_080A6A68());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A6A2C.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A69E8.inc", virtual void sub_080A69E8());
@@ -1491,7 +1491,7 @@ public:
     MaskedMan2nd(u16 idx, u16 id);
     virtual ~MaskedMan2nd() override {}
 
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5FC8.inc", void monster_3f0() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5FC8.inc", void monster_3f0(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5F8C.inc", Action* calcAction() override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5F3C.inc", virtual void sub_080A5F3C());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5EA4.inc", virtual void sub_080A5EA4());
@@ -1501,7 +1501,7 @@ public:
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5B10.inc", virtual void sub_080A5B10());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5AD4.inc", void unit_e8(Action* a) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5A94.inc", virtual void sub_080A5A94());
-    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5A4C.inc", void monster_3f8() override);
+    ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5A4C.inc", void monster_3f8(Unit* unit) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A5A00.inc", void setHP(s32 value) override);
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A59D0.inc", virtual void sub_080A59D0());
     ASM_FUNC("asm/non_matching/monsterImpl/sub_080A59BC.inc", virtual void sub_080A59BC());
@@ -1537,8 +1537,18 @@ public:
 
 FACTORY(DefaultMonster, (u16 idx, u16 id), (idx, id));
 
-ASM_FUNC("asm/non_matching/monsterImpl/sub_080A187C.inc", inline void sub_080A187C(Base* base, Clock* clock));
-ASM_FUNC("asm/non_matching/monsterImpl/sub_080A184C.inc", inline void sub_080A184C(Base* base, Clock* clock));
+// hack: should really be DefaultMonster::callback(UnitTurnBegin/End&) but callback format requires we do it like this for now
+inline void sub_080A187C(Base* base, Event* event) {
+    if (sub_080726B8() != true) {
+        static_cast<DefaultMonster*>(base)->monster_3f0(reinterpret_cast<UnitTurnBegin*>(event)->unit());
+    }
+}
+
+inline void sub_080A184C(Base* base, Event* event) {
+    if (sub_080726B8() != true) {
+        static_cast<DefaultMonster*>(base)->monster_3f8(reinterpret_cast<UnitTurnEnd*>(event)->unit());
+    }
+}
 
 // hack: reference the callback funcs so they get emitted in the first place
 ClockData monsterThing = {0xFFFF0000, sub_080A187C};

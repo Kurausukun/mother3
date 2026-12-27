@@ -111,13 +111,13 @@ public:
 
 FACTORY(DefaultPlayer, (u16 idx, u16 id), (idx, id));
 
-// hack: should really be (DefaultPlayer*, Unit*) but callback format requires we do it like this for now
-inline void sub_0809BED4(Base* base, Clock* clock) {
-    static_cast<DefaultPlayer*>(base)->nullsub_52(reinterpret_cast<UnitTurnBegin*>(clock)->unit());
+// hack: should really be DefaultPlayer::callback(UnitTurnBegin/End&) but callback format requires we do it like this for now
+inline void sub_0809BED4(Base* base, Event* event) {
+    static_cast<DefaultPlayer*>(base)->nullsub_52(reinterpret_cast<UnitTurnBegin*>(event)->unit());
 }
 
-inline void sub_0809BEB4(Base* base, Clock* clock) {
-    static_cast<DefaultPlayer*>(base)->nullsub_53(reinterpret_cast<UnitTurnEnd*>(clock)->unit());
+inline void sub_0809BEB4(Base* base, Event* event) {
+    static_cast<DefaultPlayer*>(base)->nullsub_53(reinterpret_cast<UnitTurnEnd*>(event)->unit());
 }
 
 // hack: reference the callback funcs so they get emitted in the first place

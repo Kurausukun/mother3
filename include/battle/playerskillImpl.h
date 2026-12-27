@@ -14,7 +14,7 @@
 #include "global.h"
 
 extern "C" void sub_08073270();
-extern "C" void* sub_08074614();
+extern "C" Sound* sub_08074614();
 extern u32 gUnknown_02002210;
 extern u32 gUnknown_02002214;
 
@@ -196,7 +196,7 @@ public:
     virtual bool sub_0809EAA4(Monster*);
     virtual void sub_0809E954(Monster*);
     virtual void sub_0809E910();
-    virtual void sub_0809E8F0();
+    virtual bool sub_0809E8F0(s32 state, bool force);
 
     /* 0x4C */ u32 _4C;  // unconfirmed filler
     /* 0x50 */ u32 _50;
@@ -209,10 +209,65 @@ public:
 FACTORY(DefaultPlayerSkill, (u16 id, Unit* user), (id, user));
 FACTORY(Bash, (u16 id, Unit* user), (id, user));
 
-ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809D838.inc", inline void sub_0809D838(Base* base, Clock* clock));
-ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809D7D4.inc", inline void sub_0809D7D4(Base* base, Clock* clock));
-ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809D728.inc", inline void sub_0809D728(Base* base, Clock* clock));
-ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809D6B8.inc", inline void sub_0809D6B8(Base* base, Clock* clock));
+
+// hack: should really be DefaultGuest::callback(Event&) but callback format requires we do it like this for now
+// RhythmIn
+inline void sub_0809D838(Base* base, Event* rhythmin) {
+    Bash* bash = static_cast<Bash*>(base);
+    if (bash->_58 == 1) {
+        bash->sub_0809E8F0(2, false);
+    }
+}
+
+// RhythmOut
+inline void sub_0809D7D4(Base* base, Event* rhythmout) {
+    Bash* bash = static_cast<Bash*>(base);
+    switch (bash->_58) {
+    case 2:
+        bash->sub_0809E8F0(4, false);
+        break;
+    case 3:
+        bash->sub_0809E8F0(1, false);
+        break;
+    case 0:
+    case 1:
+    case 4:
+        break;
+    }
+}
+
+// AKeyPress / LKeyPress
+inline void sub_0809D728(Base* base, Event* keypress) {
+    Bash* bash = static_cast<Bash*>(base);
+    switch (bash->_58) {
+    case 1:
+        bash->sub_0809E8F0(4, false);
+        break;
+    case 2:
+        if ((u8)bash->sub_0809ED04(bash->getTarget(0)) == true) {
+            bash->sub_0809E8F0(3, false);
+        } else {
+            bash->sub_0809E8F0(4, false);
+        }
+        break;
+    case 3:
+        bash->sub_0809E8F0(4, false);
+        break;
+    case 0:
+    case 4:
+        break;
+    }
+}
+
+// AppClock
+inline void sub_0809D6B8(Base* base, Event* appclock) {
+    if (sub_08074614() != NULL) {
+        static_cast<Bash*>(base)->mSound.setTempo(sub_08074614()->getTempo());
+    }
+    if (sub_08074614() == NULL || sub_08074614()->isPlaying() != true) {
+        static_cast<Bash*>(base)->sub_0809E8F0(4, false);
+    }
+}
 
 ClockData playerSkillThing = {0xFFFF0000, sub_0809D838};
 ClockData playerSkillThing2 = {0xFFFF0000, sub_0809D7D4};
@@ -341,7 +396,14 @@ ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809EAF0__4Bash.inc", inline bool
 ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809EAA4__4Bash.inc", inline bool Bash::sub_0809EAA4(Monster*));
 ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809E954__4Bash.inc", inline void Bash::sub_0809E954(Monster*));
 ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809E910__4Bash.inc", inline void Bash::sub_0809E910());
-ASM_FUNC("asm/non_matching/playerskillImpl/sub_0809E8F0__4Bash.inc", inline void Bash::sub_0809E8F0());
+
+inline bool Bash::sub_0809E8F0(s32 state, bool force){
+    if (_58 != state || force == 1){
+        _58 = state;
+        return 1;
+    }
+    return 0;
+}
 
 inline WallStaple::WallStaple(u16 id, Unit* user) : DusterSkill(id, user) {}
 inline WallStaple::~WallStaple() {}

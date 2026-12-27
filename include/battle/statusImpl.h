@@ -14,7 +14,7 @@ extern "C" void PlayAnimation(u16, Unit*, Unit*);
 extern "C" bool sub_08073E3C(Unit*, u32, u32);
 extern "C" s32 sub_0807066C(s32, s32);
 extern "C" void hitPlayer(Unit*, u32, u32);
-extern "C" void InitHeal(Unit*, u32, bool);
+extern "C" void InitHeal(Unit*, u32, u32);
 
 class StatusFactory {
 public:
