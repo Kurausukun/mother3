@@ -65,7 +65,7 @@ sub_08085C98:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	add r2, sp, #8
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r1, r8
 	str r1, [sp, #0x24]
 	add r0, sp, #8

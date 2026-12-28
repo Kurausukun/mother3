@@ -1,5 +1,6 @@
 // Auto-generated source file
 #include "global.h"
+#include "battle/unitTarget.h"
 
 extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08076B30.inc", void sub_08076B30());
 extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08076BBC.inc", void sub_08076BBC());
@@ -22,14 +23,14 @@ extern "C" ASM_FUNC("asm/non_matching/rom2/sub_0807739C.inc", void sub_0807739C(
 extern "C" ASM_FUNC("asm/non_matching/rom2/sub_0807747C.inc", void sub_0807747C());
 extern "C" ASM_FUNC("asm/non_matching/rom2/sub_080774BC.inc", void sub_080774BC());
 extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08077590.inc", void sub_08077590());
-extern "C" ASM_FUNC("asm/non_matching/rom2/sub_080775E8.inc", void sub_080775E8());
-extern "C" ASM_FUNC("asm/non_matching/rom2/sub_0807762C.inc", void sub_0807762C());
-extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08077670.inc", void sub_08077670());
-extern "C" ASM_FUNC("asm/non_matching/rom2/sub_080776AC.inc", void sub_080776AC());
-extern "C" ASM_FUNC("asm/non_matching/rom2/sub_080776E8.inc", void sub_080776E8());
-extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08077704.inc", void sub_08077704());
-extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08077898.inc", void sub_08077898());
-extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08077A48.inc", void sub_08077A48());
+ASM_FUNC("asm/non_matching/rom2/sub_080775E8.inc", void UnitTargetChoice::cbLeftKeyPress(Event& event));
+ASM_FUNC("asm/non_matching/rom2/sub_0807762C.inc", void UnitTargetChoice::cbRightKeyPress(Event& event));
+ASM_FUNC("asm/non_matching/rom2/sub_08077670.inc", void UnitTargetChoice::cbAKeyPress(Event& event));
+ASM_FUNC("asm/non_matching/rom2/sub_080776AC.inc", void UnitTargetChoice::cbBKeyPress(Event& event));
+ASM_FUNC("asm/non_matching/rom2/sub_080776E8.inc", void UnitTargetChoice::cbSuspend(Suspend& event));
+ASM_FUNC("asm/non_matching/rom2/sub_08077704.inc", void UnitTargetChoice::cbUnitJoin(UnitMove& event));
+ASM_FUNC("asm/non_matching/rom2/sub_08077898.inc", void UnitTargetChoice::cbUnitLeave(UnitMove& event));
+ASM_FUNC("asm/non_matching/rom2/sub_08077A48.inc", void UnitTargetChoice::cbResume(Resume& event));
 extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08077A64.inc", void sub_08077A64());
 extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08077CF0__16UnitTargetChoiceP4UnitUi.inc", void sub_08077CF0__16UnitTargetChoiceP4UnitUi());
 extern "C" ASM_FUNC("asm/non_matching/rom2/sub_08077D8C.inc", void sub_08077D8C());

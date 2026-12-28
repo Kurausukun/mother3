@@ -124,6 +124,10 @@ public:
     virtual bool monster_2c8(Action*);
     virtual void onRoundBegin();
     virtual void onRoundEnd();
+
+    void cbRoundBegin(RoundBegin& event);
+    void cbRoundEnd(RoundEnd& event);
+    
     virtual u32 scaledExperience();
     virtual u32 calcItemDrop();
     virtual u32 scaledMoney();

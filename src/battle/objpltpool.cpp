@@ -4,7 +4,7 @@
 MANAGER_IMPL(ObjPltPool)
 
 ObjPltPool::ObjPltPool() {
-    listen(ClockManager::get(), SysClock(), callback_clear__10ObjPltPool);
+    listen(ClockManager::get(), SysClock(), (Callback)&ObjPltPool::clear);
 }
 
 ObjPltPool::~ObjPltPool() {}

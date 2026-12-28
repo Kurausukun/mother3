@@ -5,9 +5,6 @@
 #include "global.h"
 #include "gba/gba.h"
 
-extern const ClockData callback_update__9ObjEngineP5Clock;
-extern const ClockData callback_updateFader__9ObjEngineP5Clock;
-
 MANAGER_IMPL(ObjEngine);
 
 ObjEngine::ObjEngine() {
@@ -18,8 +15,8 @@ ObjEngine::ObjEngine() {
     gengine->andDispCnt(~(DISPCNT_OBJ_ON | DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_HOFF));
     gengine->orDispCnt(DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
 
-    listen(ClockManager::get(), SysClock(), callback_update__9ObjEngineP5Clock);
-    listen(ClockManager::get(), PostSysClock(), callback_updateFader__9ObjEngineP5Clock);
+    listen(ClockManager::get(), SysClock(), (Callback)&ObjEngine::update);
+    listen(ClockManager::get(), PostSysClock(), (Callback)&ObjEngine::updateFader);
 
     ObjChrPoolManager::makeInstance();
     ObjPltPoolManager::makeInstance();

@@ -20,7 +20,8 @@ public:
 
 struct Event;
 
-typedef void (*Callback)(Base*, Event*);
+// previously ClockData, this is a Pointer to Member Function for registering callbacks with Base::listen
+typedef void (Base::*Callback)(Base&);
 
 struct Listener {
     ~Listener() {}
@@ -28,7 +29,7 @@ struct Listener {
     Base* sender;
     Base* trigger;
     Base* receiver;
-    void (Base::*callback)(Base&);
+    Callback callback;
     u32 flags;
 };
 
@@ -37,11 +38,6 @@ struct Dispatcher {
 
     void* _0;
     Vector<Listener*> listeners;
-};
-
-struct ClockData {
-    u32 mask;
-    Callback callback;
 };
 
 class Base {
@@ -54,9 +50,9 @@ public:
     virtual s32 base_24();
     virtual void base_2c();
     virtual void base_34();
-    virtual void listen(void* target, const Base& trigger, ClockData callback);
+    virtual void listen(void* target, const Base& trigger, Callback callback);
     virtual void base_44();
-    virtual void base_4c(void* target, const Base& trigger, ClockData callback);
+    virtual void base_4c(void* target, const Base& trigger, Callback callback);
     virtual void emit(const Base& clock);
     virtual void base_5c();
     virtual void clearNullOutgoing();

@@ -337,7 +337,7 @@ extern "C" s32 randS32_(u32, u32);
 extern "C" s32 randS32(s32, s32);
 extern "C" void PlayAnimation(u16, Unit*, Unit*);
 extern "C" void PlayAnimationForEach(u16, Unit*, s32, Unit**);
-extern "C" void setsleep(u32);
+extern "C" void setsleep(s32);
 extern "C" PartyInfo* getPartyInfo();
 extern "C" GuestInfo* getGuestInfo();
 extern "C" MonsterInfo* getMonsterInfo();

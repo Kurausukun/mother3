@@ -49,7 +49,4 @@ public:
 };
 MANAGER_DECL_INLINE(ObjPltPool)
 
-extern const ClockData callback_clear__10ObjPltPool;
-extern const ClockData callback_clear__10ObjChrPool;
-
 #endif  // BATTLE_OBJPOOL_H

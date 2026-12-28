@@ -119,7 +119,7 @@ _0808E3AC:
 	adds r3, r4, #0
 	adds r0, r7, #0
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r2, sb
 	str r2, [sp, #0x20]
 	add r0, sp, #4
@@ -134,7 +134,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r0, sb
 	str r0, [sp, #0x20]
 	add r0, sp, #4
@@ -149,7 +149,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r1, sb
 	str r1, [sp, #0x20]
 	add r0, sp, #4
@@ -164,7 +164,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r2, sb
 	str r2, [sp, #0x20]
 	add r0, sp, #4
@@ -179,7 +179,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r0, sb
 	str r0, [sp, #0x20]
 	add r0, sp, #4
@@ -194,7 +194,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r1, sb
 	str r1, [sp, #0x20]
 	add r0, sp, #4
@@ -209,7 +209,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r2, sb
 	str r2, [sp, #0x20]
 	add r0, sp, #4
@@ -224,7 +224,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r0, sb
 	str r0, [sp, #0x20]
 	add r0, sp, #4
@@ -239,7 +239,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r1, sb
 	str r1, [sp, #0x20]
 	add r0, sp, #4
@@ -254,7 +254,7 @@ _0808E3AC:
 	adds r0, r7, #0
 	mov r1, r8
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r2, sb
 	str r2, [sp, #0x20]
 	add r0, sp, #4

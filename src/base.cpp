@@ -32,8 +32,8 @@ void Base::base_2c() {}
 
 void Base::base_34() {}
 
-extern "C" NAKED void listen__4BasePvRC4BaseG9ClockData(void* target, const Base& trigger,
-                                                        ClockData callback) {
+extern "C" NAKED void listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v(void* target, const Base& trigger,
+                                                        Callback callback) {
     asm_unified("\n\
 	sub sp, #4\n\
 	push {r4, r5, r6, r7, lr}\n\
@@ -465,8 +465,8 @@ void Base::base_44() {
 // defined as extern "C" NAKED,
 // not void Base::base_4c(), because agbcc emits a extra str r3, [sp]
 
-extern "C" NAKED void base_4c__4BasePvRC4BaseG9ClockData(void* target, const Base& trigger,
-                                                         ClockData callback) {
+extern "C" NAKED void base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v(void* target, const Base& trigger,
+                                                         Callback callback) {
     asm_unified("\n\
 	sub sp, #4\n\
 	push {r4, r5, r6, r7, lr}\n\

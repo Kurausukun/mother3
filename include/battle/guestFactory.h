@@ -5,8 +5,6 @@
 #include "factory.h"
 #include "guest.h"
 
-extern const ClockData callback_unitturnbegin_DefaultGuest;
-extern const ClockData callback_unitturnend_DefaultGuest;
 
 class DefaultGuest : public Guest {
 public:
@@ -18,6 +16,9 @@ public:
     ASM_FUNC("asm/non_matching/guestImpl/onAction__12DefaultGuestP6Action.inc", bool onAction(Action* a) override);
     ASM_FUNC("asm/non_matching/guestImpl/_f8__12DefaultGuest.inc", virtual void _f8());
     ASM_FUNC("asm/non_matching/guestImpl/_100__12DefaultGuest.inc", virtual void _100());
+
+    void cbUnitTurnBegin(UnitTurnBegin& event);
+    void cbUnitTurnEnd(UnitTurnEnd& event);
     
 private:
     s32 _104;
@@ -100,17 +101,13 @@ public:
 
 FACTORY(DefaultGuest, (u16 id), (id));
 
-// hack: should really be DefaultGuest::callback(UnitTurnBegin/End&) but callback format requires we do it like this for now
-inline void sub_0809FD08(Base* base, Event* event) {
-    static_cast<DefaultGuest*>(base)->_e8(reinterpret_cast<UnitTurnBegin*>(event)->unit());
+inline void DefaultGuest::cbUnitTurnBegin(UnitTurnBegin& event) {
+    _e8(event.unit());
 }
 
-inline void sub_0809FCE8(Base* base, Event* event) {
-    static_cast<DefaultGuest*>(base)->_f0(reinterpret_cast<UnitTurnEnd*>(event)->unit());
+inline void DefaultGuest::cbUnitTurnEnd(UnitTurnEnd& event) {
+    _f0(event.unit());
 }
-
-ClockData thing = {0xFFFF0000, sub_0809FD08}; // hack: reference the callback funcs so they get emitted in the first place
-ClockData thing2 = {0xFFFF0000, sub_0809FCE8};
 
 FACTORY(Thomas, (u16 id), (id));
 FACTORY(Fuel, (u16 id), (id));
@@ -120,8 +117,8 @@ FACTORY(Fassad, (u16 id), (id));
 FACTORY(Ionia, (u16 id), (id));
 
 inline DefaultGuest::DefaultGuest(u16 id) : Guest(id), _104(0) {
-    listen(BattleManager::get(), UnitTurnBegin(), callback_unitturnbegin_DefaultGuest);
-    listen(BattleManager::get(), UnitTurnEnd(), callback_unitturnend_DefaultGuest);
+    listen(BattleManager::get(), UnitTurnBegin(), (Callback)&DefaultGuest::cbUnitTurnBegin);
+    listen(BattleManager::get(), UnitTurnEnd(), (Callback)&DefaultGuest::cbUnitTurnEnd);
 }
 inline Thomas::Thomas(u16 id) : DefaultGuest(id) {}
 inline Fuel::Fuel(u16 id) : DefaultGuest(id) {}

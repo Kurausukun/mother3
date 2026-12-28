@@ -52,7 +52,16 @@ public:
 
     void sub_08077CF0(Unit*, u32);
 
-    // private:
+    void cbLeftKeyPress(Event& event);
+    void cbRightKeyPress(Event& event);
+    void cbAKeyPress(Event& event);
+    void cbBKeyPress(Event& event);
+    void cbSuspend(Suspend& event);
+    void cbUnitJoin(UnitMove& event);
+    void cbUnitLeave(UnitMove& event);
+    void cbResume(Resume& event);
+
+private:
     Vector<void*> _44;
     Vector<void*> _50;
     u8 _5c;

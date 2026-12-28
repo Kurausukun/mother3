@@ -230,6 +230,8 @@ struct UnitDie : UnitMove {
 // Since the inline destructors live in the linkonce section (inst2.inc right now)
 // this is a temp hack so they don't get emitted in unit.o
 #ifndef BATTLE_UNIT_LINKONCE_HACK
+inline Suspend::~Suspend() {}
+inline Resume::~Resume() {}
 inline UnitJoin::~UnitJoin() {}
 inline UnitRevive::~UnitRevive() {}
 inline UnitEscape::~UnitEscape() {}

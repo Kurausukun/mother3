@@ -25,8 +25,6 @@ extern "C" void makeInstance__16FntSystemManager();
 
 extern IrqTable gIntrHandlers;
 
-extern ClockData gUnknown_080F24D8;
-
 void* operator new(size_t size, void* ptr);
 
 struct SystemAllocator : FitAllocator {
@@ -187,7 +185,7 @@ System::System() {
 
     this->mHandle = new SARHandle();
 
-    this->listen(ClockManager::get(), AppClock(), gUnknown_080F24D8);
+    this->listen(ClockManager::get(), AppClock(), (Callback)&System::update);
 }
 
 System::~System() {
@@ -281,10 +279,10 @@ int System::sub_0805D6F8(int arg1) {
     return 0;
 }
 
-void system_callback(System* system) {
+void System::update(AppClock& event) {
     SystemAllocator::instance()->defragment();
     incrementSavePlaytime();
-    system->checkResetKeys();
+    checkResetKeys();
 }
 
 void System::checkResetKeys() {

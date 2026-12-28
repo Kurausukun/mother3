@@ -89,6 +89,9 @@ public:
 
     bool fieldSet(s32 value, bool force);
 
+    void cbUnitJoin(UnitMove& move);
+    void cbUnitLeave(UnitMove& move);
+
     Unit* _20;
     Unit* mUser;
     Vector<Unit*> mPrevTargets;

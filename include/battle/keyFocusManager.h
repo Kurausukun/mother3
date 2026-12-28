@@ -30,9 +30,12 @@ public:
 
     virtual void sub_08072424(KeyFocuser*);
     virtual void sub_0807248C();
+    virtual KeyFocuser* getLastFocuser();
+
+    void cbKeyPress(Event& event);
 
 private:
-    Vector<u32> mUnk;
+    Vector<KeyFocuser*> mFocusers;
 };
 MANAGER_DECL(KeyFocusManager);
 

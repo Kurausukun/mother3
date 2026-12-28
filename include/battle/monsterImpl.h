@@ -8,8 +8,6 @@
 #include "enums.h"
 #include "factory.h"
 
-extern const ClockData callback_unitturnbegin_DefaultMonster;
-extern const ClockData callback_unitturnend_DefaultMonster;
 
 extern "C" Action* getMonsterSkill(u32, Unit*);
 extern s32 gUnknown_080F8E6C[];
@@ -40,6 +38,9 @@ public:
 
     virtual void monster_3f0(Unit* unit) {}
     virtual void monster_3f8(Unit* unit) {}
+
+    void cbUnitTurnBegin(UnitTurnBegin& event);
+    void cbUnitTurnEnd(UnitTurnEnd& event);
 
     Action* calcAction() override {
         if (numSkills() > 0) {
@@ -1537,22 +1538,17 @@ public:
 
 FACTORY(DefaultMonster, (u16 idx, u16 id), (idx, id));
 
-// hack: should really be DefaultMonster::callback(UnitTurnBegin/End&) but callback format requires we do it like this for now
-inline void sub_080A187C(Base* base, Event* event) {
+inline void DefaultMonster::cbUnitTurnBegin(UnitTurnBegin& event) {
     if (sub_080726B8() != true) {
-        static_cast<DefaultMonster*>(base)->monster_3f0(reinterpret_cast<UnitTurnBegin*>(event)->unit());
+        monster_3f0(event.unit());
     }
 }
 
-inline void sub_080A184C(Base* base, Event* event) {
+inline void DefaultMonster::cbUnitTurnEnd(UnitTurnEnd& event) {
     if (sub_080726B8() != true) {
-        static_cast<DefaultMonster*>(base)->monster_3f8(reinterpret_cast<UnitTurnEnd*>(event)->unit());
+        monster_3f8(event.unit());
     }
 }
-
-// hack: reference the callback funcs so they get emitted in the first place
-ClockData monsterThing = {0xFFFF0000, sub_080A187C};
-ClockData monsterThing2 = {0xFFFF0000, sub_080A184C};
 
 FACTORY(ReconstructedCaribou, (u16 idx, u16 id), (idx, id));
 FACTORY(MechaDrago, (u16 idx, u16 id), (idx, id));
@@ -1632,8 +1628,8 @@ FACTORY(MaskedMan3rd, (u16 idx, u16 id), (idx, id));
 inline DefaultMonster::DefaultMonster(u16 idx, u16 id) : Monster(idx, id) {
     mLastAction = 0;
     mActionCount = 0;
-    listen(BattleManager::get(), UnitTurnBegin(), callback_unitturnbegin_DefaultMonster);
-    listen(BattleManager::get(), UnitTurnEnd(), callback_unitturnend_DefaultMonster);
+    listen(BattleManager::get(), UnitTurnBegin(), (Callback)&DefaultMonster::cbUnitTurnBegin);
+    listen(BattleManager::get(), UnitTurnEnd(), (Callback)&DefaultMonster::cbUnitTurnEnd);
 }
 inline ReconstructedCaribou::ReconstructedCaribou(u16 idx, u16 id) : DefaultMonster(idx, id) {}
 inline MechaDrago::MechaDrago(u16 idx, u16 id) : DefaultMonster(idx, id), mWarCryCount(0), mFlameShotCount(0), mPlayerUsedFang(0) {}

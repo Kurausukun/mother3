@@ -4,7 +4,7 @@
 MANAGER_IMPL(ObjChrPool)
 
 ObjChrPool::ObjChrPool() {
-    listen(ClockManager::get(), SysClock(), callback_clear__10ObjChrPool);
+    listen(ClockManager::get(), SysClock(), (Callback)&ObjChrPool::clear);
 }
 
 ObjChrPool::~ObjChrPool() {}

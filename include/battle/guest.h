@@ -1,6 +1,7 @@
 #ifndef BATTLE_GUEST_H
 #define BATTLE_GUEST_H
 
+#include "battle.h"
 #include "battle/guestSkill.h"
 #include "battle/unit.h"
 #include "singleton.h"
@@ -51,6 +52,9 @@ public:
     virtual bool guest_2e8(Action* action);
     virtual void onRoundBegin();
     virtual void onRoundEnd();
+
+    void cbRoundBegin(RoundBegin& event);
+    void cbRoundEnd(RoundEnd& event);
     
 
     void object_8(s32 r0) override;

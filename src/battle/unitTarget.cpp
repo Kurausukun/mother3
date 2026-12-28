@@ -15,15 +15,6 @@ extern "C" Player* getPlayerByID(u16);
 extern "C" s32 Remainder(s32, s32);
 extern "C" PartyInfo* getPartyInfo();
 
-extern const ClockData callback_sub_080775E8;
-extern const ClockData callback_sub_0807762C;
-extern const ClockData callback_sub_08077670;
-extern const ClockData callback_sub_080776AC;
-extern const ClockData callback_sub_080776E8;
-extern const ClockData callback_sub_08077704;
-extern const ClockData callback_sub_08077898;
-extern const ClockData callback_sub_08077A48;
-
 UnitTarget::UnitTarget(u16 target, Unit* unit) {
     mInfo = &gUnitTargetData[target];
     mUnit = unit;
@@ -316,30 +307,27 @@ s32 UnitTarget::attackdata_120(Unit* unit) const {
     return _38.indexOf(unit);
 }
 
-extern "C" NONMATCH("asm/non_matching/unitTargetChoice/__16UnitTargetChoiceUsP4Unit.inc",
-                    void __16UnitTargetChoiceUsP4Unit(UnitTargetChoice* thisx, u16 target,
-                                                      Unit* unit)) {
-    thisx->_5c = 0;
-    thisx->_60 = 1;
-    thisx->_64 = 0;
+UnitTargetChoice::UnitTargetChoice(u16 target, Unit* unit) : UnitTarget(target, unit) {
+    _5c = 0;
+    _60 = 1;
+    _64 = 0;
 
-    thisx->listen(&thisx->mKeyFocuser, LeftKeyPress(), callback_sub_080775E8);
-    thisx->listen(&thisx->mKeyFocuser, LeftKeyLongPress(), callback_sub_080775E8);
-    thisx->listen(&thisx->mKeyFocuser, RightKeyPress(), callback_sub_0807762C);
-    thisx->listen(&thisx->mKeyFocuser, RightKeyLongPress(), callback_sub_0807762C);
-    thisx->listen(&thisx->mKeyFocuser, AKeyPress(), callback_sub_08077670);
-    thisx->listen(&thisx->mKeyFocuser, AKeyLongPress(), callback_sub_08077670);
-    thisx->listen(&thisx->mKeyFocuser, LKeyPress(), callback_sub_08077670);
-    thisx->listen(&thisx->mKeyFocuser, LKeyLongPress(), callback_sub_08077670);
-    thisx->listen(&thisx->mKeyFocuser, BKeyPress(), callback_sub_080776AC);
-    thisx->listen(getPartyInfo(), Suspend(), callback_sub_080776E8);
-    thisx->listen(getPartyInfo(), UnitJoin(), callback_sub_08077704);
-    thisx->listen(getPartyInfo(), UnitRevive(), callback_sub_08077704);
-    thisx->listen(getPartyInfo(), UnitEscape(), callback_sub_08077898);
-    thisx->listen(getPartyInfo(), UnitDie(), callback_sub_08077898);
-    thisx->listen(getPartyInfo(), Resume(), callback_sub_08077A48);
+    listen(&mKeyFocuser, LeftKeyPress(), (Callback)&UnitTargetChoice::cbLeftKeyPress);
+    listen(&mKeyFocuser, LeftKeyLongPress(), (Callback)&UnitTargetChoice::cbLeftKeyPress);
+    listen(&mKeyFocuser, RightKeyPress(), (Callback)&UnitTargetChoice::cbRightKeyPress);
+    listen(&mKeyFocuser, RightKeyLongPress(), (Callback)&UnitTargetChoice::cbRightKeyPress);
+    listen(&mKeyFocuser, AKeyPress(), (Callback)&UnitTargetChoice::cbAKeyPress);
+    listen(&mKeyFocuser, AKeyLongPress(), (Callback)&UnitTargetChoice::cbAKeyPress);
+    listen(&mKeyFocuser, LKeyPress(), (Callback)&UnitTargetChoice::cbAKeyPress);
+    listen(&mKeyFocuser, LKeyLongPress(), (Callback)&UnitTargetChoice::cbAKeyPress);
+    listen(&mKeyFocuser, BKeyPress(), (Callback)&UnitTargetChoice::cbBKeyPress);
+    listen(getPartyInfo(), Suspend(), (Callback)&UnitTargetChoice::cbSuspend);
+    listen(getPartyInfo(), UnitJoin(), (Callback)&UnitTargetChoice::cbUnitJoin);
+    listen(getPartyInfo(), UnitRevive(), (Callback)&UnitTargetChoice::cbUnitJoin);
+    listen(getPartyInfo(), UnitEscape(), (Callback)&UnitTargetChoice::cbUnitLeave);
+    listen(getPartyInfo(), UnitDie(), (Callback)&UnitTargetChoice::cbUnitLeave);
+    listen(getPartyInfo(), Resume(), (Callback)&UnitTargetChoice::cbResume);
 }
-END_NONMATCH
 
 UnitTargetChoice::~UnitTargetChoice() {
     for (int i = 0; i < _154.size(); i++) {

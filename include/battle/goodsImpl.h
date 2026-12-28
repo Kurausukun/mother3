@@ -11,7 +11,6 @@
 
 extern "C" bool typeIsMonster(Unit*);
 extern "C" Monster* dynaCastMonster(Unit*);
-extern "C" void setsleep(u32);
 extern "C" void PlaySoundBlocking(u32);
 extern "C" Monster* sub_08072EE4(u16);
 extern "C" void playSound(u16);

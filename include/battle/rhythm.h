@@ -68,7 +68,7 @@ struct RhythmBgm : Sound {
     u16 sub_08074854(u16 songNum);
     const RhythmInfo* GetRhythmDataBySongNum(u16 songNum);
     void sub_0807489C();
-    void sub_080748C8();
+    void update();
 
     u32 _38;
     const RhythmInfo* rhythmData;  // 0x3c

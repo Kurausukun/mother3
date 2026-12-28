@@ -44,10 +44,10 @@ gThreeDigitDisplayTable:
 const_classname_System:
     .incbin "baserom.gba", 0x000F24D0, 0x8
 
-    .global gUnknown_080F24D8
-gUnknown_080F24D8:
-    .4byte 0xFFFF0000
-    .4byte system_callback__FP6System+1
+
+    @ system.o(.rodata) goes here
+    .section .rodata.after_system
+
     .incbin "baserom.gba", 0x000F24E0, 0x454
 
     .global const_classname_RoundBegin
@@ -129,39 +129,15 @@ gUnknown_080F4598:
 gUnknown_080F4C28:
     .incbin "baserom.gba", 0x000F4C28, 0x6A0
 
-    .global callback_unitturnbegin_DefaultPlayer
-callback_unitturnbegin_DefaultPlayer:
-    .4byte 0xFFFF0000
-    .4byte sub_0809BED4__FP4BaseP5Event+1
-
-    .global callback_unitturnend_DefaultPlayer
-callback_unitturnend_DefaultPlayer:
-    .4byte 0xFFFF0000
-    .4byte sub_0809BEB4__FP4BaseP5Event+1
+    @ playerFactory.o(.rodata) goes here
+    .section .rodata.after_playerFactory
 
     .global gUnknown_080F52D8
 gUnknown_080F52D8:
     .incbin "baserom.gba", 0x000F52D8, 0xD0C
 
-    .global gUnknown_080F5FE4
-gUnknown_080F5FE4:
-    .4byte 0xFFFF0000
-    .4byte sub_0809D838__FP4BaseP5Event+1
-
-    .global gUnknown_080F5FEC
-gUnknown_080F5FEC:
-    .4byte 0xFFFF0000
-    .4byte sub_0809D7D4__FP4BaseP5Event+1
-
-    .global gUnknown_080F5FF4
-gUnknown_080F5FF4:
-    .4byte 0xFFFF0000
-    .4byte sub_0809D728__FP4BaseP5Event+1
-
-    .global gUnknown_080F5FFC
-gUnknown_080F5FFC:
-    .4byte 0xFFFF0000
-    .4byte sub_0809D6B8__FP4BaseP5Event+1
+    @ playerSkillFactory.o(.rodata) goes here
+    .section .rodata.after_playerSkillFactory
 
     .global gUnknown_080F6004
 gUnknown_080F6004:
@@ -181,26 +157,15 @@ gUnknown_080F6704:
 const_classname_Guest:
     .incbin "baserom.gba", 0x000F6D2C, 0x60
 
-    .global gUnknown_080F6D8C
-gUnknown_080F6D8C:
-    .4byte 0xFFFF0000
-    .4byte guest_callback1__FP5Guest+1
 
-    .global gUnknown_080F6D94
-gUnknown_080F6D94:
-    .4byte 0xFFFF0000
-    .4byte guest_callback2__FP5Guest+1
+    @ guest.o(.rodata) goes here
+    .section .rodata.after_guest
+
     .incbin "baserom.gba", 0x000F6D9C, 0x680
 
-    .global callback_unitturnbegin_DefaultGuest
-callback_unitturnbegin_DefaultGuest:
-    .4byte 0xFFFF0000
-    .4byte sub_0809FD08__FP4BaseP5Event+1
+    @ guestFactory.o(.rodata) goes here
+    .section .rodata.after_guestFactory
 
-    .global callback_unitturnend_DefaultGuest
-callback_unitturnend_DefaultGuest:
-    .4byte 0xFFFF0000
-    .4byte sub_0809FCE8__FP4BaseP5Event+1
     .incbin "baserom.gba", 0x000F742C, 0xD00
 
     .global gUnknown_080F812C
@@ -217,15 +182,8 @@ gUnknown_080F87B4:
 gUnknown_080F87C8:
     .incbin "baserom.gba", 0x000F87C8, 0x694
 
-    .global callback_unitturnbegin_DefaultMonster
-callback_unitturnbegin_DefaultMonster:
-    .4byte 0xFFFF0000
-    .4byte sub_080A187C__FP4BaseP5Event+1
-
-    .global callback_unitturnend_DefaultMonster
-callback_unitturnend_DefaultMonster:
-    .4byte 0xFFFF0000
-    .4byte sub_080A184C__FP4BaseP5Event+1
+    @ monsterFactory.o(.rodata) goes here
+    .section .rodata.after_monsterFactory
 
     .global gUnknown_080F8E6C
 gUnknown_080F8E6C:

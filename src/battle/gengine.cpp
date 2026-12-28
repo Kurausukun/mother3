@@ -6,8 +6,6 @@
 #include "gba/defines.h"
 #include "gba/io_reg.h"
 
-extern const ClockData callback_update__7GEngineP5Clock;
-
 MANAGER_IMPL(GEngine);
 
 GEngine::GEngine() {
@@ -44,7 +42,7 @@ GEngine::GEngine() {
     mBldAlpha = 0;
     mBldY = 0;
 
-    listen(ClockManager::get(), SysClock(), callback_update__7GEngineP5Clock);
+    listen(ClockManager::get(), SysClock(), (Callback)&GEngine::update);
 }
 
 GEngine::~GEngine() {}

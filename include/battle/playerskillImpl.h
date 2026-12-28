@@ -18,10 +18,6 @@ extern "C" Sound* sub_08074614();
 extern u32 gUnknown_02002210;
 extern u32 gUnknown_02002214;
 
-extern "C" const ClockData gUnknown_080F5FE4;
-extern "C" const ClockData gUnknown_080F5FEC;
-extern "C" const ClockData gUnknown_080F5FF4;
-extern "C" const ClockData gUnknown_080F5FFC;
 
 class PlayerSkillFactory {
 public:
@@ -198,6 +194,11 @@ public:
     virtual void sub_0809E910();
     virtual bool sub_0809E8F0(s32 state, bool force);
 
+    void cbRhythmIn(RhythmIn& event);
+    void cbRhythmOut(RhythmOut& event);
+    void cbAKeyPress(Event& event);
+    void update(AppClock& event);
+
     /* 0x4C */ u32 _4C;  // unconfirmed filler
     /* 0x50 */ u32 _50;
     /* 0x54 */ u32 _54;
@@ -209,25 +210,19 @@ public:
 FACTORY(DefaultPlayerSkill, (u16 id, Unit* user), (id, user));
 FACTORY(Bash, (u16 id, Unit* user), (id, user));
 
-
-// hack: should really be DefaultGuest::callback(Event&) but callback format requires we do it like this for now
-// RhythmIn
-inline void sub_0809D838(Base* base, Event* rhythmin) {
-    Bash* bash = static_cast<Bash*>(base);
-    if (bash->_58 == 1) {
-        bash->sub_0809E8F0(2, false);
+inline void Bash::cbRhythmIn(RhythmIn& event) {
+    if (_58 == 1) {
+        sub_0809E8F0(2, false);
     }
 }
 
-// RhythmOut
-inline void sub_0809D7D4(Base* base, Event* rhythmout) {
-    Bash* bash = static_cast<Bash*>(base);
-    switch (bash->_58) {
+inline void Bash::cbRhythmOut(RhythmOut& event) {
+    switch (_58) {
     case 2:
-        bash->sub_0809E8F0(4, false);
+        sub_0809E8F0(4, false);
         break;
     case 3:
-        bash->sub_0809E8F0(1, false);
+        sub_0809E8F0(1, false);
         break;
     case 0:
     case 1:
@@ -236,22 +231,20 @@ inline void sub_0809D7D4(Base* base, Event* rhythmout) {
     }
 }
 
-// AKeyPress / LKeyPress
-inline void sub_0809D728(Base* base, Event* keypress) {
-    Bash* bash = static_cast<Bash*>(base);
-    switch (bash->_58) {
+inline void Bash::cbAKeyPress(Event& event) {
+    switch (_58) {
     case 1:
-        bash->sub_0809E8F0(4, false);
+        sub_0809E8F0(4, false);
         break;
     case 2:
-        if ((u8)bash->sub_0809ED04(bash->getTarget(0)) == true) {
-            bash->sub_0809E8F0(3, false);
+        if ((u8)sub_0809ED04(getTarget(0)) == true) {
+            sub_0809E8F0(3, false);
         } else {
-            bash->sub_0809E8F0(4, false);
+            sub_0809E8F0(4, false);
         }
         break;
     case 3:
-        bash->sub_0809E8F0(4, false);
+        sub_0809E8F0(4, false);
         break;
     case 0:
     case 4:
@@ -259,20 +252,14 @@ inline void sub_0809D728(Base* base, Event* keypress) {
     }
 }
 
-// AppClock
-inline void sub_0809D6B8(Base* base, Event* appclock) {
+inline void Bash::update(AppClock& event) {
     if (sub_08074614() != NULL) {
-        static_cast<Bash*>(base)->mSound.setTempo(sub_08074614()->getTempo());
+        mSound.setTempo(sub_08074614()->getTempo());
     }
     if (sub_08074614() == NULL || sub_08074614()->isPlaying() != true) {
-        static_cast<Bash*>(base)->sub_0809E8F0(4, false);
+        sub_0809E8F0(4, false);
     }
 }
-
-ClockData playerSkillThing = {0xFFFF0000, sub_0809D838};
-ClockData playerSkillThing2 = {0xFFFF0000, sub_0809D7D4};
-ClockData playerSkillThing3 = {0xFFFF0000, sub_0809D728};
-ClockData playerSkillThing4 = {0xFFFF0000, sub_0809D6B8};
 
 FACTORY(WallStaple, (u16 id, Unit* user), (id, user));
 FACTORY(HypnoPendulum, (u16 id, Unit* user), (id, user));
@@ -341,11 +328,11 @@ inline void Bash::onAttack(Unit* TargetedUnit) {
             KeyFocuser key;  // sp4
 
             if (this->_58 != 4) {
-                this->listen(sub_08074614(), RhythmIn(), gUnknown_080F5FE4);
-                this->listen(sub_08074614(), RhythmOut(), gUnknown_080F5FEC);
-                this->listen((void*)&key, AKeyPress(), gUnknown_080F5FF4);
-                this->listen((void*)&key, LKeyPress(), gUnknown_080F5FF4);
-                this->listen(ClockManager::get(), AppClock(), gUnknown_080F5FFC);
+                this->listen(sub_08074614(), RhythmIn(), (Callback)&Bash::cbRhythmIn);
+                this->listen(sub_08074614(), RhythmOut(), (Callback)&Bash::cbRhythmOut);
+                this->listen((void*)&key, AKeyPress(), (Callback)&Bash::cbAKeyPress);
+                this->listen((void*)&key, LKeyPress(), (Callback)&Bash::cbAKeyPress);
+                this->listen(ClockManager::get(), AppClock(), (Callback)&Bash::update);
                 // 0x246
             }  // its not doing the while check if the first if fails
             this->_58 = sp88;
@@ -353,11 +340,11 @@ inline void Bash::onAttack(Unit* TargetedUnit) {
                 setsleep(1);
             } while (this->_58 != 4);
 
-            this->base_4c(sub_08074614(), RhythmIn(), gUnknown_080F5FE4);
-            this->base_4c(sub_08074614(), RhythmOut(), gUnknown_080F5FEC);
-            this->base_4c((void*)&key, AKeyPress(), gUnknown_080F5FF4);
-            this->base_4c((void*)&key, LKeyPress(), gUnknown_080F5FF4);
-            this->base_4c(ClockManager::get(), AppClock(), gUnknown_080F5FFC);
+            this->base_4c(sub_08074614(), RhythmIn(), (Callback)&Bash::cbRhythmIn);
+            this->base_4c(sub_08074614(), RhythmOut(), (Callback)&Bash::cbRhythmOut);
+            this->base_4c((void*)&key, AKeyPress(), (Callback)&Bash::cbAKeyPress);
+            this->base_4c((void*)&key, LKeyPress(), (Callback)&Bash::cbAKeyPress);
+            this->base_4c(ClockManager::get(), AppClock(), (Callback)&Bash::update);
 
         }  // 37a
     }

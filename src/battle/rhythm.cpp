@@ -12,7 +12,6 @@
 #include "global.h"
 
 extern Intr2 callback_sub_0807489C;
-extern ClockData callback_sub_080748C8;
 extern u32 gBgmHypnosisMappings;
 
 extern "C" s32 sub_08069558(s32 min, s32 max, s32 step, s32 duration);
@@ -245,7 +244,7 @@ RhythmBgm::RhythmBgm(u16 songNum) : Sound(songNum) {
 
     IrcManager::get()->sub_08069A50((u32)this, callback_sub_0807489C);
 
-    listen(ClockManager::get(), AppClock(), callback_sub_080748C8);
+    listen(ClockManager::get(), AppClock(), (Callback)&RhythmBgm::update);
 }
 
 const RhythmInfo* RhythmBgm::GetRhythmDataBySongNum(u16 songNum) {
@@ -311,7 +310,7 @@ void RhythmBgm::sub_0807489C() {
     field_40++;
 }
 
-void RhythmBgm::sub_080748C8() {
+void RhythmBgm::update() {
     if (field_44 < field_48) {
         field_50 = field_40 - field_4C;
         field_4C = field_40;

@@ -10,9 +10,6 @@ extern "C" u16 get_misctext_len(u32);
 
 extern MonsterData gMonsterData[];
 
-extern ClockData callback_sub_08081790;
-extern ClockData callback_sub_080817B0;
-
 static inline s32 maxdrops() {
     return 3;
 }
@@ -35,8 +32,8 @@ Monster::Monster(u16 idx, u16 id) : mNumDrops(0) {
     genDeathMsg();
     mSprite = new BattleSprite(this);
 
-    listen(BattleManager::get(), RoundBegin(), callback_sub_08081790);
-    listen(BattleManager::get(), RoundEnd(), callback_sub_080817B0);
+    listen(BattleManager::get(), RoundBegin(), (Callback)&Monster::cbRoundBegin);
+    listen(BattleManager::get(), RoundEnd(), (Callback)&Monster::cbRoundEnd);
 }
 
 void Monster::resetStats() {
@@ -292,14 +289,14 @@ s32 Monster::getDropChance(s32 idx) const {
     return d.chance;
 }
 
-extern "C" void sub_08081790(Monster* m) {
-    m->onRoundBegin();
+void Monster::cbRoundBegin(RoundBegin& event) {
+    onRoundBegin();
 }
 
 void Monster::onRoundBegin() {}
 
-extern "C" void sub_080817B0(Monster* m) {
-    m->onRoundEnd();
+void Monster::cbRoundEnd(RoundEnd& event) {
+    onRoundEnd();
 }
 
 void Monster::onRoundEnd() {}

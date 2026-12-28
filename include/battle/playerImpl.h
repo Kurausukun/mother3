@@ -6,9 +6,6 @@
 #include "battle/playerskill.h"
 #include "factory.h"
 
-extern const ClockData callback_unitturnbegin_DefaultPlayer;
-extern const ClockData callback_unitturnend_DefaultPlayer;
-
 extern "C" bool8 ch_has_psi(CharStats* ch);
 extern "C" bool8 isPsiLearned(CharStats* ch, u16 psiNo);
 extern "C" s32 sub_0805C21C(CharStats*);
@@ -34,6 +31,9 @@ public:
     ASM_FUNC("asm/non_matching/playerImpl/sub_0809D140.inc", u16 attackSfx() override);
     ASM_FUNC("asm/non_matching/playerImpl/sub_0809D0DC.inc", u16 critSfx() override);
     ASM_FUNC("asm/non_matching/playerImpl/sub_0809D078.inc", u16 missSfx() override);
+
+    void cbUnitTurnBegin(UnitTurnBegin& event);
+    void cbUnitTurnEnd(UnitTurnEnd& event);
 };
 
 class Flint : public DefaultPlayer {
@@ -111,18 +111,13 @@ public:
 
 FACTORY(DefaultPlayer, (u16 idx, u16 id), (idx, id));
 
-// hack: should really be DefaultPlayer::callback(UnitTurnBegin/End&) but callback format requires we do it like this for now
-inline void sub_0809BED4(Base* base, Event* event) {
-    static_cast<DefaultPlayer*>(base)->nullsub_52(reinterpret_cast<UnitTurnBegin*>(event)->unit());
+inline void DefaultPlayer::cbUnitTurnBegin(UnitTurnBegin& event) {
+    nullsub_52(event.unit());
 }
 
-inline void sub_0809BEB4(Base* base, Event* event) {
-    static_cast<DefaultPlayer*>(base)->nullsub_53(reinterpret_cast<UnitTurnEnd*>(event)->unit());
+inline void DefaultPlayer::cbUnitTurnEnd(UnitTurnEnd& event) {
+    nullsub_53(event.unit());
 }
-
-// hack: reference the callback funcs so they get emitted in the first place
-ClockData playerThing = {0xFFFF0000, sub_0809BED4};
-ClockData playerThing2 = {0xFFFF0000, sub_0809BEB4};
 
 FACTORY(Flint, (u16 idx, u16 id), (idx, id));
 FACTORY(Lucas, (u16 idx, u16 id), (idx, id));
@@ -133,8 +128,8 @@ FACTORY(Salsa, (u16 idx, u16 id), (idx, id));
 FACTORY(Claus, (u16 idx, u16 id), (idx, id));
 
 inline DefaultPlayer::DefaultPlayer(u16 idx, u16 id) : Player(idx, id) {
-    listen(BattleManager::get(), UnitTurnBegin(), callback_unitturnbegin_DefaultPlayer);
-    listen(BattleManager::get(), UnitTurnEnd(), callback_unitturnend_DefaultPlayer);
+    listen(BattleManager::get(), UnitTurnBegin(), (Callback)&DefaultPlayer::cbUnitTurnBegin);
+    listen(BattleManager::get(), UnitTurnEnd(), (Callback)&DefaultPlayer::cbUnitTurnEnd);
 }
 
 inline Flint::Flint(u16 idx, u16 id) : DefaultPlayer(idx, id) {
