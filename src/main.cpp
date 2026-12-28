@@ -1,3 +1,4 @@
+#include "battle.h"
 #include "battle/guest.h"
 #include "battle/irc.h"
 #include "gba/defines.h"
@@ -28,17 +29,6 @@ struct engineMode {
     };
 };
 extern engineMode gEngineMode;
-
-struct struct_020047E0 {
-    u8 _0;
-    u8 _1[3];
-    u8 _4;
-    u8 _5[5];
-    u16 _a;
-    u8 filler[0x30];
-    u8 mIQ;
-};
-extern struct_020047E0 gEncounter;
 
 extern "C" void clear_ram();
 extern "C" void clear_gfx();
@@ -233,7 +223,7 @@ void sub_080003D8(void) {
 
 void sub_080004D8() {
     if (gEncounter._0 == 3) {
-        gEncounter.mIQ = 1;
+        gEncounter.result = 1;
         startSong_battle(0);
         sub_08026C28();
         gEngineMode._0 = 5;
@@ -251,7 +241,7 @@ void sub_080004D8() {
         return;
     }
 
-    switch (gEncounter.mIQ) {
+    switch (gEncounter.result) {
     case 1:
         sub_08026C28();
         break;
