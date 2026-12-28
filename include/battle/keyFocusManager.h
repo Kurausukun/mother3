@@ -14,6 +14,7 @@ public:
 
 class vt_09F80770 : public Base {
 public:
+    vt_09F80770(); // sub_080703A4
     virtual ~vt_09F80770();  // sub_08070414 (0x08)
     virtual bool sub_08070478(void* arg1, void* arg2, void* arg3,
                               bool arg4);  // sub_08070478 (0x70)
@@ -29,9 +30,12 @@ public:
 
     virtual void sub_08072424(KeyFocuser*);
     virtual void sub_0807248C();
+    virtual KeyFocuser* getLastFocuser();
+
+    void cbKeyPress(Event& event);
 
 private:
-    Vector<u32> mUnk;
+    Vector<KeyFocuser*> mFocusers;
 };
 MANAGER_DECL(KeyFocusManager);
 

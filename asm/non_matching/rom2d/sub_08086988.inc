@@ -18,7 +18,7 @@ sub_08086988:
 	adds r2, r0, #0
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C174
+	bl addPalettes__9ObjEngineiPC11PaletteBank
 	pop {r4, r5}
 	pop {r1}
 	bx r1

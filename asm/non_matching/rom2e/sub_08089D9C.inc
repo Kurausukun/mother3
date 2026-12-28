@@ -167,7 +167,7 @@ _08089E72:
 	bl get__15BGEngineManager
 	movs r1, #1
 	mov r2, sl
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	bl get__12ClockManager
 	adds r5, r0, #0
 	add r0, sp, #4
@@ -182,7 +182,7 @@ _08089E72:
 	adds r0, r7, #0
 	adds r1, r5, #0
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r6, [sp, #0x20]
 	add r0, sp, #4
 	movs r1, #2

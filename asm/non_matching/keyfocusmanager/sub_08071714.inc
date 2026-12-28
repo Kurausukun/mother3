@@ -79,7 +79,7 @@ _0807175C:
 	adds r0, r7, #0
 	adds r1, r5, #0
 	mov r2, r8
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r6, [sp, #0x2c]
 	mov r0, r8
 	movs r1, #2

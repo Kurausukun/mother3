@@ -11,12 +11,11 @@
 
 extern "C" bool typeIsMonster(Unit*);
 extern "C" Monster* dynaCastMonster(Unit*);
-extern "C" void setsleep(u32);
 extern "C" void PlaySoundBlocking(u32);
 extern "C" Monster* sub_08072EE4(u16);
 extern "C" void playSound(u16);
 extern "C" s32 sub_0807066C(s32, s32);
-extern "C" void sub_08073E3C(Unit*, u32, u32);
+extern "C" bool sub_08073E3C(Unit*, u32, u32);
 extern "C" s32 randS32(s32, s32);
 extern "C" bool IsBossBattle();
 extern "C" void InitHeal(Unit*, u32, u32);
@@ -33,19 +32,9 @@ extern "C" bool sub_08072648(u16);
 extern Status::Type gUnknown_080FB078[];
 bool statusWearOff(Unit*, Status::Type, bool);
 
-// TODO: move to DefaultGoods::isResisted
-// we are unable to inline DefaultGoods stuff at the moment
-static inline bool isResistedD(Action* t, Unit* target) {
-    if (t->effect() == EffectType::PPHeal && target->maxPP() <= 0) {
-        return true;
-    }
-    return t->Action::isResisted(target);
-}
-
 class DefaultGoods : public Goods {
 public:
-    DefaultGoods(u16 id, Unit* user, u16 r2) : Goods(id, user, r2) {}
-    DefaultGoods(u16 id, void* user, u16 r2);
+    DefaultGoods(u16 id, Unit* user, u16 r2);
     virtual ~DefaultGoods() {}
 
     virtual void tellUseMessage() {
@@ -228,7 +217,7 @@ public:
     virtual ~SaltwaterGun() {}
 
     bool isResisted(Unit* target) {
-        if (isResistedD(this, target) == true) {
+        if (DefaultGoods::isResisted(target) == true) {
             return true;
         }
 
@@ -437,7 +426,7 @@ public:
     virtual ~EnemyBufferizer() {}
 
     bool isResisted(Unit* target) {
-        if (isResistedD(this, target) == true) {
+        if (DefaultGoods::isResisted(target) == true) {
             return true;
         }
         return IsBossBattle();
@@ -450,7 +439,7 @@ public:
     virtual ~EnemyWimperizer() {}
 
     bool isResisted(Unit* target) {
-        if (isResistedD(this, target) == true) {
+        if (DefaultGoods::isResisted(target) == true) {
             return true;
         }
         return IsBossBattle();
@@ -946,27 +935,50 @@ public:
     static void* create(u16 id, Unit* user, u16 a2);
 };
 
-FACTORY(DefaultGoods, u16, Unit*, u16);
-FACTORY(NewYearsEveBomb, u16, Unit*, u16);
-FACTORY(SaltwaterGun, u16, Unit*, u16);
-FACTORY(HoneyShower, u16, Unit*, u16);
-FACTORY(AncientBanana, u16, Unit*, u16);
-FACTORY(BugSpray, u16, Unit*, u16);
-FACTORY(PeculiarCheese, u16, Unit*, u16);
-FACTORY(DoggyFood, u16, Unit*, u16);
-FACTORY(LottoMeal, u16, Unit*, u16);
-FACTORY(EnemyBufferizer, u16, Unit*, u16);
-FACTORY(EnemyWimperizer, u16, Unit*, u16);
-FACTORY(AttackAttractor, u16, Unit*, u16);
-FACTORY(MadeYouLook, u16, Unit*, u16);
-FACTORY(PaperFan, u16, Unit*, u16);
-FACTORY(SecretHerb, u16, Unit*, u16);
-FACTORY(CupOfLifenoodles, u16, Unit*, u16);
-FACTORY(ShieldSnatcher, u16, Unit*, u16);
-FACTORY(DragoFang, u16, Unit*, u16);
-FACTORY(TriviaCard1, u16, Unit*, u16);
-FACTORY(TriviaCard2, u16, Unit*, u16);
-FACTORY(TriviaCard3, u16, Unit*, u16);
-FACTORY(TriviaCard4, u16, Unit*, u16);
+FACTORY(DefaultGoods, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(NewYearsEveBomb, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(SaltwaterGun, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(HoneyShower, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(AncientBanana, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(BugSpray, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(PeculiarCheese, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(DoggyFood, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(LottoMeal, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(EnemyBufferizer, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(EnemyWimperizer, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(AttackAttractor, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(MadeYouLook, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(PaperFan, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(SecretHerb, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(CupOfLifenoodles, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(ShieldSnatcher, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(DragoFang, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(TriviaCard1, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(TriviaCard2, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(TriviaCard3, (u16 id, Unit* user, u16 a2), (id, user, a2));
+FACTORY(TriviaCard4, (u16 id, Unit* user, u16 a2), (id, user, a2));
+
+inline DefaultGoods::DefaultGoods(u16 id, Unit* user, u16 r2) : Goods(id, user, r2) {}
+inline NewYearsEveBomb::NewYearsEveBomb(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3), _50(0) {}
+inline SaltwaterGun::SaltwaterGun(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3), _50(0x100) {}
+inline HoneyShower::HoneyShower(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline AncientBanana::AncientBanana(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline BugSpray::BugSpray(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline PeculiarCheese::PeculiarCheese(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline DoggyFood::DoggyFood(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline LottoMeal::LottoMeal(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline EnemyBufferizer::EnemyBufferizer(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline EnemyWimperizer::EnemyWimperizer(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline AttackAttractor::AttackAttractor(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline MadeYouLook::MadeYouLook(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline PaperFan::PaperFan(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline SecretHerb::SecretHerb(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline CupOfLifenoodles::CupOfLifenoodles(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline ShieldSnatcher::ShieldSnatcher(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline DragoFang::DragoFang(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline TriviaCard1::TriviaCard1(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline TriviaCard2::TriviaCard2(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline TriviaCard3::TriviaCard3(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
+inline TriviaCard4::TriviaCard4(u16 id, Unit* user, u16 a3) : DefaultGoods(id, user, a3) {}
 
 #endif  // BATTLE_GOODS_IMPL_H

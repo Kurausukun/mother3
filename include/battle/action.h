@@ -83,11 +83,14 @@ public:
     virtual s32 hitChance() const = 0;
     virtual s32 critChance() const = 0;
     virtual bool redirectable() const = 0;
-    virtual u32 action_288() = 0;
-    virtual u32 action_290() = 0;
-    virtual u32 action_298() = 0;
+    virtual u16 userAttackSfx() const = 0;
+    virtual u16 userCritSfx() const = 0;
+    virtual u16 userMissSfx() const = 0;
 
     bool fieldSet(s32 value, bool force);
+
+    void cbUnitJoin(UnitMove& move);
+    void cbUnitLeave(UnitMove& move);
 
     Unit* _20;
     Unit* mUser;

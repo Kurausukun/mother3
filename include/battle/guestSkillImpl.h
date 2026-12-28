@@ -6,8 +6,7 @@
 
 class DefaultGuestSkill : public GuestSkill {
 public:
-    DefaultGuestSkill(u16 id, Unit* user) : GuestSkill(id, user) {}
-    DefaultGuestSkill(u16 id, void* user);
+    DefaultGuestSkill(u16 id, Unit* user);
     virtual ~DefaultGuestSkill() {}
 
     ASM_FUNC("asm/non_matching/guestskillImpl/sub_080A0D48.inc", virtual s32 hitChance() const);
@@ -52,10 +51,16 @@ public:
     static void* create(u16 id, Unit* user);
 };
 
-FACTORY(DefaultGuestSkill, u16, Unit*);
-FACTORY(FassadPunishizer, u16, Unit*);
-FACTORY(AlecShakeWakeUp, u16, Unit*);
-FACTORY(AlecAttack, u16, Unit*);
-FACTORY(GuestSkill24, u16, Unit*);
+FACTORY(DefaultGuestSkill, (u16 id, Unit* user), (id, user));
+FACTORY(FassadPunishizer, (u16 id, Unit* user), (id, user));
+FACTORY(AlecShakeWakeUp, (u16 id, Unit* user), (id, user));
+FACTORY(AlecAttack, (u16 id, Unit* user), (id, user));
+FACTORY(GuestSkill24, (u16 id, Unit* user), (id, user));
+
+inline DefaultGuestSkill::DefaultGuestSkill(u16 id, Unit* user) : GuestSkill(id, (Unit*)user) {}
+inline FassadPunishizer::FassadPunishizer(u16 id, Unit* user) : DefaultGuestSkill(id, user) {}
+inline AlecShakeWakeUp::AlecShakeWakeUp(u16 id, Unit* user) : DefaultGuestSkill(id, user) {}
+inline AlecAttack::AlecAttack(u16 id, Unit* user) : DefaultGuestSkill(id, user) {}
+inline GuestSkill24::GuestSkill24(u16 id, Unit* user) : DefaultGuestSkill(id, user) {}
 
 #endif  // BATTLE_GUESTSKILL_IMPL_H

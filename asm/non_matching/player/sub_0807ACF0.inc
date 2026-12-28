@@ -1,4 +1,5 @@
 	.syntax unified
+	.global _._6Player
 _._6Player:
 	push {r4, r5, lr}
 	adds r4, r0, #0

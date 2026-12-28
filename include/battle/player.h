@@ -9,6 +9,27 @@ public:
     Player(u16, u16);
     virtual ~Player();
 
+    u16 unit_178() override;
+    u16 id() const override;
+    Msg name() const override;
+    u16 attackSfx() override;
+    u16 critSfx() override;
+    u16 missSfx() override;
+
+    void object_8(s32 r0) override;
+    void object_10() override;
+    void object_18() override;
+    void object_20() override;
+    void object_28() override;
+    u32 object_30() override;
+    UnitObject_s16r2 object_38() override;
+    void object_40() override;
+    u32 object_48() override;
+    UnitObject_s16r2 object_50() override;
+    u32 object_58() override;
+    void object_60() override;
+    void object_68() override;
+
     virtual void player_2c0();
     virtual void player_2c8();
     virtual void player_2d0();
@@ -40,19 +61,26 @@ public:
     virtual void player_3a0();
     virtual void player_3a8();
     virtual void player_3b0();
-    virtual void player_3b8();
+    virtual void player_3b8(s32);
     virtual void playermIQ0();
     virtual void playermIQ8();
     virtual void player_3d0();
-    virtual void player_3d8();
+    virtual void addSkill(u16);
     virtual void player_3e0();
-    virtual void player_3e8();
+    virtual s32 player_3e8();
     virtual void player_3f0();
     virtual void player_3f8();
     virtual void player_400();
     virtual void player_408(u32);
     virtual u8 player_410(u32);
     virtual s32 player_414();
+    virtual void player_420();
+    virtual void player_428();
+    virtual void player_430();
+    virtual void player_438();
+    virtual void player_440();
+    virtual void player_448();
+    virtual void player_450();
 
     s32 tellStatUpgrade(Msg& levelUpMsg, s32 msgCounter, s32 statValue, u16 msgID);
 
@@ -67,6 +95,9 @@ public:
         Claus = 0xD,
         NUM_PLAYERS = 0x7,
     };
+
+private:
+    u8 _f8[0x21c - 0xf8];  // TODO: unknown Player fields
 };
 
 extern "C" void* getPlayerRTTI();

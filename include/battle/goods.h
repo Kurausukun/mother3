@@ -9,7 +9,7 @@ struct GoodsInfo;
 
 class Goods : public Action {
 public:
-    Goods() {}
+    Goods();
     Goods(u16 id, Unit* user, u16 a2);
     virtual ~Goods() override;
 
@@ -41,9 +41,9 @@ public:
     s32 hitChance() const override;
     s32 critChance() const override;
     bool redirectable() const override;
-    u32 action_288() override;
-    u32 action_290() override;
-    u32 action_298() override;
+    u16 userAttackSfx() const override;
+    u16 userCritSfx() const override;
+    u16 userMissSfx() const override;
 
     virtual u16 goods_2a0() const;
     // FAKE
@@ -65,6 +65,8 @@ public:
     u16 _4c;
 };
 
-RTTI_DECL(Goods);
+RTTI_DECL_INLINE(Goods);
+
+inline Goods::Goods() {}
 
 #endif  // BATTLE_GOODS_H

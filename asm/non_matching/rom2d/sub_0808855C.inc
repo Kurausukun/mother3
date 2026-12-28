@@ -37,7 +37,7 @@ sub_0808855C:
 	adds r1, r0, #0
 	add r0, sp, #4
 	adds r2, r5, #0
-	bl sub_0806BB34
+	bl getMapSize__8BGEngineUs
 	ldr r0, [sp, #4]
 	str r0, [sp]
 	lsls r4, r4, #0x10

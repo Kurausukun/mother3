@@ -139,7 +139,6 @@ struct Singleton {
     public:                                                                                        \
         virtual const char* getName() { return const_classname_##CLASS; }                           \
         virtual void* init() { return new CLASS; }                                                 \
-        INLINE_VT_END                                                                               \
                                                                                                     \
         static void* get();                                                                         \
     };

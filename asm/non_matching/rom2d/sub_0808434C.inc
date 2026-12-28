@@ -252,7 +252,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -266,7 +266,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -283,7 +283,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -297,7 +297,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -311,7 +311,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -325,7 +325,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -342,7 +342,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -356,7 +356,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -370,7 +370,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2
@@ -384,7 +384,7 @@ _080844EA:
 	mov r0, sb
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r7, [sp, #0x2c]
 	mov r0, sl
 	movs r1, #2

@@ -115,14 +115,14 @@ bool GuestSkill::redirectable() const {
     return mInfo->move.redirectable != 0;
 }
 
-u32 GuestSkill::action_288() {
+u16 GuestSkill::userAttackSfx() const {
     return 0;
 }
 
-u32 GuestSkill::action_290() {
+u16 GuestSkill::userCritSfx() const {
     return 0;
 }
 
-u32 GuestSkill::action_298() {
+u16 GuestSkill::userMissSfx() const {
     return 0;
 }

@@ -5,11 +5,6 @@
 
 bool statusWearOff(Unit*, Status::Type, bool);
 
-extern ClockData callback_status_roundBeginCallback__FP6Status;
-extern ClockData callback_status_unitTurnBeginCallback__FP6StatusR13UnitTurnBegin;
-extern ClockData callback_status_unitTurnEndCallback__FP6StatusR11UnitTurnEnd;
-extern ClockData callback_status_roundEndCallback__FP6Status;
-
 Msg tellStatus(u16 arg1) {
     return ROMStrFmt((u16)(arg1 + 0x3F), Msg(), Msg(), Msg());
 }
@@ -22,10 +17,10 @@ Status::Status(u16 type, Unit* unit) {
     mTurnLimit = mData->turn_limit;
     mTurns = 0;
 
-    listen(BattleManager::get(), RoundBegin(), callback_status_roundBeginCallback__FP6Status);
-    listen(BattleManager::get(), UnitTurnBegin(), callback_status_unitTurnBeginCallback__FP6StatusR13UnitTurnBegin);
-    listen(BattleManager::get(), UnitTurnEnd(), callback_status_unitTurnEndCallback__FP6StatusR11UnitTurnEnd);
-    listen(BattleManager::get(), RoundEnd(), callback_status_roundEndCallback__FP6Status);
+    listen(BattleManager::get(), RoundBegin(), (Callback)&Status::cbRoundBegin);
+    listen(BattleManager::get(), UnitTurnBegin(), (Callback)&Status::cbUnitTurnBegin);
+    listen(BattleManager::get(), UnitTurnEnd(), (Callback)&Status::cbUnitTurnEnd);
+    listen(BattleManager::get(), RoundEnd(), (Callback)&Status::cbRoundEnd);
 }
 
 Status::~Status() {}
@@ -132,8 +127,8 @@ Msg Status::fmtStatusMsg(u16 idx) {
     return ROMStrFmt(idx, name(), unit()->name(), Msg());
 }
 
-void status_roundBeginCallback(Status* s) {
-    s->onRoundBegin();
+void Status::cbRoundBegin(RoundBegin& event) {
+    onRoundBegin();
 }
 
 bool Status::onRoundBegin() {
@@ -147,8 +142,8 @@ bool Status::onRoundBegin() {
     return true;
 }
 
-void status_unitTurnBeginCallback(Status* s, UnitTurnBegin& e) {
-    s->onUnitTurnBegin(e.unit());
+void Status::cbUnitTurnBegin(UnitTurnBegin& event) {
+    onUnitTurnBegin(event.unit());
 }
 
 bool Status::onUnitTurnBegin(Unit* u) {
@@ -164,14 +159,14 @@ bool Status::onUnitTurnBegin(Unit* u) {
     return true;
 }
 
-void status_unitTurnEndCallback(Status* s, UnitTurnEnd& e) {
-    s->onUnitTurnEnd(e.unit());
+void Status::cbUnitTurnEnd(UnitTurnEnd& event) {
+    onUnitTurnEnd(event.unit());
 }
 
 void Status::onUnitTurnEnd(Unit* unit) {}
 
-void status_roundEndCallback(Status* s) {
-    s->onRoundEnd();
+void Status::cbRoundEnd(RoundEnd& event) {
+    onRoundEnd();
 }
 
 void Status::onRoundEnd() {}

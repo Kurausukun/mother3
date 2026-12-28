@@ -231,7 +231,7 @@ _08083EAC:
 	mov r0, sl
 	mov r1, r8
 	ldr r2, [sp, #0x7c]
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r1, sb
 	str r1, [sp, #0x2c]
 	ldr r0, [sp, #0x7c]
@@ -246,7 +246,7 @@ _08083EAC:
 	mov r0, sl
 	mov r1, r8
 	ldr r2, [sp, #0x7c]
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r2, sb
 	str r2, [sp, #0x2c]
 	ldr r0, [sp, #0x7c]
@@ -261,7 +261,7 @@ _08083EAC:
 	mov r0, sl
 	mov r1, r8
 	ldr r2, [sp, #0x7c]
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r3, sb
 	str r3, [sp, #0x2c]
 	ldr r0, [sp, #0x7c]
@@ -276,7 +276,7 @@ _08083EAC:
 	mov r0, sl
 	mov r1, r8
 	ldr r2, [sp, #0x7c]
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r0, sb
 	str r0, [sp, #0x2c]
 	ldr r0, [sp, #0x7c]

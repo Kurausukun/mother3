@@ -12,7 +12,6 @@
 #include "global.h"
 
 extern Intr2 callback_sub_0807489C;
-extern ClockData callback_sub_080748C8;
 extern u32 gBgmHypnosisMappings;
 
 extern "C" s32 sub_08069558(s32 min, s32 max, s32 step, s32 duration);
@@ -70,7 +69,7 @@ extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073ABC.inc", void sub_08073AB
 extern "C" ASM_FUNC("asm/non_matching/rhythm/InitHeal.inc", void InitHeal());
 extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073CF0.inc", void sub_08073CF0());
 extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073D98.inc", void sub_08073D98());
-extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073E3C.inc", void sub_08073E3C());
+extern "C" ASM_FUNC("asm/non_matching/rhythm/sub_08073E3C.inc", bool sub_08073E3C(Unit*, u32, u32));
 
 bool statusWearOff(Unit* unit, Status::Type type, bool print) {
     if (unit->hasStatus(type) == 1) {
@@ -225,8 +224,8 @@ extern "C" void sub_0807459C__FUsiii(u16 songNum, void* arg1, void* arg2, bool a
         sub_080725C8()->sub_08070478(arg1, 0, arg2, songNum);
     }
 }
-extern "C" void* sub_08074614() {
-    return sub_080725C8()->sub_0807058C();
+extern "C" Sound* sub_08074614() {
+    return static_cast<Sound*>(sub_080725C8()->sub_0807058C());
 }
 
 RTTI_IMPL(RhythmIn);
@@ -245,7 +244,7 @@ RhythmBgm::RhythmBgm(u16 songNum) : Sound(songNum) {
 
     IrcManager::get()->sub_08069A50((u32)this, callback_sub_0807489C);
 
-    listen(ClockManager::get(), AppClock(), callback_sub_080748C8);
+    listen(ClockManager::get(), AppClock(), (Callback)&RhythmBgm::update);
 }
 
 const RhythmInfo* RhythmBgm::GetRhythmDataBySongNum(u16 songNum) {
@@ -311,7 +310,7 @@ void RhythmBgm::sub_0807489C() {
     field_40++;
 }
 
-void RhythmBgm::sub_080748C8() {
+void RhythmBgm::update() {
     if (field_44 < field_48) {
         field_50 = field_40 - field_4C;
         field_4C = field_40;

@@ -105,7 +105,7 @@ _0808AC12:
 _0808AC18:
 	bl get__15BGEngineManager
 	movs r1, #1
-	bl sub_0806BA4C
+	bl getFader__8BGEngineUs
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0808AC6A
@@ -139,7 +139,7 @@ _0808AC18:
 _0808AC6A:
 	bl get__15BGEngineManager
 	movs r1, #3
-	bl sub_0806BA4C
+	bl getFader__8BGEngineUs
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _0808ACBC
@@ -172,5 +172,5 @@ _0808AC6A:
 	bl setB4__11BattleFaderUi
 _0808ACBC:
 	bl get__16ObjEngineManager
-	bl sub_0806C1CC
+	bl getFader__9ObjEngine
 	.syntax divided

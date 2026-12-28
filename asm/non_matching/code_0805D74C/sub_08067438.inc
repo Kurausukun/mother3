@@ -813,7 +813,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r2, r8
 	str r2, [sp, #0x5c]
 	mov r0, sl
@@ -828,7 +828,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r3, r8
 	str r3, [sp, #0x5c]
 	mov r0, sl
@@ -846,7 +846,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r0, r8
 	str r0, [sp, #0x5c]
 	mov r0, sl
@@ -861,7 +861,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r1, r8
 	str r1, [sp, #0x5c]
 	mov r0, sl
@@ -879,7 +879,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r2, r8
 	str r2, [sp, #0x5c]
 	mov r0, sl
@@ -894,7 +894,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r3, r8
 	str r3, [sp, #0x5c]
 	mov r0, sl
@@ -912,7 +912,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r0, r8
 	str r0, [sp, #0x5c]
 	mov r0, sl
@@ -927,7 +927,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r1, r8
 	str r1, [sp, #0x5c]
 	mov r0, sl
@@ -945,7 +945,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r2, r8
 	str r2, [sp, #0x5c]
 	mov r0, sl
@@ -960,7 +960,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r3, r8
 	str r3, [sp, #0x5c]
 	mov r0, sl
@@ -977,7 +977,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r0, r8
 	str r0, [sp, #0x5c]
 	mov r0, sl
@@ -994,7 +994,7 @@ _08067A40:
 	adds r0, r7, #0
 	adds r1, r6, #0
 	mov r2, sl
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r1, r8
 	str r1, [sp, #0x5c]
 	mov r0, sl

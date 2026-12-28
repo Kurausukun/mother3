@@ -21,11 +21,11 @@ sub_0808EACC:
 	ldrb r2, [r0]
 	adds r0, r4, #0
 	adds r1, r5, #0
-	bl sub_0806BFB0
+	bl allocOam__9ObjEngineii
 	adds r2, r0, #0
 	adds r0, r4, #0
 	adds r1, r5, #0
-	bl sub_0806C010
+	bl getOam__9ObjEngineii
 	adds r4, r0, #0
 	add r0, sp, #4
 	adds r1, r6, #0

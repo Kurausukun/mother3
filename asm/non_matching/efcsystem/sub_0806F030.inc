@@ -29,7 +29,7 @@ sub_0806F030:
 	adds r0, r4, #0
 	adds r1, r7, #0
 	bl _call_via_r2
-	bl sub_0806EC08
+	bl get__16RasSystemManager
 	adds r4, r0, #0
 	movs r0, #0
 	mov r8, r0
@@ -183,7 +183,7 @@ _0806F1A2:
 	adds r0, r7, #0
 	adds r1, r5, #0
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r6, [sp, #0x20]
 	add r0, sp, #4
 	movs r1, #2

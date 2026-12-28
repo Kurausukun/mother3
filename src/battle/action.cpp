@@ -26,29 +26,24 @@ extern "C" void InitHeal(Unit*, u32, u32);
 extern "C" void sub_08073D98(Unit*, u32, u32);
 extern "C" bool IsPlayer(Unit*);
 
-extern ClockData callback_unit_join_callback;
-extern ClockData callback_unit_leave_callback;
+Action::Action(Unit* user) {
+    mUser = user;
+    _40 = 0;
+    _44 = 0;
 
-extern "C" NONMATCH("asm/non_matching/skill/__5SkillUi.inc",
-                    void __6ActionP4Unit(Action* thisx, Unit* user)) {
-    thisx->mUser = user;
-    thisx->_40 = 0;
-    thisx->_44 = 0;
-
-    thisx->listen(getPartyInfo(), UnitJoin(), callback_unit_join_callback);
-    thisx->listen(getGuestInfo(), UnitJoin(), callback_unit_join_callback);
-    thisx->listen(getMonsterInfo(), UnitJoin(), callback_unit_join_callback);
-    thisx->listen(getPartyInfo(), UnitRevive(), callback_unit_join_callback);
-    thisx->listen(getGuestInfo(), UnitRevive(), callback_unit_join_callback);
-    thisx->listen(getMonsterInfo(), UnitRevive(), callback_unit_join_callback);
-    thisx->listen(getPartyInfo(), UnitEscape(), callback_unit_leave_callback);
-    thisx->listen(getGuestInfo(), UnitEscape(), callback_unit_leave_callback);
-    thisx->listen(getMonsterInfo(), UnitEscape(), callback_unit_leave_callback);
-    thisx->listen(getPartyInfo(), UnitDie(), callback_unit_leave_callback);
-    thisx->listen(getGuestInfo(), UnitDie(), callback_unit_leave_callback);
-    thisx->listen(getMonsterInfo(), UnitDie(), callback_unit_leave_callback);
+    listen(getPartyInfo(), UnitJoin(), (Callback)&Action::cbUnitJoin);
+    listen(getGuestInfo(), UnitJoin(), (Callback)&Action::cbUnitJoin);
+    listen(getMonsterInfo(), UnitJoin(), (Callback)&Action::cbUnitJoin);
+    listen(getPartyInfo(), UnitRevive(), (Callback)&Action::cbUnitJoin);
+    listen(getGuestInfo(), UnitRevive(), (Callback)&Action::cbUnitJoin);
+    listen(getMonsterInfo(), UnitRevive(), (Callback)&Action::cbUnitJoin);
+    listen(getPartyInfo(), UnitEscape(), (Callback)&Action::cbUnitLeave);
+    listen(getGuestInfo(), UnitEscape(), (Callback)&Action::cbUnitLeave);
+    listen(getMonsterInfo(), UnitEscape(), (Callback)&Action::cbUnitLeave);
+    listen(getPartyInfo(), UnitDie(), (Callback)&Action::cbUnitLeave);
+    listen(getGuestInfo(), UnitDie(), (Callback)&Action::cbUnitLeave);
+    listen(getMonsterInfo(), UnitDie(), (Callback)&Action::cbUnitLeave);
 }
-END_NONMATCH
 
 Action::~Action() {}
 
@@ -284,7 +279,7 @@ u8 Action::calcDidHit(Unit* target) {
 }
 
 void Action::tellMissed(Unit* target) {
-    sub_0807335C(action_298());
+    sub_0807335C(userMissSfx());
     sub_080736F8(target, 1);
 }
 
@@ -308,7 +303,7 @@ NONMATCH("asm/non_matching/skill/skill_08078D4C.inc", void Action::onDamage(Unit
             t /= 2;
         }
     }
-    sub_0807335C(crit == true ? action_290() : action_288());
+    sub_0807335C(crit == true ? userCritSfx() : userAttackSfx());
     hitPlayer(target, max(1, t), 1);
     onPlayAnim(target, crit);
 
@@ -354,7 +349,7 @@ NONMATCH("asm/non_matching/skill/sub_08079018.inc", void Action::onAttack(Unit* 
         t /= 2;
     }
 
-    sub_0807335C(crit == true ? action_290() : action_288());
+    sub_0807335C(crit == true ? userCritSfx() : userAttackSfx());
     hitPlayer(target, max(1, t), 1);
     onPlayAnim(target, crit);
 
@@ -412,7 +407,7 @@ NONMATCH("asm/non_matching/skill/sub_080793B8.inc", void Action::onPsiDamage(Uni
         }
     }
 
-    sub_0807335C(crit == true ? action_290() : action_288());
+    sub_0807335C(crit == true ? userCritSfx() : userAttackSfx());
     hitPlayer(target, max(1, t), 1);
     onPlayAnim(target, crit);
 
@@ -575,28 +570,27 @@ Msg Action::action_fixme(s32 idx) {
     return Msg();
 }
 
-extern "C" void unit_join_callback(Action* s1, Action* s2) {
-    if (s1->action_1b8() != 1) {
-        UnitTarget target(s1->target(), s1->getUser());
-        if (target.attackdata_c8() == 0 && s1->_40 < 2) {
-            for (int i = 0; i < s1->numTargets(); i++) {
-                target.attackdata_108(s1->getTarget(i));
+void Action::cbUnitJoin(UnitMove& move) {
+    if (action_1b8() != 1) {
+        UnitTarget target(this->target(), getUser());
+        if (target.attackdata_c8() == 0 && _40 < 2) {
+            for (int i = 0; i < numTargets(); i++) {
+                target.attackdata_108(getTarget(i));
             }
             for (int i = 0; i < target.attackdata_110(); i++) {
-                if (target.attackdata_118(i) != s2->_20) {
+                if (target.attackdata_118(i) != (Unit*)move.t) {
                     target.attackdata_108(target.attackdata_118(i));
                     i--;
                 }
             }
             for (int i = 0; i < target.attackdata_110(); i++) {
-                s1->addTarget(target.attackdata_118(i));
+                addTarget(target.attackdata_118(i));
             }
         }
     }
 }
 
-extern "C" ASM_FUNC("asm/non_matching/skill/sub_0807A3A4.inc",
-                    void unit_leave_callback(Action* s1, Action* s2));
+ASM_FUNC("asm/non_matching/skill/sub_0807A3A4.inc", void Action::cbUnitLeave(UnitMove& move));
 
 bool Action::fieldSet(s32 value, bool force = false) {
     if (_40 == 5 && force != true) {

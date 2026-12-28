@@ -1,5 +1,9 @@
 // Auto-generated source file
 #include "global.h"
+#include "battle/archive.h"
+#include "battle/bgengine.h"
+#include "battle/graphics.h"
+#include "battle/rasSystem.h"
 
 extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806E820.inc", void sub_0806E820());
 extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806E8BC.inc", void sub_0806E8BC());
@@ -19,18 +23,69 @@ extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EA7C.inc", void sub_0806
 extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EA88.inc", void sub_0806EA88());
 extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EAC8.inc", void sub_0806EAC8());
 extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EB2C.inc", void sub_0806EB2C());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EBD0.inc", void sub_0806EBD0());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EBD8.inc", void sub_0806EBD8());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EC08.inc", void sub_0806EC08());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EC14.inc", void sub_0806EC14());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EC50.inc", void getRTTI_9RasSystem());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EC5C.inc", void __9RasSystem());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806ED00.inc", void sub_0806ED00());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806ED2C.inc", void sub_0806ED2C());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806ED94.inc", void sub_0806ED94());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806ED98.inc", void sub_0806ED98());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EDA4.inc", void sub_0806EDA4());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EDA8.inc", void sub_0806EDA8());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EDB4.inc", void sub_0806EDB4());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EDC0.inc", void sub_0806EDC0());
-extern "C" ASM_FUNC("asm/non_matching/rassystem/sub_0806EDD4.inc", void _GLOBAL_I_RasSystemManager());
+
+MANAGER_IMPL(RasSystem);
+
+RasSystem::RasSystem() {
+    mLayerEntryCount = mMasterEntryCount = 0;
+    
+    BGEngine* bgengine = BGEngineManager::makeInstance();
+
+    Point p = Point(0x100, 0x100);
+    bgengine->sub_0806B2CC(2, p);
+    bgengine->sub_0806B698(2, 0x100);
+    bgengine->sub_0806B850(2, 2);
+    bgengine->setVisible(2, 1);
+    bgengine->setPriority(2, 6);
+
+    Point p2 = Point(0x100, 0x100);
+    bgengine->sub_0806B2CC(3, p2);
+    bgengine->sub_0806B698(3, 0x100);
+    bgengine->sub_0806B850(3, 2);
+    bgengine->setVisible(3, 1);
+    bgengine->setPriority(3, 6);
+}
+
+RasSystem::~RasSystem() {
+    BGEngineManager::destroy();
+}
+
+bool32 RasSystem::init(const ResPtrSized& ref, ResPtr& ref2) {
+    RASResource* ras = RAS(ref);
+    
+    if (ras->header == HEADER_RAS){
+        mLayerEntryCount = ras->layer_entry_count;
+        mLayerEntries = (RASLayerEntry*)(ref.address + 8);
+        mMasterEntryCount = ras->master_entry_count;
+        mMasterEntries = (RASMasterEntry*)getLayerEntry(mLayerEntryCount);
+
+        if (*(u32*)getMasterEntry(mMasterEntryCount) == FOOTER_RAS)
+            return mRes.set(ref2);
+    }
+        
+    return false;
+}
+
+u16 RasSystem::getMasterEntryCount() {
+    return mMasterEntryCount;
+}
+
+RASMasterEntry* RasSystem::getMasterEntry(s32 index) {
+    return &mMasterEntries[index];
+}
+
+u16 RasSystem::getLayerEntryCount() {
+    return mLayerEntryCount;
+}
+
+RASLayerEntry* RasSystem::getLayerEntry(s32 index) {
+    return &mLayerEntries[index];
+}
+
+s32 RasSystem::type() {
+    return mRes.type();
+}
+
+ResPtrSized RasSystem::loadEntry(u32 index) {
+    return LoadRes(&mRes, index);
+}

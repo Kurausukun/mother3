@@ -4,8 +4,6 @@
 #include "battle/clock.h"
 #include "global.h"
 
-extern ClockData callback_sub_0806D878;
-
 extern "C" void __11Unk08088018(void*);
 extern "C" void LZ77UnCompWram(void*, void*);
 extern "C" s32 Div(s32, s32);
@@ -187,12 +185,14 @@ public:
     virtual void sub_0806D860();
     virtual void sub_0806D868();
     virtual void sub_0806D870();
+
+    void update(AppClock& event);
 };
 
 Unk0806D64C::Unk0806D64C() : _24(0), _26(0), _28(0, 0), _2C(0, 0) {
     _20 = 0;
     _68 = 2;
-    listen(ClockManager::get(), AppClock(), callback_sub_0806D878);
+    listen(ClockManager::get(), AppClock(), (Callback)&Unk0806D64C::update);
 }
 
 Unk0806D64C::~Unk0806D64C() {
@@ -217,7 +217,7 @@ extern "C" ASM_FUNC("asm/non_matching/fntsystem/sub_0806D854.inc", void sub_0806
 extern "C" ASM_FUNC("asm/non_matching/fntsystem/sub_0806D860.inc", void sub_0806D860__11Unk0806D64C());
 extern "C" ASM_FUNC("asm/non_matching/fntsystem/sub_0806D868.inc", void sub_0806D868__11Unk0806D64C());
 extern "C" ASM_FUNC("asm/non_matching/fntsystem/sub_0806D870.inc", void sub_0806D870__11Unk0806D64C());
-extern "C" ASM_FUNC("asm/non_matching/fntsystem/sub_0806D878.inc", void sub_0806D878());
+ASM_FUNC("asm/non_matching/fntsystem/sub_0806D878.inc", void Unk0806D64C::update(AppClock& event));
 extern "C" ASM_FUNC("asm/non_matching/fntsystem/sub_0806D8EC.inc", void sub_0806D8EC());
 extern "C" ASM_FUNC("asm/non_matching/fntsystem/sub_0806D9A4.inc", void sub_0806D9A4());
 extern "C" ASM_FUNC("asm/non_matching/fntsystem/sub_0806D9F4.inc", void sub_0806D9F4());

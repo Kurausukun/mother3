@@ -67,7 +67,9 @@ enum ItemType {
     UnusedKey
 };
 
-enum EquipFlags { _1, Flint, Lucas, Duster, Kumatora, Boney, Salsa, _80 };
+struct EquipFlags {
+    enum { _1, Flint, Lucas, Duster, Kumatora, Boney, Salsa, _80 };
+};
 
 // struct ItemData {
 //     u32 id;

@@ -9,6 +9,8 @@
 #define static_assert(cond) extern char assertion[(cond) ? 1 : -1]
 #define asm_unified(x) asm(".syntax unified\n" x "\n.syntax divided")
 #define NAKED __attribute__((naked))
+#define SECTION_TEXT __attribute__((section(".text")))
+#define SECTION_LINKONCE(x) __attribute__((section(".gnu.linkonce.t." #x)))
 #define override
 
 #if NON_MATCHING

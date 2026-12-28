@@ -7,9 +7,6 @@ extern "C" u16 get_misctext_len(u32);
 // extern "C" void genMisctextMsg(Base*, u32, u32);
 extern "C" Msg genMisctextMsg(void*, u32);
 
-extern ClockData gUnknown_080F6D8C;
-extern ClockData gUnknown_080F6D94;
-
 void battle_end_callback(Guest* g) {
     g->clearNullOutgoing();
 }
@@ -23,8 +20,8 @@ Msg getName(u32 idx) {
 Guest::Guest(u16 id) : mID(id), mStats(&gCharStats[id]), mLevelInfo(&gLevelStatTable[id]) {
     setupStats();
 
-    listen(BattleManager::get(), RoundBegin(), gUnknown_080F6D8C);
-    listen(BattleManager::get(), RoundEnd(), gUnknown_080F6D94);
+    listen(BattleManager::get(), RoundBegin(), (Callback)&Guest::cbRoundBegin);
+    listen(BattleManager::get(), RoundEnd(), (Callback)&Guest::cbRoundEnd);
 }
 
 void Guest::setupStats() {
@@ -102,14 +99,14 @@ u16 Guest::missSfx() {
     return 0;
 }
 
-void guest_callback1(Guest* p) {
-    p->onRoundBegin();
+void Guest::cbRoundBegin(RoundBegin& event) {
+    onRoundBegin();
 }
 
 void Guest::onRoundBegin() {}
 
-void guest_callback2(Guest* p) {
-    p->onRoundEnd();
+void Guest::cbRoundEnd(RoundEnd& event) {
+    onRoundEnd();
 }
 
 void Guest::onRoundEnd() {}

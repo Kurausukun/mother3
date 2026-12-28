@@ -66,12 +66,12 @@ _080883F6:
 	asrs r6, r0, #3
 	ldr r0, [sp, #0x24]
 	mov r1, sb
-	bl sub_0806B744
+	bl getTileStart__8BGEngineUs
 	lsls r0, r0, #0x10
 	lsrs r5, r0, #0x10
 	ldr r0, [sp, #0x24]
 	mov r1, sb
-	bl sub_0806B95C
+	bl getPaletteStart__8BGEngineUs
 	lsls r0, r0, #0xc
 	orrs r5, r0
 	lsls r0, r5, #0x10
@@ -79,16 +79,16 @@ _080883F6:
 	ldr r0, [sp, #0x24]
 	mov r1, sb
 	adds r2, r7, #0
-	bl sub_0806B410
+	bl getMapIndex__8BGEngineUsRC5Point
 	adds r2, r0, #0
 	ldr r0, [sp, #0x24]
 	mov r1, sb
-	bl sub_0806B680
+	bl getMapEntry__8BGEngineUsi
 	str r0, [sp, #0x2c]
 	add r0, sp, #0x20
 	ldr r1, [sp, #0x24]
 	mov r2, sb
-	bl sub_0806BB34
+	bl getMapSize__8BGEngineUs
 	ldr r0, [sp, #0x20]
 	lsls r0, r0, #0x10
 	asrs r0, r0, #0x10
@@ -147,7 +147,7 @@ _08088484:
 _0808849A:
 	ldr r0, [sp, #0x24]
 	mov r1, sb
-	bl sub_0806B3F4
+	bl markMapDirty__8BGEngineUs
 	add sp, #0x34
 	pop {r3, r4, r5}
 	mov r8, r3

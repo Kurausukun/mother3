@@ -5,6 +5,9 @@
 #include "battle/player.h"
 #include "battle/sndSystem.h"
 #include "battle/unit.h"
+#include "battle/efcSystem.h"
+#include "battle/rasSystem.h"
+#include "singleton.h"
 #include "structs.h"
 
 s32 sub_08072DFC();
@@ -25,30 +28,29 @@ void sub_08074414(s32, s32, s32, bool, bool, bool);
 
 extern MonsterData gMonsterData[];
 
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7A0.inc", void get__14RoundBeginRTTI());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7A8.inc", void getRTTI__10RoundBegin());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7B4.inc", void get__12RoundEndRTTI());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7BC.inc", void getRTTI__8RoundEnd());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7C8.inc", void get__17UnitTurnBeginRTTI());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7D0.inc", void getRTTI__13UnitTurnBegin());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7DC.inc", void get__15UnitTurnEndRTTI());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7E4.inc", void getRTTI__11UnitTurnEnd());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7F0.inc", void get__17ShowDownAsWinRTTI());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D7F8.inc", void getRTTI__13ShowDownAsWin());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D804.inc", void get__20ShowDownAsEscapeRTTI());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D80C.inc", void getRTTI__16ShowDownAsEscape());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D818.inc", void get__18ShowDownAsLoseRTTI());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D820.inc", void getRTTI__14ShowDownAsLose());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D82C.inc", void manager__13BattleManager());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D834.inc", void makeInstance__13BattleManager());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/get__13BattleManager.inc", void get__13BattleManager());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D880.inc", void destroy__13BattleManager());
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D8BC.inc", void getRTTI__6Battle());
+RTTI_IMPL(RoundBegin);
+RTTI_IMPL(RoundEnd);
+RTTI_IMPL(UnitTurnBegin);
+RTTI_IMPL(UnitTurnEnd);
+RTTI_IMPL(ShowDownAsWin);
+RTTI_IMPL(ShowDownAsEscape);
+RTTI_IMPL(ShowDownAsLose);
+MANAGER_IMPL(Battle);
+
 extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D8C8.inc", void sub_0805D8C8());
 extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805D8FC.inc", void __6BattleUs());  // __6BattleUs
-extern "C" ASM_FUNC("asm/non_matching/battle_misc/sub_0805DB84.inc", void dt__6Battle());  // _._6Battle
 
-void Battle::sub_0805DC1C() {
+Battle::~Battle() {
+    delete _34;
+    EfcSystemManager::destroy();
+    RasSystemManager::destroy();
+    delete _30;
+    delete _2c;
+    delete _28;
+    updateEncounterResult();
+}
+
+void Battle::updateEncounterResult() {
     switch (mBattleResult) {
     case 2:
         gEncounter.result = 1;
@@ -345,7 +347,7 @@ vt_09F80770* Battle::battle_158() {
     return _34;
 }
 
-bool Battle::battle_160() {
+bool Battle::isOverworldFight() {
     return gEncounter._0 == 0;
 }
 
@@ -353,7 +355,7 @@ Struct160* Battle::battle_168() {
     return &gUnknown_080C7D28[gEncounter._c];
 }
 
-bool Battle::isFightBoss() {
+bool Battle::isBattleGroupFight() {
     return gEncounter._0 == 1;
 }
 
@@ -361,7 +363,7 @@ BattleGroup* Battle::battleGroup() {
     return &gBattleGroupTable[gEncounter._a];
 }
 
-bool Battle::battle_180() {
+bool Battle::isBattleMemoryFight() {
     return gEncounter._0 == 2;
 }
 
@@ -382,11 +384,11 @@ bool Battle::battle_1a0() {
 }
 
 bool Battle::battle_1a8() {
-    if (battle_160() == true) {
+    if (isOverworldFight() == true) {
         return gEncounter._4 == false;
-    } else if (isFightBoss() == true) {
+    } else if (isBattleGroupFight() == true) {
         return gEncounter._4 == false || battleGroup()->can_run == true;
-    } else if (battle_180() == true) {
+    } else if (isBattleMemoryFight() == true) {
         return true;
     }
     return true;
@@ -421,22 +423,22 @@ bool Battle::battle_1e0() {
 }
 
 u16 Battle::battle_1e8() {
-    if (battle_160() == true) {
+    if (isOverworldFight() == true) {
         return battle_168()->_e;
-    } else if (isFightBoss() == true) {
+    } else if (isBattleGroupFight() == true) {
         return battleGroup()->music_battle;
-    } else if (battle_180() == true) {
+    } else if (isBattleMemoryFight() == true) {
         return battle_188()->_e;
     }
     return false;
 }
 
 u16 Battle::battle_1f0() {
-    if (battle_160() == true) {
+    if (isOverworldFight() == true) {
         return battle_168()->_10;
-    } else if (isFightBoss() == true) {
+    } else if (isBattleGroupFight() == true) {
         return battleGroup()->music_victory;
-    } else if (battle_180() == true) {
+    } else if (isBattleMemoryFight() == true) {
         return battle_188()->_10;
     }
     return false;
@@ -479,19 +481,3 @@ Sequencer* Battle::battle_238() {
 }
 
 extern "C" void nullsub_95() {}
-
-extern "C" ASM_FUNC("asm/non_matching/battle/sub_0805EDD8.inc", void _GLOBAL_I_BattleManager());  // BattleManager_global_init
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EE80.inc", void __6Battle());  // __6Battle
-
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EEA0.inc", void u__11UnitTurnEnd());       // UnitTurnEnd::u() { return u; }
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EEA4.inc", void __11UnitTurnEndP4Unit());  // UnitTurnEnd::UnitTurnEnd(Unit* u) : u(u) {}
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EEC0.inc", void __11UnitTurnEnd());        // UnitTurnEnd::UnitTurnEnd() : u(0) {}
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EED8.inc", void u__13UnitTurnBegin());     // UnitTurnBegin::u() { return u; }
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EEDC.inc", void __13UnitTurnBeginP4Unit());            // UnitTurnBegin::UnitTurnBegin(Unit* u) : u(u) {}
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EEF8.inc", void __13UnitTurnBegin());  // UnitTurnBegin::UnitTurnBegin() : u(0) {}
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EF10.inc", void t___8RoundEnd());      // RoundEnd::t() { return t; }
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EF14.inc", void __8RoundEndUs());      // RoundEnd::RoundEnd(u16) : t(t) {}
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EF34.inc", void __8RoundEnd());        // RoundEnd::RoundEnd() : t(0) {}
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EF50.inc", void t__10RoundBegin());    // RoundBegin::t() { return t; }
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EF54.inc", void __10RoundBeginUs());   // RoundBegin::RoundBegin(u16) : t(t) {}
-extern "C" ASM_FUNC("asm/non_matching/guest/sub_0805EF74.inc", void __10RoundBegin());     // RoundBegin::RoundBegin() : t(0) {}

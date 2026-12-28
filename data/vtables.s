@@ -51,13 +51,13 @@ _vt.6System::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -124,13 +124,13 @@ _vt.5Event::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -147,7 +147,7 @@ _vt.6Battle::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Battle
+	.4byte _._6Battle
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Battle
@@ -165,13 +165,13 @@ _vt.6Battle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -276,19 +276,19 @@ _vt.6Battle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -376,7 +376,7 @@ _vt.14ShowDownAsLose::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14ShowDownAsLose
+	.4byte _._14ShowDownAsLose
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__14ShowDownAsLose
@@ -394,13 +394,13 @@ _vt.14ShowDownAsLose::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -420,7 +420,7 @@ _vt.18ShowDownAsLoseRTTI::
 	.4byte getName__18ShowDownAsLoseRTTI
 	.2byte 0
 	.2byte 0
-	.4byte init__18ShowDownAsLoseRTTIUs
+	.4byte init__18ShowDownAsLoseRTTI
 
 _vt.16ShowDownAsEscape::
 	.2byte 0
@@ -428,7 +428,7 @@ _vt.16ShowDownAsEscape::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16ShowDownAsEscape
+	.4byte _._16ShowDownAsEscape
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__16ShowDownAsEscape
@@ -446,13 +446,13 @@ _vt.16ShowDownAsEscape::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -472,7 +472,7 @@ _vt.20ShowDownAsEscapeRTTI::
 	.4byte getName__20ShowDownAsEscapeRTTI
 	.2byte 0
 	.2byte 0
-	.4byte init__20ShowDownAsEscapeRTTIUs
+	.4byte init__20ShowDownAsEscapeRTTI
 
 _vt.13ShowDownAsWin::
 	.2byte 0
@@ -480,7 +480,7 @@ _vt.13ShowDownAsWin::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13ShowDownAsWin
+	.4byte _._13ShowDownAsWin
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__13ShowDownAsWin
@@ -498,13 +498,13 @@ _vt.13ShowDownAsWin::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -524,7 +524,7 @@ _vt.17ShowDownAsWinRTTI::
 	.4byte getName__17ShowDownAsWinRTTI
 	.2byte 0
 	.2byte 0
-	.4byte init__17ShowDownAsWinRTTIUs
+	.4byte init__17ShowDownAsWinRTTI
 
 _vt.11UnitTurnEnd::
 	.2byte 0
@@ -532,7 +532,7 @@ _vt.11UnitTurnEnd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11UnitTurnEnd
+	.4byte _._11UnitTurnEnd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11UnitTurnEnd
@@ -550,13 +550,13 @@ _vt.11UnitTurnEnd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -584,7 +584,7 @@ _vt.13UnitTurnBegin::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13UnitTurnBegin
+	.4byte _._13UnitTurnBegin
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__13UnitTurnBegin
@@ -602,13 +602,13 @@ _vt.13UnitTurnBegin::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -636,7 +636,7 @@ _vt.8RoundEnd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8RoundEnd
+	.4byte _._8RoundEnd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__8RoundEnd
@@ -654,13 +654,13 @@ _vt.8RoundEnd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -688,7 +688,7 @@ _vt.10RoundBegin::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10RoundBegin
+	.4byte _._10RoundBegin
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__10RoundBegin
@@ -706,13 +706,13 @@ _vt.10RoundBegin::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -758,13 +758,13 @@ _vt.16MaskedManBattleB::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -869,19 +869,19 @@ _vt.16MaskedManBattleB::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -1021,13 +1021,13 @@ _vt.16MaskedManBattleA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -1132,19 +1132,19 @@ _vt.16MaskedManBattleA::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -1317,13 +1317,13 @@ _vt.11PorkyBattle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -1428,19 +1428,19 @@ _vt.11PorkyBattle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -1592,13 +1592,13 @@ _vt.14PorkyBotBattle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -1703,19 +1703,19 @@ _vt.14PorkyBotBattle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -1870,13 +1870,13 @@ _vt.16MasterEddyBattle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -1981,19 +1981,19 @@ _vt.16MasterEddyBattle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -2124,13 +2124,13 @@ _vt.13DefaultBattle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -2235,19 +2235,19 @@ _vt.13DefaultBattle::
 	.4byte battle_158__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_160__6Battle
+	.4byte isOverworldFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_168__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte isFightBoss__6Battle
+	.4byte isBattleGroupFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battleGroup__6Battle
 	.2byte 0
 	.2byte 0
-	.4byte battle_180__6Battle
+	.4byte isBattleMemoryFight__6Battle
 	.2byte 0
 	.2byte 0
 	.4byte battle_188__6Battle
@@ -2378,13 +2378,13 @@ vt_09F466F0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -2425,13 +2425,13 @@ vt_09F46768::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -2481,13 +2481,13 @@ vt_09F467F8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -2584,7 +2584,7 @@ _vt.5Claus.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Claus
+	.4byte _._5Claus
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -2631,7 +2631,7 @@ _vt.5Claus::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Claus
+	.4byte _._5Claus
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -2649,13 +2649,13 @@ _vt.5Claus::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -2985,7 +2985,7 @@ _vt.5Claus::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -2994,7 +2994,7 @@ _vt.5Claus::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -3003,7 +3003,7 @@ _vt.5Claus::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -3045,16 +3045,16 @@ _vt.5Claus::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 
 _vt.5Salsa.10UnitObject::
 	.2byte -32
@@ -3062,7 +3062,7 @@ _vt.5Salsa.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Salsa
+	.4byte _._5Salsa
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -3109,7 +3109,7 @@ _vt.5Salsa::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Salsa
+	.4byte _._5Salsa
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -3127,13 +3127,13 @@ _vt.5Salsa::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -3151,7 +3151,7 @@ _vt.5Salsa::
 	.4byte onAction__13DefaultPlayerP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C818
+	.4byte unit_78__5SalsaP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onActionFinish__4UnitP6Action
@@ -3160,13 +3160,13 @@ _vt.5Salsa::
 	.4byte unit_88__6PlayerP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C7EC
+	.4byte unit_90__5SalsaP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onActionReceive__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C61C
+	.4byte unit_a0__5SalsaP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
@@ -3397,7 +3397,7 @@ _vt.5Salsa::
 	.4byte sub_0807C1E4
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C604
+	.4byte player_308__5Salsa
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807B168
@@ -3463,7 +3463,7 @@ _vt.5Salsa::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -3472,7 +3472,7 @@ _vt.5Salsa::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -3481,7 +3481,7 @@ _vt.5Salsa::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -3523,19 +3523,19 @@ _vt.5Salsa::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C840
+	.4byte initSkills__5Salsa
 
 _vt.5Boney.10UnitObject::
 	.2byte -32
@@ -3543,7 +3543,7 @@ _vt.5Boney.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Boney
+	.4byte _._5Boney
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -3590,7 +3590,7 @@ _vt.5Boney::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Boney
+	.4byte _._5Boney
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -3608,13 +3608,13 @@ _vt.5Boney::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -3944,7 +3944,7 @@ _vt.5Boney::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -3953,7 +3953,7 @@ _vt.5Boney::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -3962,7 +3962,7 @@ _vt.5Boney::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -4004,19 +4004,19 @@ _vt.5Boney::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C8B4
+	.4byte initSkills__5Boney
 
 _vt.6Duster.10UnitObject::
 	.2byte -32
@@ -4024,7 +4024,7 @@ _vt.6Duster.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__6Duster
+	.4byte _._6Duster
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -4071,7 +4071,7 @@ _vt.6Duster::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Duster
+	.4byte _._6Duster
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -4089,13 +4089,13 @@ _vt.6Duster::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -4356,7 +4356,7 @@ _vt.6Duster::
 	.4byte sub_0807AFC4
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C8EC
+	.4byte player_300__6Duster
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_31
@@ -4425,7 +4425,7 @@ _vt.6Duster::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -4434,7 +4434,7 @@ _vt.6Duster::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -4443,7 +4443,7 @@ _vt.6Duster::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -4485,19 +4485,19 @@ _vt.6Duster::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809C974
+	.4byte initSkills__6Duster
 
 _vt.8Kumatora.10UnitObject::
 	.2byte -32
@@ -4505,7 +4505,7 @@ _vt.8Kumatora.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__8Kumatora
+	.4byte _._8Kumatora
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -4552,7 +4552,7 @@ _vt.8Kumatora::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8Kumatora
+	.4byte _._8Kumatora
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -4570,13 +4570,13 @@ _vt.8Kumatora::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -4906,7 +4906,7 @@ _vt.8Kumatora::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -4915,7 +4915,7 @@ _vt.8Kumatora::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -4924,7 +4924,7 @@ _vt.8Kumatora::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -4963,22 +4963,22 @@ _vt.8Kumatora::
 	.4byte sub_0807C5F8
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CAD4
+	.4byte player_450__8Kumatora
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CBD0
+	.4byte sub_0809CBD0__8Kumatora
 
 _vt.5Lucas.10UnitObject::
 	.2byte -32
@@ -4986,7 +4986,7 @@ _vt.5Lucas.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Lucas
+	.4byte _._5Lucas
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -5033,7 +5033,7 @@ _vt.5Lucas::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Lucas
+	.4byte _._5Lucas
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -5051,13 +5051,13 @@ _vt.5Lucas::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -5387,7 +5387,7 @@ _vt.5Lucas::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -5396,7 +5396,7 @@ _vt.5Lucas::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -5405,7 +5405,7 @@ _vt.5Lucas::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -5444,25 +5444,25 @@ _vt.5Lucas::
 	.4byte sub_0807C5F8
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CD6C
+	.4byte player_450__5Lucas
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CF8C
+	.4byte initSkills__5Lucas
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809CE68
+	.4byte sub_0809CE68__5Lucas
 
 _vt.5Flint.10UnitObject::
 	.2byte -32
@@ -5470,7 +5470,7 @@ _vt.5Flint.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Flint
+	.4byte _._5Flint
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -5517,7 +5517,7 @@ _vt.5Flint::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Flint
+	.4byte _._5Flint
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -5535,13 +5535,13 @@ _vt.5Flint::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -5871,7 +5871,7 @@ _vt.5Flint::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -5880,7 +5880,7 @@ _vt.5Flint::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -5889,7 +5889,7 @@ _vt.5Flint::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -5931,19 +5931,19 @@ _vt.5Flint::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D004
+	.4byte initSkills__5Flint
 
 _vt.13DefaultPlayer.10UnitObject::
 	.2byte -32
@@ -5951,7 +5951,7 @@ _vt.13DefaultPlayer.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__13DefaultPlayer
+	.4byte _._13DefaultPlayer
 	.2byte -32
 	.2byte 0
 	.4byte sub_0807C694
@@ -5998,7 +5998,7 @@ _vt.13DefaultPlayer::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13DefaultPlayer
+	.4byte _._13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__6Player
@@ -6016,13 +6016,13 @@ _vt.13DefaultPlayer::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -6352,7 +6352,7 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -6361,7 +6361,7 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807BE84
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D264
+	.4byte player_3d0__13DefaultPlayer
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BEA0
@@ -6370,7 +6370,7 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -6412,16 +6412,16 @@ _vt.13DefaultPlayer::
 	.4byte sub_0807C378
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_52
+	.4byte nullsub_52__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D298
+	.4byte sub_0809D298__13DefaultPlayer
 	.2byte 0
 	.2byte 0
-	.4byte nullsub_53
+	.4byte nullsub_53__13DefaultPlayerP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809D1A0
+	.4byte sub_0809D1A0__13DefaultPlayer
 
 vt_09F490E8::
 	.2byte 0
@@ -6447,13 +6447,13 @@ vt_09F490E8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -6473,7 +6473,7 @@ _vt.5Sniff::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Sniff
+	.4byte _._5Sniff
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -6491,13 +6491,13 @@ _vt.5Sniff::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -6713,7 +6713,7 @@ _vt.5Sniff::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -6727,7 +6727,7 @@ _vt.11SirenBeetle::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11SirenBeetle
+	.4byte _._11SirenBeetle
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -6745,13 +6745,13 @@ _vt.11SirenBeetle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -6877,7 +6877,7 @@ _vt.11SirenBeetle::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -6889,7 +6889,7 @@ _vt.11SirenBeetle::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -6898,13 +6898,13 @@ _vt.11SirenBeetle::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -6967,7 +6967,7 @@ _vt.11SirenBeetle::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -6976,7 +6976,7 @@ _vt.11SirenBeetle::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.9QuickFlip::
 	.2byte 0
@@ -6984,7 +6984,7 @@ _vt.9QuickFlip::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9QuickFlip
+	.4byte _._9QuickFlip
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -7002,13 +7002,13 @@ _vt.9QuickFlip::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -7134,7 +7134,7 @@ _vt.9QuickFlip::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -7146,7 +7146,7 @@ _vt.9QuickFlip::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -7155,13 +7155,13 @@ _vt.9QuickFlip::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -7224,7 +7224,7 @@ _vt.9QuickFlip::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -7233,7 +7233,7 @@ _vt.9QuickFlip::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.19CantAttackMaskedMan::
 	.2byte 0
@@ -7241,7 +7241,7 @@ _vt.19CantAttackMaskedMan::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19CantAttackMaskedMan
+	.4byte _._19CantAttackMaskedMan
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -7259,13 +7259,13 @@ _vt.19CantAttackMaskedMan::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -7481,7 +7481,7 @@ _vt.19CantAttackMaskedMan::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -7495,7 +7495,7 @@ _vt.3Run::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__3Run
+	.4byte _._3Run
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -7513,13 +7513,13 @@ _vt.3Run::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -7735,7 +7735,7 @@ _vt.3Run::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -7749,7 +7749,7 @@ _vt.5Dance::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Dance
+	.4byte _._5Dance
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -7767,13 +7767,13 @@ _vt.5Dance::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -7848,7 +7848,7 @@ _vt.5Dance::
 	.4byte onSuccess__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte onSuccess__5DanceP4Unit
+	.4byte onInflictStatus__5DanceP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte calcStatusInflict__6ActionP4UnitUsib
@@ -7899,7 +7899,7 @@ _vt.5Dance::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F724
+	.4byte fire__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -7911,7 +7911,7 @@ _vt.5Dance::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F710
+	.4byte action_1c0__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -7989,7 +7989,7 @@ _vt.5Dance::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -8003,7 +8003,7 @@ _vt.9MakeLaugh::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9MakeLaugh
+	.4byte _._9MakeLaugh
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -8021,13 +8021,13 @@ _vt.9MakeLaugh::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -8153,7 +8153,7 @@ _vt.9MakeLaugh::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F724
+	.4byte fire__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -8165,7 +8165,7 @@ _vt.9MakeLaugh::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F710
+	.4byte action_1c0__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8243,7 +8243,7 @@ _vt.9MakeLaugh::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -8257,7 +8257,7 @@ _vt.9Apologize::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9Apologize
+	.4byte _._9Apologize
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -8275,13 +8275,13 @@ _vt.9Apologize::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -8407,7 +8407,7 @@ _vt.9Apologize::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F724
+	.4byte fire__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -8419,7 +8419,7 @@ _vt.9Apologize::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F710
+	.4byte action_1c0__10SalsaSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8497,7 +8497,7 @@ _vt.9Apologize::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -8511,7 +8511,7 @@ _vt.11TickleStick::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11TickleStick
+	.4byte _._11TickleStick
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -8529,13 +8529,13 @@ _vt.11TickleStick::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -8661,7 +8661,7 @@ _vt.11TickleStick::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -8673,7 +8673,7 @@ _vt.11TickleStick::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8682,13 +8682,13 @@ _vt.11TickleStick::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -8751,7 +8751,7 @@ _vt.11TickleStick::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -8760,7 +8760,7 @@ _vt.11TickleStick::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.9ScaryMask::
 	.2byte 0
@@ -8768,7 +8768,7 @@ _vt.9ScaryMask::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9ScaryMask
+	.4byte _._9ScaryMask
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -8786,13 +8786,13 @@ _vt.9ScaryMask::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -8918,7 +8918,7 @@ _vt.9ScaryMask::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -8930,7 +8930,7 @@ _vt.9ScaryMask::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -8939,13 +8939,13 @@ _vt.9ScaryMask::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -9008,7 +9008,7 @@ _vt.9ScaryMask::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -9017,7 +9017,7 @@ _vt.9ScaryMask::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.9SmokeBomb::
 	.2byte 0
@@ -9025,7 +9025,7 @@ _vt.9SmokeBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9SmokeBomb
+	.4byte _._9SmokeBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -9043,13 +9043,13 @@ _vt.9SmokeBomb::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -9175,7 +9175,7 @@ _vt.9SmokeBomb::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -9187,7 +9187,7 @@ _vt.9SmokeBomb::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -9196,13 +9196,13 @@ _vt.9SmokeBomb::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -9265,7 +9265,7 @@ _vt.9SmokeBomb::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -9274,7 +9274,7 @@ _vt.9SmokeBomb::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.13HypnoPendulum::
 	.2byte 0
@@ -9282,7 +9282,7 @@ _vt.13HypnoPendulum::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13HypnoPendulum
+	.4byte _._13HypnoPendulum
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -9300,13 +9300,13 @@ _vt.13HypnoPendulum::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -9432,7 +9432,7 @@ _vt.13HypnoPendulum::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -9444,7 +9444,7 @@ _vt.13HypnoPendulum::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -9453,13 +9453,13 @@ _vt.13HypnoPendulum::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -9522,7 +9522,7 @@ _vt.13HypnoPendulum::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -9531,7 +9531,7 @@ _vt.13HypnoPendulum::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.10WallStaple::
 	.2byte 0
@@ -9539,7 +9539,7 @@ _vt.10WallStaple::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10WallStaple
+	.4byte _._10WallStaple
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -9557,13 +9557,13 @@ _vt.10WallStaple::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -9689,7 +9689,7 @@ _vt.10WallStaple::
 	.4byte getTargetIdx__6ActionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA6C
+	.4byte fire__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_1a8__6Action
@@ -9701,7 +9701,7 @@ _vt.10WallStaple::
 	.4byte action_1b8__6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809FA58
+	.4byte action_1c0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte id__C11PlayerSkill
@@ -9710,13 +9710,13 @@ _vt.10WallStaple::
 	.4byte name__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F990
+	.4byte action_1d8__C11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte action_fixme__6Actioni
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F970
+	.4byte action_1e0__11DusterSkill
 	.2byte 0
 	.2byte 0
 	.4byte effect__C11PlayerSkill
@@ -9779,7 +9779,7 @@ _vt.10WallStaple::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -9788,7 +9788,7 @@ _vt.10WallStaple::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809F9F0
+	.4byte sub_0809F9F0__11DusterSkill
 
 _vt.4Bash::
 	.2byte 0
@@ -9796,7 +9796,7 @@ _vt.4Bash::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__4Bash
+	.4byte _._4Bash
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -9814,13 +9814,13 @@ _vt.4Bash::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -10027,7 +10027,7 @@ _vt.4Bash::
 	.4byte sfxNo__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte hitChance__C4BashP4Unit
+	.4byte hitChance__C4Bash
 	.2byte 0
 	.2byte 0
 	.4byte critChance__C11PlayerSkill
@@ -10036,7 +10036,7 @@ _vt.4Bash::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -10045,13 +10045,13 @@ _vt.4Bash::
 	.4byte userMissSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809ED04__4Bash
+	.4byte sub_0809ED04__C4BashP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809EC44__4Bash
+	.4byte sub_0809EC44__C4Bash
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809EC04__4Bash
+	.4byte sub_0809EC04__C4Bash
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809EBBC__4Bash
@@ -10063,19 +10063,19 @@ _vt.4Bash::
 	.4byte sub_0809EB94__4Bash
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809EAF0__4Bash
+	.4byte sub_0809EAF0__4BashP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809EAA4__4Bash
+	.4byte sub_0809EAA4__4BashP7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809E954__4Bash
+	.4byte sub_0809E954__4BashP7Monster
 	.2byte 0
 	.2byte 0
 	.4byte sub_0809E910__4Bash
 	.2byte 0
 	.2byte 0
-	.4byte sub_0809E8F0__4Bash
+	.4byte sub_0809E8F0__4Bashib
 
 _vt.18DefaultPlayerSkill::
 	.2byte 0
@@ -10083,7 +10083,7 @@ _vt.18DefaultPlayerSkill::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18DefaultPlayerSkill
+	.4byte _._18DefaultPlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__11PlayerSkill
@@ -10101,13 +10101,13 @@ _vt.18DefaultPlayerSkill::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -10323,7 +10323,7 @@ _vt.18DefaultPlayerSkill::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -10355,13 +10355,13 @@ vt_09F4B948::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -10458,13 +10458,13 @@ _vt.5Guest::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -10732,7 +10732,7 @@ _vt.5Ionia.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__5Ionia
+	.4byte _._5Ionia
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -10779,7 +10779,7 @@ _vt.5Ionia::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__5Ionia
+	.4byte _._5Ionia
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -10797,13 +10797,13 @@ _vt.5Ionia::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -11055,10 +11055,10 @@ _vt.5Ionia::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -11072,7 +11072,7 @@ _vt.6Fassad.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__6Fassad
+	.4byte _._6Fassad
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -11119,7 +11119,7 @@ _vt.6Fassad::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Fassad
+	.4byte _._6Fassad
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -11137,13 +11137,13 @@ _vt.6Fassad::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -11395,10 +11395,10 @@ _vt.6Fassad::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__6Fassad
+	.4byte _e8__6FassadP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -11421,7 +11421,7 @@ _vt.4Wess.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__4Wess
+	.4byte _._4Wess
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -11468,7 +11468,7 @@ _vt.4Wess::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__4Wess
+	.4byte _._4Wess
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -11486,13 +11486,13 @@ _vt.4Wess::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -11744,10 +11744,10 @@ _vt.4Wess::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -11764,7 +11764,7 @@ _vt.4Alec.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__4Alec
+	.4byte _._4Alec
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -11811,7 +11811,7 @@ _vt.4Alec::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__4Alec
+	.4byte _._4Alec
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -11829,13 +11829,13 @@ _vt.4Alec::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -11850,7 +11850,7 @@ _vt.4Alec::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A0758
+	.4byte onAction__4AlecP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -12087,10 +12087,10 @@ _vt.4Alec::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -12110,7 +12110,7 @@ _vt.4Fuel.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__4Fuel
+	.4byte _._4Fuel
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -12157,7 +12157,7 @@ _vt.4Fuel::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__4Fuel
+	.4byte _._4Fuel
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -12175,13 +12175,13 @@ _vt.4Fuel::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -12433,10 +12433,10 @@ _vt.4Fuel::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -12450,7 +12450,7 @@ _vt.6Thomas.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__6Thomas
+	.4byte _._6Thomas
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -12497,7 +12497,7 @@ _vt.6Thomas::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Thomas
+	.4byte _._6Thomas
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -12515,13 +12515,13 @@ _vt.6Thomas::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -12773,10 +12773,10 @@ _vt.6Thomas::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -12790,7 +12790,7 @@ _vt.12DefaultGuest.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte dt__12DefaultGuest
+	.4byte _._12DefaultGuest
 	.2byte -32
 	.2byte 0
 	.4byte object_8__5Guesti
@@ -12837,7 +12837,7 @@ _vt.12DefaultGuest::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12DefaultGuest
+	.4byte _._12DefaultGuest
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__5Guest
@@ -12855,13 +12855,13 @@ _vt.12DefaultGuest::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -13113,10 +13113,10 @@ _vt.12DefaultGuest::
 	.4byte imposter_object_38__5Guest
 	.2byte 0
 	.2byte 0
-	.4byte _e8__12DefaultGuest
+	.4byte _e8__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte _f0__12DefaultGuest
+	.4byte _f0__12DefaultGuestP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte _f8__12DefaultGuest
@@ -13148,13 +13148,13 @@ _vt.12GuestSkill24::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -13370,13 +13370,13 @@ _vt.12GuestSkill24::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.10AlecAttack::
 	.2byte 0
@@ -13402,13 +13402,13 @@ _vt.10AlecAttack::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -13624,13 +13624,13 @@ _vt.10AlecAttack::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.15AlecShakeWakeUp::
 	.2byte 0
@@ -13656,13 +13656,13 @@ _vt.15AlecShakeWakeUp::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -13878,13 +13878,13 @@ _vt.15AlecShakeWakeUp::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.16FassadPunishizer::
 	.2byte 0
@@ -13910,13 +13910,13 @@ _vt.16FassadPunishizer::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -14132,13 +14132,13 @@ _vt.16FassadPunishizer::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.17DefaultGuestSkill::
 	.2byte 0
@@ -14164,13 +14164,13 @@ _vt.17DefaultGuestSkill::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -14386,13 +14386,13 @@ _vt.17DefaultGuestSkill::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 vt_09F4E320::
 	.2byte 0
@@ -14418,13 +14418,13 @@ vt_09F4E320::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -14607,13 +14607,13 @@ _vt.12MaskedMan3rd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -14964,10 +14964,10 @@ _vt.12MaskedMan3rd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -14996,7 +14996,7 @@ _vt.12MaskedMan2nd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A6010
+	.4byte _._12MaskedMan2nd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -15043,7 +15043,7 @@ _vt.12MaskedMan2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6010
+	.4byte _._12MaskedMan2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -15061,13 +15061,13 @@ _vt.12MaskedMan2nd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -15082,7 +15082,7 @@ _vt.12MaskedMan2nd::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5DD4
+	.4byte onAction__12MaskedMan2ndP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -15127,7 +15127,7 @@ _vt.12MaskedMan2nd::
 	.4byte alertActionFinish__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5AD4
+	.4byte unit_e8__12MaskedMan2ndP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_f0__14DefaultMonsterP6Action
@@ -15145,7 +15145,7 @@ _vt.12MaskedMan2nd::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5A00
+	.4byte setHP__12MaskedMan2ndi
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -15304,7 +15304,7 @@ _vt.12MaskedMan2nd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5F8C
+	.4byte calcAction__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -15418,12 +15418,12 @@ _vt.12MaskedMan2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5FC8
+	.4byte monster_3f0__12MaskedMan2ndP4Unit
 
 vt_09F4EDB0::
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5A4C
+	.4byte monster_3f8__12MaskedMan2ndP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -15447,28 +15447,28 @@ vt_09F4EDB0::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5F3C
+	.4byte sub_080A5F3C__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5EA4
+	.4byte sub_080A5EA4__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5E14
+	.4byte sub_080A5E14__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5C88
+	.4byte sub_080A5C88__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5B10
+	.4byte sub_080A5B10__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A5A94
+	.4byte sub_080A5A94__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A59D0
+	.4byte sub_080A59D0__12MaskedMan2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A59BC
+	.4byte sub_080A59BC__12MaskedMan2nd
 
 _vt.21AbsolutelySafeCapsule.10UnitObject::
 	.2byte -32
@@ -15476,7 +15476,7 @@ _vt.21AbsolutelySafeCapsule.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A6074
+	.4byte _._21AbsolutelySafeCapsule
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -15523,7 +15523,7 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6074
+	.4byte _._21AbsolutelySafeCapsule
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -15541,13 +15541,13 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -15625,7 +15625,7 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A602C
+	.4byte setHP__21AbsolutelySafeCapsulei
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -15784,7 +15784,7 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6040
+	.4byte calcAction__21AbsolutelySafeCapsule
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -15898,10 +15898,10 @@ _vt.21AbsolutelySafeCapsule::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -15930,7 +15930,7 @@ _vt.5Porky.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A697C
+	.4byte _._5Porky
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -15977,7 +15977,7 @@ _vt.5Porky::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A697C
+	.4byte _._5Porky
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -15995,13 +15995,13 @@ _vt.5Porky::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -16016,7 +16016,7 @@ _vt.5Porky::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A647C
+	.4byte onAction__5PorkyP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -16034,7 +16034,7 @@ _vt.5Porky::
 	.4byte onActionReceive__14DefaultMonsterP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6238
+	.4byte unit_a0__5PorkyP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
@@ -16079,7 +16079,7 @@ _vt.5Porky::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6090
+	.4byte setHP__5Porkyi
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -16238,7 +16238,7 @@ _vt.5Porky::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6908
+	.4byte calcAction__5Porky
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -16352,10 +16352,10 @@ _vt.5Porky::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -16379,52 +16379,52 @@ _vt.5Porky::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6890
+	.4byte sub_080A6890__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A67A0
+	.4byte sub_080A67A0__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A66BC
+	.4byte sub_080A66BC__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6620
+	.4byte sub_080A6620__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A658C
+	.4byte sub_080A658C__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6478
+	.4byte sub_080A6478__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6418
+	.4byte sub_080A6418__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A63B8
+	.4byte sub_080A63B8__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6358
+	.4byte sub_080A6358__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A62FC
+	.4byte sub_080A62FC__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A61E4
+	.4byte sub_080A61E4__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6190
+	.4byte sub_080A6190__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A613C
+	.4byte sub_080A613C__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A60E8
+	.4byte sub_080A60E8__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A60E4
+	.4byte sub_080A60E4__5Porky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A60A4
+	.4byte sub_080A60A4__5Porky
 
 _vt.14MechaPorky0607.10UnitObject::
 	.2byte -32
@@ -16432,7 +16432,7 @@ _vt.14MechaPorky0607.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A6B50
+	.4byte _._14MechaPorky0607
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -16479,7 +16479,7 @@ _vt.14MechaPorky0607::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6B50
+	.4byte _._14MechaPorky0607
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -16497,13 +16497,13 @@ _vt.14MechaPorky0607::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -16542,7 +16542,7 @@ _vt.14MechaPorky0607::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6B18
+	.4byte onKill__14MechaPorky0607
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -16740,7 +16740,7 @@ _vt.14MechaPorky0607::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6A2C
+	.4byte calcAction__14MechaPorky0607
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -16854,10 +16854,10 @@ _vt.14MechaPorky0607::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6AA8
+	.4byte monster_3f0__14MechaPorky0607P4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -16881,13 +16881,13 @@ _vt.14MechaPorky0607::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6A68
+	.4byte sub_080A6A68__14MechaPorky0607
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A69E8
+	.4byte sub_080A69E8__14MechaPorky0607
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6998
+	.4byte sub_080A6998__14MechaPorky0607
 
 _vt.10MechaPorky.10UnitObject::
 	.2byte -32
@@ -16895,7 +16895,7 @@ _vt.10MechaPorky.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A6CE8
+	.4byte _._10MechaPorky
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -16942,7 +16942,7 @@ _vt.10MechaPorky::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6CE8
+	.4byte _._10MechaPorky
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -16960,13 +16960,13 @@ _vt.10MechaPorky::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -17005,7 +17005,7 @@ _vt.10MechaPorky::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6CB0
+	.4byte onKill__10MechaPorky
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -17203,7 +17203,7 @@ _vt.10MechaPorky::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6BC4
+	.4byte calcAction__10MechaPorky
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -17317,10 +17317,10 @@ _vt.10MechaPorky::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6C40
+	.4byte monster_3f0__10MechaPorkyP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -17344,13 +17344,13 @@ _vt.10MechaPorky::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6C00
+	.4byte sub_080A6C00__10MechaPorky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6B9C
+	.4byte sub_080A6B9C__10MechaPorky
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6B6C
+	.4byte sub_080A6B6C__10MechaPorky
 
 _vt.19NaturalKillerCyborg.10UnitObject::
 	.2byte -32
@@ -17358,7 +17358,7 @@ _vt.19NaturalKillerCyborg.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A769C
+	.4byte _._19NaturalKillerCyborg
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -17405,7 +17405,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A769C
+	.4byte _._19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -17423,13 +17423,13 @@ _vt.19NaturalKillerCyborg::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -17444,7 +17444,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6F4C
+	.4byte onAction__19NaturalKillerCyborgP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -17459,7 +17459,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte unit_90__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A6D04
+	.4byte onActionReceive__19NaturalKillerCyborgP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_a0__4UnitP6Action
@@ -17666,7 +17666,7 @@ _vt.19NaturalKillerCyborg::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A751C
+	.4byte calcAction__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -17780,10 +17780,10 @@ _vt.19NaturalKillerCyborg::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7648
+	.4byte monster_3f0__19NaturalKillerCyborgP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -17807,28 +17807,28 @@ _vt.19NaturalKillerCyborg::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7608
+	.4byte sub_080A7608__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A74E4
+	.4byte sub_080A74E4__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7448
+	.4byte sub_080A7448__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7298
+	.4byte sub_080A7298__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7238
+	.4byte sub_080A7238__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A71D8
+	.4byte sub_080A71D8__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7114
+	.4byte sub_080A7114__19NaturalKillerCyborg
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7064
+	.4byte sub_080A7064__19NaturalKillerCyborg
 
 _vt.14PorkColonel2nd.10UnitObject::
 	.2byte -32
@@ -17836,7 +17836,7 @@ _vt.14PorkColonel2nd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A7814
+	.4byte _._14PorkColonel2nd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -17883,7 +17883,7 @@ _vt.14PorkColonel2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7814
+	.4byte _._14PorkColonel2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -17901,13 +17901,13 @@ _vt.14PorkColonel2nd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -17922,7 +17922,7 @@ _vt.14PorkColonel2nd::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A76B8
+	.4byte onAction__14PorkColonel2ndP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -18144,7 +18144,7 @@ _vt.14PorkColonel2nd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A777C
+	.4byte calcAction__14PorkColonel2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -18258,10 +18258,10 @@ _vt.14PorkColonel2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -18290,7 +18290,7 @@ _vt.12NuclearRobot.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A79E0
+	.4byte _._12NuclearRobot
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -18337,7 +18337,7 @@ _vt.12NuclearRobot::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A79E0
+	.4byte _._12NuclearRobot
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -18355,13 +18355,13 @@ _vt.12NuclearRobot::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -18385,7 +18385,7 @@ _vt.12NuclearRobot::
 	.4byte onActionFinish__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A78A4
+	.4byte unit_88__12NuclearRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_90__4UnitP6Action
@@ -18394,13 +18394,13 @@ _vt.12NuclearRobot::
 	.4byte onActionReceive__14DefaultMonsterP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7830
+	.4byte unit_a0__12NuclearRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A79B4
+	.4byte onKill__12NuclearRobot
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -18598,10 +18598,10 @@ _vt.12NuclearRobot::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A798C
+	.4byte calcAction__12NuclearRobot
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A792C
+	.4byte monster_2c8__12NuclearRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onRoundBegin__7Monster
@@ -18712,10 +18712,10 @@ _vt.12NuclearRobot::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -18739,7 +18739,7 @@ _vt.12NuclearRobot::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A78D0
+	.4byte sub_080A78D0__12NuclearRobot
 
 _vt.12UpgradedRobo.10UnitObject::
 	.2byte -32
@@ -18747,7 +18747,7 @@ _vt.12UpgradedRobo.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A7B14
+	.4byte _._12UpgradedRobo
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -18794,7 +18794,7 @@ _vt.12UpgradedRobo::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7B14
+	.4byte _._12UpgradedRobo
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -18812,13 +18812,13 @@ _vt.12UpgradedRobo::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -18833,7 +18833,7 @@ _vt.12UpgradedRobo::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A79FC
+	.4byte onAction__12UpgradedRoboP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -19055,7 +19055,7 @@ _vt.12UpgradedRobo::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7AC4
+	.4byte calcAction__12UpgradedRobo
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -19169,10 +19169,10 @@ _vt.12UpgradedRobo::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -19201,7 +19201,7 @@ _vt.14PorkLieutenant.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A7CF8
+	.4byte _._14PorkLieutenant
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -19248,7 +19248,7 @@ _vt.14PorkLieutenant::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7CF8
+	.4byte _._14PorkLieutenant
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -19266,13 +19266,13 @@ _vt.14PorkLieutenant::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -19287,7 +19287,7 @@ _vt.14PorkLieutenant::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7B30
+	.4byte onAction__14PorkLieutenantP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -19509,7 +19509,7 @@ _vt.14PorkLieutenant::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7BF4
+	.4byte calcAction__14PorkLieutenant
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -19623,10 +19623,10 @@ _vt.14PorkLieutenant::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -19649,13 +19649,13 @@ _vt.14PorkLieutenant::
 	.2byte 0
 	.4byte getHealthPercent__14DefaultMonsteri
 
-_vt.9MiracleFassad.10UnitObject::
+_vt.13MiracleFassad.10UnitObject::
 	.2byte -32
 	.2byte 0
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A84AC
+	.4byte _._13MiracleFassad
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -19696,13 +19696,13 @@ _vt.9MiracleFassad.10UnitObject::
 	.2byte 0
 	.4byte sub_08081994
 
-_vt.9MiracleFassad::
+_vt.13MiracleFassad::
 	.2byte 0
 	.2byte 0
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A84AC
+	.4byte _._13MiracleFassad
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -19720,13 +19720,13 @@ _vt.9MiracleFassad::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -19741,7 +19741,7 @@ _vt.9MiracleFassad::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7EFC
+	.4byte onAction__13MiracleFassadP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -19933,7 +19933,7 @@ _vt.9MiracleFassad::
 	.4byte unit_268__4UnitUi
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7D14
+	.4byte removeOneStatus__13MiracleFassadUs
 	.2byte 0
 	.2byte 0
 	.4byte removeStatus__4UnitUs
@@ -19963,7 +19963,7 @@ _vt.9MiracleFassad::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A83E8
+	.4byte calcAction__13MiracleFassad
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -20077,10 +20077,10 @@ _vt.9MiracleFassad::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7DE0
+	.4byte monster_3f8__13MiracleFassadP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -20104,16 +20104,16 @@ _vt.9MiracleFassad::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8318
+	.4byte sub_080A8318__13MiracleFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A820C
+	.4byte sub_080A820C__13MiracleFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A80B4
+	.4byte sub_080A80B4__13MiracleFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A7DA0
+	.4byte sub_080A7DA0__13MiracleFassad
 
 _vt.12MaskedMan1st.10UnitObject::
 	.2byte -32
@@ -20121,7 +20121,7 @@ _vt.12MaskedMan1st.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A87F8
+	.4byte _._12MaskedMan1st
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -20168,7 +20168,7 @@ _vt.12MaskedMan1st::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A87F8
+	.4byte _._12MaskedMan1st
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -20186,13 +20186,13 @@ _vt.12MaskedMan1st::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -20207,7 +20207,7 @@ _vt.12MaskedMan1st::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A84C8
+	.4byte onAction__12MaskedMan1stP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -20429,7 +20429,7 @@ _vt.12MaskedMan1st::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A86F0
+	.4byte calcAction__12MaskedMan1st
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -20543,10 +20543,10 @@ _vt.12MaskedMan1st::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -20570,7 +20570,7 @@ _vt.12MaskedMan1st::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8660
+	.4byte sub_080A8660__12MaskedMan1st
 
 _vt.9HuggyBomb.10UnitObject::
 	.2byte -32
@@ -20578,7 +20578,7 @@ _vt.9HuggyBomb.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A8CF8
+	.4byte _._9HuggyBomb
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -20625,7 +20625,7 @@ _vt.9HuggyBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8CF8
+	.4byte _._9HuggyBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -20643,13 +20643,13 @@ _vt.9HuggyBomb::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -20664,7 +20664,7 @@ _vt.9HuggyBomb::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8854
+	.4byte onAction__9HuggyBombP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -20886,7 +20886,7 @@ _vt.9HuggyBomb::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8BF4
+	.4byte calcAction__9HuggyBomb
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -21000,10 +21000,10 @@ _vt.9HuggyBomb::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -21027,22 +21027,22 @@ _vt.9HuggyBomb::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8BB4
+	.4byte sub_080A8BB4__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8B38
+	.4byte sub_080A8B38__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8ABC
+	.4byte sub_080A8ABC__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8A44
+	.4byte sub_080A8A44__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A89C8
+	.4byte sub_080A89C8__9HuggyBomb
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8814
+	.4byte sub_080A8814__9HuggyBomb
 
 _vt.7TLCTree.10UnitObject::
 	.2byte -32
@@ -21050,7 +21050,7 @@ _vt.7TLCTree.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A8D94
+	.4byte _._7TLCTree
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -21097,7 +21097,7 @@ _vt.7TLCTree::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8D94
+	.4byte _._7TLCTree
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -21115,13 +21115,13 @@ _vt.7TLCTree::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -21160,7 +21160,7 @@ _vt.7TLCTree::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8D78
+	.4byte onKill__7TLCTree
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -21358,7 +21358,7 @@ _vt.7TLCTree::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8D14
+	.4byte calcAction__7TLCTree
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -21472,10 +21472,10 @@ _vt.7TLCTree::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -21504,7 +21504,7 @@ _vt.11BarrierTrio.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A96BC
+	.4byte _._11BarrierTrio
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -21551,7 +21551,7 @@ _vt.11BarrierTrio::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A96BC
+	.4byte _._11BarrierTrio
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -21569,13 +21569,13 @@ _vt.11BarrierTrio::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -21599,13 +21599,13 @@ _vt.11BarrierTrio::
 	.4byte onActionFinish__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9234
+	.4byte unit_88__11BarrierTrioP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_90__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A900C
+	.4byte onActionReceive__11BarrierTrioP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_a0__4UnitP6Action
@@ -21653,7 +21653,7 @@ _vt.11BarrierTrio::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8E04
+	.4byte setHP__11BarrierTrioi
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -21812,7 +21812,7 @@ _vt.11BarrierTrio::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9544
+	.4byte calcAction__11BarrierTrio
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -21878,7 +21878,7 @@ _vt.11BarrierTrio::
 	.4byte numWeaknesses__C7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8DB0
+	.4byte getWeakness__C11BarrierTrioi
 	.2byte 0
 	.2byte 0
 	.4byte battlePos__C7Monster
@@ -21926,10 +21926,10 @@ _vt.11BarrierTrio::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9648
+	.4byte monster_3f0__11BarrierTrioP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -21953,25 +21953,25 @@ _vt.11BarrierTrio::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9518
+	.4byte sub_080A9518__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9424
+	.4byte sub_080A9424__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9408
+	.4byte sub_080A9408__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A93EC
+	.4byte sub_080A93EC__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9360
+	.4byte sub_080A9360__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8FDC
+	.4byte sub_080A8FDC__11BarrierTrio
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A8E18
+	.4byte sub_080A8E18__11BarrierTrio
 
 _vt.9Dragonfly.10UnitObject::
 	.2byte -32
@@ -21979,7 +21979,7 @@ _vt.9Dragonfly.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A972C
+	.4byte _._9Dragonfly
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -22026,7 +22026,7 @@ _vt.9Dragonfly::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A972C
+	.4byte _._9Dragonfly
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -22044,13 +22044,13 @@ _vt.9Dragonfly::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -22287,7 +22287,7 @@ _vt.9Dragonfly::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A96D8
+	.4byte calcAction__9Dragonfly
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -22401,10 +22401,10 @@ _vt.9Dragonfly::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -22433,7 +22433,7 @@ _vt.13EerieSmile4th.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9834
+	.4byte _._13EerieSmile4th
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -22480,7 +22480,7 @@ _vt.13EerieSmile4th::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9834
+	.4byte _._13EerieSmile4th
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -22498,13 +22498,13 @@ _vt.13EerieSmile4th::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -22741,7 +22741,7 @@ _vt.13EerieSmile4th::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9748
+	.4byte calcAction__13EerieSmile4th
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -22855,10 +22855,10 @@ _vt.13EerieSmile4th::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A97CC
+	.4byte monster_3f0__13EerieSmile4thP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -22887,7 +22887,7 @@ _vt.8Titanian.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9874
+	.4byte _._8Titanian
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -22934,7 +22934,7 @@ _vt.8Titanian::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9874
+	.4byte _._8Titanian
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -22952,13 +22952,13 @@ _vt.8Titanian::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -23195,7 +23195,7 @@ _vt.8Titanian::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9850
+	.4byte calcAction__8Titanian
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -23309,10 +23309,10 @@ _vt.8Titanian::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -23341,7 +23341,7 @@ _vt.13EerieSmile2nd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9948
+	.4byte _._13EerieSmile2nd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -23388,7 +23388,7 @@ _vt.13EerieSmile2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9948
+	.4byte _._13EerieSmile2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -23406,13 +23406,13 @@ _vt.13EerieSmile2nd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -23649,7 +23649,7 @@ _vt.13EerieSmile2nd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9890
+	.4byte calcAction__13EerieSmile2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -23763,10 +23763,10 @@ _vt.13EerieSmile2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A98E0
+	.4byte monster_3f0__13EerieSmile2ndP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -23795,7 +23795,7 @@ _vt.9Monkalrus.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9990
+	.4byte _._9Monkalrus
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -23842,7 +23842,7 @@ _vt.9Monkalrus::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9990
+	.4byte _._9Monkalrus
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -23860,13 +23860,13 @@ _vt.9Monkalrus::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -24103,7 +24103,7 @@ _vt.9Monkalrus::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9964
+	.4byte calcAction__9Monkalrus
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -24217,10 +24217,10 @@ _vt.9Monkalrus::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -24249,7 +24249,7 @@ _vt.13EerieSmile1st.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9A74
+	.4byte _._13EerieSmile1st
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -24296,7 +24296,7 @@ _vt.13EerieSmile1st::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9A74
+	.4byte _._13EerieSmile1st
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -24314,13 +24314,13 @@ _vt.13EerieSmile1st::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -24557,7 +24557,7 @@ _vt.13EerieSmile1st::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A99AC
+	.4byte calcAction__13EerieSmile1st
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -24671,10 +24671,10 @@ _vt.13EerieSmile1st::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9A0C
+	.4byte monster_3f0__13EerieSmile1stP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -24703,7 +24703,7 @@ _vt.13EerieSmile3rd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9B7C
+	.4byte _._13EerieSmile3rd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -24750,7 +24750,7 @@ _vt.13EerieSmile3rd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9B7C
+	.4byte _._13EerieSmile3rd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -24768,13 +24768,13 @@ _vt.13EerieSmile3rd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -25011,7 +25011,7 @@ _vt.13EerieSmile3rd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9A90
+	.4byte calcAction__13EerieSmile3rd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -25125,10 +25125,10 @@ _vt.13EerieSmile3rd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9B14
+	.4byte monster_3f0__13EerieSmile3rdP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -25157,7 +25157,7 @@ _vt.12Zombieshroom.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9C34
+	.4byte _._12Zombieshroom
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -25204,7 +25204,7 @@ _vt.12Zombieshroom::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9C34
+	.4byte _._12Zombieshroom
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -25222,13 +25222,13 @@ _vt.12Zombieshroom::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -25465,7 +25465,7 @@ _vt.12Zombieshroom::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9B98
+	.4byte calcAction__12Zombieshroom
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -25579,10 +25579,10 @@ _vt.12Zombieshroom::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -25611,7 +25611,7 @@ _vt.10MasterEddy.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9DD0
+	.4byte _._10MasterEddy
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -25658,7 +25658,7 @@ _vt.10MasterEddy::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9DD0
+	.4byte _._10MasterEddy
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -25676,13 +25676,13 @@ _vt.10MasterEddy::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -25697,7 +25697,7 @@ _vt.10MasterEddy::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9C50
+	.4byte onAction__10MasterEddyP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -25721,7 +25721,7 @@ _vt.10MasterEddy::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9D98
+	.4byte onKill__10MasterEddy
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -25919,7 +25919,7 @@ _vt.10MasterEddy::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9D64
+	.4byte calcAction__10MasterEddy
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -26033,10 +26033,10 @@ _vt.10MasterEddy::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -26065,7 +26065,7 @@ _vt.10FishRoeMan.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9E38
+	.4byte _._10FishRoeMan
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -26112,7 +26112,7 @@ _vt.10FishRoeMan::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9E38
+	.4byte _._10FishRoeMan
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -26130,13 +26130,13 @@ _vt.10FishRoeMan::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -26175,7 +26175,7 @@ _vt.10FishRoeMan::
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9E18
+	.4byte onKill__10FishRoeMan
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -26373,7 +26373,7 @@ _vt.10FishRoeMan::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9DEC
+	.4byte calcAction__10FishRoeMan
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -26487,10 +26487,10 @@ _vt.10FishRoeMan::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -26519,7 +26519,7 @@ _vt.10NavySqueal.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080A9ECC
+	.4byte _._10NavySqueal
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -26566,7 +26566,7 @@ _vt.10NavySqueal::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9ECC
+	.4byte _._10NavySqueal
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -26584,13 +26584,13 @@ _vt.10NavySqueal::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -26827,7 +26827,7 @@ _vt.10NavySqueal::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9E54
+	.4byte calcAction__10NavySqueal
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -26941,10 +26941,10 @@ _vt.10NavySqueal::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -26973,7 +26973,7 @@ _vt.9NewFassad.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA418
+	.4byte _._9NewFassad
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -27020,7 +27020,7 @@ _vt.9NewFassad::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA418
+	.4byte _._9NewFassad
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -27038,13 +27038,13 @@ _vt.9NewFassad::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -27059,7 +27059,7 @@ _vt.9NewFassad::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9F3C
+	.4byte onAction__9NewFassadP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -27251,7 +27251,7 @@ _vt.9NewFassad::
 	.4byte unit_268__4UnitUi
 	.2byte 0
 	.2byte 0
-	.4byte sub_080A9EE8
+	.4byte removeOneStatus__9NewFassadUs
 	.2byte 0
 	.2byte 0
 	.4byte removeStatus__4UnitUs
@@ -27281,7 +27281,7 @@ _vt.9NewFassad::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA1F8
+	.4byte calcAction__9NewFassad
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -27395,10 +27395,10 @@ _vt.9NewFassad::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA314
+	.4byte monster_3f0__9NewFassadP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -27422,19 +27422,19 @@ _vt.9NewFassad::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA2D4
+	.4byte sub_080AA2D4__9NewFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA19C
+	.4byte sub_080AA19C__9NewFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA11C
+	.4byte sub_080AA11C__9NewFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA09C
+	.4byte sub_080AA09C__9NewFassad
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA080
+	.4byte sub_080AA080__9NewFassad
 
 _vt.7Hothead.10UnitObject::
 	.2byte -32
@@ -27442,7 +27442,7 @@ _vt.7Hothead.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA488
+	.4byte _._7Hothead
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -27489,7 +27489,7 @@ _vt.7Hothead::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA488
+	.4byte _._7Hothead
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -27507,13 +27507,13 @@ _vt.7Hothead::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -27750,7 +27750,7 @@ _vt.7Hothead::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA434
+	.4byte calcAction__7Hothead
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -27864,10 +27864,10 @@ _vt.7Hothead::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -27896,7 +27896,7 @@ _vt.8Blazefly.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA4F0
+	.4byte _._8Blazefly
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -27943,7 +27943,7 @@ _vt.8Blazefly::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA4F0
+	.4byte _._8Blazefly
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -27961,13 +27961,13 @@ _vt.8Blazefly::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -28204,7 +28204,7 @@ _vt.8Blazefly::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA4A4
+	.4byte calcAction__8Blazefly
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -28318,10 +28318,10 @@ _vt.8Blazefly::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -28350,7 +28350,7 @@ _vt.10ScaredyBot.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA5BC
+	.4byte _._10ScaredyBot
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -28397,7 +28397,7 @@ _vt.10ScaredyBot::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA5BC
+	.4byte _._10ScaredyBot
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -28415,13 +28415,13 @@ _vt.10ScaredyBot::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -28658,7 +28658,7 @@ _vt.10ScaredyBot::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA50C
+	.4byte calcAction__10ScaredyBot
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -28772,10 +28772,10 @@ _vt.10ScaredyBot::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -28804,7 +28804,7 @@ _vt.12SteelGorilla.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA974
+	.4byte _._12SteelGorilla
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -28851,7 +28851,7 @@ _vt.12SteelGorilla::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA974
+	.4byte _._12SteelGorilla
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -28869,13 +28869,13 @@ _vt.12SteelGorilla::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -28905,7 +28905,7 @@ _vt.12SteelGorilla::
 	.4byte unit_90__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA618
+	.4byte onActionReceive__12SteelGorillaP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_a0__4UnitP6Action
@@ -29112,7 +29112,7 @@ _vt.12SteelGorilla::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA8D4
+	.4byte calcAction__12SteelGorilla
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -29226,10 +29226,10 @@ _vt.12SteelGorilla::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -29253,13 +29253,13 @@ _vt.12SteelGorilla::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA82C
+	.4byte sub_080AA82C__12SteelGorilla
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA818
+	.4byte sub_080AA818__12SteelGorilla
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA5D8
+	.4byte sub_080AA5D8__12SteelGorilla
 
 _vt.7TenYeti.10UnitObject::
 	.2byte -32
@@ -29267,7 +29267,7 @@ _vt.7TenYeti.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AA9E0
+	.4byte _._7TenYeti
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -29314,7 +29314,7 @@ _vt.7TenYeti::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA9E0
+	.4byte _._7TenYeti
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -29332,13 +29332,13 @@ _vt.7TenYeti::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -29575,7 +29575,7 @@ _vt.7TenYeti::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA990
+	.4byte calcAction__7TenYeti
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -29689,10 +29689,10 @@ _vt.7TenYeti::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -29721,7 +29721,7 @@ _vt.9ChillyDog.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AAA40
+	.4byte _._9ChillyDog
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -29768,7 +29768,7 @@ _vt.9ChillyDog::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAA40
+	.4byte _._9ChillyDog
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -29786,13 +29786,13 @@ _vt.9ChillyDog::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -30029,7 +30029,7 @@ _vt.9ChillyDog::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AA9FC
+	.4byte calcAction__9ChillyDog
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -30143,10 +30143,10 @@ _vt.9ChillyDog::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -30175,7 +30175,7 @@ _vt.13PorkCommander.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AAAD8
+	.4byte _._13PorkCommander
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -30222,7 +30222,7 @@ _vt.13PorkCommander::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAAD8
+	.4byte _._13PorkCommander
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -30240,13 +30240,13 @@ _vt.13PorkCommander::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -30483,7 +30483,7 @@ _vt.13PorkCommander::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAA5C
+	.4byte calcAction__13PorkCommander
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -30597,10 +30597,10 @@ _vt.13PorkCommander::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -30629,7 +30629,7 @@ _vt.15AlmostMechaLion.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AAC80
+	.4byte _._15AlmostMechaLion
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -30676,7 +30676,7 @@ _vt.15AlmostMechaLion::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAC80
+	.4byte _._15AlmostMechaLion
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -30694,13 +30694,13 @@ _vt.15AlmostMechaLion::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -30937,10 +30937,10 @@ _vt.15AlmostMechaLion::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAB98
+	.4byte calcAction__15AlmostMechaLion
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAB38
+	.4byte monster_2c8__15AlmostMechaLionP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onRoundBegin__7Monster
@@ -31051,10 +31051,10 @@ _vt.15AlmostMechaLion::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -31078,7 +31078,7 @@ _vt.15AlmostMechaLion::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAAF4
+	.4byte sub_080AAAF4__15AlmostMechaLion
 
 _vt.7BroTeam.10UnitObject::
 	.2byte -32
@@ -31086,7 +31086,7 @@ _vt.7BroTeam.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AAD94
+	.4byte _._7BroTeam
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -31133,7 +31133,7 @@ _vt.7BroTeam::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAD94
+	.4byte _._7BroTeam
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -31151,13 +31151,13 @@ _vt.7BroTeam::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -31172,7 +31172,7 @@ _vt.7BroTeam::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAC9C
+	.4byte onAction__7BroTeamP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -31394,7 +31394,7 @@ _vt.7BroTeam::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAD64
+	.4byte calcAction__7BroTeam
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -31508,10 +31508,10 @@ _vt.7BroTeam::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -31540,7 +31540,7 @@ _vt.9MrGenetor.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB168
+	.4byte _._9MrGenetor
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -31587,7 +31587,7 @@ _vt.9MrGenetor::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB168
+	.4byte _._9MrGenetor
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -31605,13 +31605,13 @@ _vt.9MrGenetor::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -31626,7 +31626,7 @@ _vt.9MrGenetor::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAE94
+	.4byte onAction__9MrGenetorP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -31689,7 +31689,7 @@ _vt.9MrGenetor::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AADB0
+	.4byte setHP__9MrGenetori
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -31848,7 +31848,7 @@ _vt.9MrGenetor::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB03C
+	.4byte calcAction__9MrGenetor
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -31872,7 +31872,7 @@ _vt.9MrGenetor::
 	.4byte monster_2f8__7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AADD4
+	.4byte monster_300__9MrGenetori
 	.2byte 0
 	.2byte 0
 	.4byte monster_308__7MonsterRC3Msg
@@ -31962,10 +31962,10 @@ _vt.9MrGenetor::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB100
+	.4byte monster_3f0__9MrGenetorP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -31989,16 +31989,16 @@ _vt.9MrGenetor::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAFD8
+	.4byte sub_080AAFD8__9MrGenetor
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAFA4
+	.4byte sub_080AAFA4__9MrGenetor
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAF94
+	.4byte sub_080AAF94__9MrGenetor
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AAE54
+	.4byte sub_080AAE54__9MrGenetor
 
 _vt.15MissMarshmallow.10UnitObject::
 	.2byte -32
@@ -32006,7 +32006,7 @@ _vt.15MissMarshmallow.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB32C
+	.4byte _._15MissMarshmallow
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -32053,7 +32053,7 @@ _vt.15MissMarshmallow::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB32C
+	.4byte _._15MissMarshmallow
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -32071,13 +32071,13 @@ _vt.15MissMarshmallow::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -32314,7 +32314,7 @@ _vt.15MissMarshmallow::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB1E4
+	.4byte calcAction__15MissMarshmallow
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -32428,10 +32428,10 @@ _vt.15MissMarshmallow::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB2C4
+	.4byte monster_3f0__15MissMarshmallowP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -32455,13 +32455,13 @@ _vt.15MissMarshmallow::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB284
+	.4byte sub_080AB284__15MissMarshmallow
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB1B0
+	.4byte sub_080AB1B0__15MissMarshmallow
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB184
+	.4byte sub_080AB184__15MissMarshmallow
 
 _vt.11SurpriseBox.10UnitObject::
 	.2byte -32
@@ -32469,7 +32469,7 @@ _vt.11SurpriseBox.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB3A8
+	.4byte _._11SurpriseBox
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -32516,7 +32516,7 @@ _vt.11SurpriseBox::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB3A8
+	.4byte _._11SurpriseBox
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -32534,13 +32534,13 @@ _vt.11SurpriseBox::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -32777,7 +32777,7 @@ _vt.11SurpriseBox::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB348
+	.4byte calcAction__11SurpriseBox
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -32891,10 +32891,10 @@ _vt.11SurpriseBox::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -32923,7 +32923,7 @@ _vt.10BatteryMan.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB41C
+	.4byte _._10BatteryMan
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -32970,7 +32970,7 @@ _vt.10BatteryMan::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB41C
+	.4byte _._10BatteryMan
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -32988,13 +32988,13 @@ _vt.10BatteryMan::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -33231,7 +33231,7 @@ _vt.10BatteryMan::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB3C4
+	.4byte calcAction__10BatteryMan
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -33345,10 +33345,10 @@ _vt.10BatteryMan::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -33377,7 +33377,7 @@ _vt.9MinorRobo.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AB7A8
+	.4byte _._9MinorRobo
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -33424,7 +33424,7 @@ _vt.9MinorRobo::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB7A8
+	.4byte _._9MinorRobo
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -33442,13 +33442,13 @@ _vt.9MinorRobo::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -33478,7 +33478,7 @@ _vt.9MinorRobo::
 	.4byte unit_90__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB478
+	.4byte onActionReceive__9MinorRoboP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_a0__4UnitP6Action
@@ -33685,7 +33685,7 @@ _vt.9MinorRobo::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB6B8
+	.4byte calcAction__9MinorRobo
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -33799,10 +33799,10 @@ _vt.9MinorRobo::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB758
+	.4byte monster_3f0__9MinorRoboP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -33826,13 +33826,13 @@ _vt.9MinorRobo::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB660
+	.4byte sub_080AB660__9MinorRobo
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB650
+	.4byte sub_080AB650__9MinorRobo
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB438
+	.4byte sub_080AB438__9MinorRobo
 
 _vt.11SadJunkHeap.10UnitObject::
 	.2byte -32
@@ -33840,7 +33840,7 @@ _vt.11SadJunkHeap.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ABA1C
+	.4byte _._11SadJunkHeap
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -33887,7 +33887,7 @@ _vt.11SadJunkHeap::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABA1C
+	.4byte _._11SadJunkHeap
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -33905,13 +33905,13 @@ _vt.11SadJunkHeap::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -33926,7 +33926,7 @@ _vt.11SadJunkHeap::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB824
+	.4byte onAction__11SadJunkHeapP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -34118,7 +34118,7 @@ _vt.11SadJunkHeap::
 	.4byte unit_268__4UnitUi
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB7C4
+	.4byte removeOneStatus__11SadJunkHeapUs
 	.2byte 0
 	.2byte 0
 	.4byte removeStatus__4UnitUs
@@ -34148,7 +34148,7 @@ _vt.11SadJunkHeap::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB98C
+	.4byte calcAction__11SadJunkHeap
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -34262,10 +34262,10 @@ _vt.11SadJunkHeap::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -34289,7 +34289,7 @@ _vt.11SadJunkHeap::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AB924
+	.4byte sub_080AB924__11SadJunkHeap
 
 _vt.11AtomicRobot.10UnitObject::
 	.2byte -32
@@ -34297,7 +34297,7 @@ _vt.11AtomicRobot.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ABB24
+	.4byte _._11AtomicRobot
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -34344,7 +34344,7 @@ _vt.11AtomicRobot::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABB24
+	.4byte _._11AtomicRobot
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -34362,13 +34362,13 @@ _vt.11AtomicRobot::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -34392,7 +34392,7 @@ _vt.11AtomicRobot::
 	.4byte onActionFinish__4UnitP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABAAC
+	.4byte unit_88__11AtomicRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_90__4UnitP6Action
@@ -34401,13 +34401,13 @@ _vt.11AtomicRobot::
 	.4byte onActionReceive__14DefaultMonsterP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABA38
+	.4byte unit_a0__11AtomicRobotP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABAFC
+	.4byte onKill__11AtomicRobot
 	.2byte 0
 	.2byte 0
 	.4byte revive__4Unit
@@ -34605,7 +34605,7 @@ _vt.11AtomicRobot::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABAD8
+	.4byte calcAction__11AtomicRobot
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -34719,10 +34719,10 @@ _vt.11AtomicRobot::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -34751,7 +34751,7 @@ _vt.9Barricade.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ABBA4
+	.4byte _._9Barricade
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -34798,7 +34798,7 @@ _vt.9Barricade::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABBA4
+	.4byte _._9Barricade
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -34816,13 +34816,13 @@ _vt.9Barricade::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -35059,7 +35059,7 @@ _vt.9Barricade::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABB40
+	.4byte calcAction__9Barricade
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -35173,10 +35173,10 @@ _vt.9Barricade::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -35205,7 +35205,7 @@ _vt.20WomanizingPigMask2nd.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ABE6C
+	.4byte _._20WomanizingPigMask2nd
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -35252,7 +35252,7 @@ _vt.20WomanizingPigMask2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABE6C
+	.4byte _._20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -35270,13 +35270,13 @@ _vt.20WomanizingPigMask2nd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -35291,7 +35291,7 @@ _vt.20WomanizingPigMask2nd::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABC00
+	.4byte onAction__20WomanizingPigMask2ndP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -35513,7 +35513,7 @@ _vt.20WomanizingPigMask2nd::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABDBC
+	.4byte calcAction__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -35627,10 +35627,10 @@ _vt.20WomanizingPigMask2nd::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABE0C
+	.4byte monster_3f0__20WomanizingPigMask2ndP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -35654,24 +35654,24 @@ _vt.20WomanizingPigMask2nd::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABD3C
+	.4byte sub_080ABD3C__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABD28
+	.4byte sub_080ABD28__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABCD4
+	.4byte sub_080ABCD4__20WomanizingPigMask2nd
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABBC0
+	.4byte sub_080ABBC0__20WomanizingPigMask2nd
 
-_vt.20WomanizingPigmask1st.10UnitObject::
+_vt.20WomanizingPigMask1st.10UnitObject::
 	.2byte -32
 	.2byte 0
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC1B4
+	.4byte _._20WomanizingPigMask1st
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -35712,13 +35712,13 @@ _vt.20WomanizingPigmask1st.10UnitObject::
 	.2byte 0
 	.4byte sub_08081994
 
-_vt.20WomanizingPigmask1st::
+_vt.20WomanizingPigMask1st::
 	.2byte 0
 	.2byte 0
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC1B4
+	.4byte _._20WomanizingPigMask1st
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -35736,13 +35736,13 @@ _vt.20WomanizingPigmask1st::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -35757,7 +35757,7 @@ _vt.20WomanizingPigmask1st::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABF7C
+	.4byte onAction__20WomanizingPigMask1stP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -35820,7 +35820,7 @@ _vt.20WomanizingPigmask1st::
 	.4byte setLevel__4Uniti
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ABE88
+	.4byte setHP__20WomanizingPigMask1sti
 	.2byte 0
 	.2byte 0
 	.4byte setMaxHP__4Uniti
@@ -35979,7 +35979,7 @@ _vt.20WomanizingPigmask1st::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC044
+	.4byte calcAction__20WomanizingPigMask1st
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -36093,10 +36093,10 @@ _vt.20WomanizingPigmask1st::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -36125,7 +36125,7 @@ _vt.11WoundupBear.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC210
+	.4byte _._11WoundupBear
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -36172,7 +36172,7 @@ _vt.11WoundupBear::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC210
+	.4byte _._11WoundupBear
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -36190,13 +36190,13 @@ _vt.11WoundupBear::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -36433,7 +36433,7 @@ _vt.11WoundupBear::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC1D0
+	.4byte calcAction__11WoundupBear
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -36547,10 +36547,10 @@ _vt.11WoundupBear::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -36579,7 +36579,7 @@ _vt.11MechaTurtle.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC360
+	.4byte _._11MechaTurtle
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -36626,7 +36626,7 @@ _vt.11MechaTurtle::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC360
+	.4byte _._11MechaTurtle
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -36644,13 +36644,13 @@ _vt.11MechaTurtle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -36809,7 +36809,7 @@ _vt.11MechaTurtle::
 	.4byte kindness__C4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC22C
+	.4byte getElementWeakness__C11MechaTurtleUi
 	.2byte 0
 	.2byte 0
 	.4byte getStatusWeakness__C4UnitUs
@@ -36887,7 +36887,7 @@ _vt.11MechaTurtle::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC2A0
+	.4byte calcAction__11MechaTurtle
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -36902,7 +36902,7 @@ _vt.11MechaTurtle::
 	.4byte scaledExperience__14DefaultMonster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC260
+	.4byte calcItemDrop__11MechaTurtle
 	.2byte 0
 	.2byte 0
 	.4byte scaledMoney__7Monster
@@ -37001,10 +37001,10 @@ _vt.11MechaTurtle::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC2FC
+	.4byte monster_3f0__11MechaTurtleP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -37033,7 +37033,7 @@ _vt.11JealousBass.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC574
+	.4byte _._11JealousBass
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -37080,7 +37080,7 @@ _vt.11JealousBass::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC574
+	.4byte _._11JealousBass
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -37098,13 +37098,13 @@ _vt.11JealousBass::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -37341,7 +37341,7 @@ _vt.11JealousBass::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC4A8
+	.4byte calcAction__11JealousBass
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -37455,10 +37455,10 @@ _vt.11JealousBass::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC548
+	.4byte monster_3f0__11JealousBassP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -37482,13 +37482,13 @@ _vt.11JealousBass::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC408
+	.4byte sub_080AC408__11JealousBass
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC3BC
+	.4byte sub_080AC3BC__11JealousBass
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC37C
+	.4byte sub_080AC37C__11JealousBass
 
 _vt.10BeatenDrum.10UnitObject::
 	.2byte -32
@@ -37496,7 +37496,7 @@ _vt.10BeatenDrum.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC6E8
+	.4byte _._10BeatenDrum
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -37543,7 +37543,7 @@ _vt.10BeatenDrum::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC6E8
+	.4byte _._10BeatenDrum
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -37561,13 +37561,13 @@ _vt.10BeatenDrum::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -37582,7 +37582,7 @@ _vt.10BeatenDrum::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC590
+	.4byte onAction__10BeatenDrumP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -37804,7 +37804,7 @@ _vt.10BeatenDrum::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC678
+	.4byte calcAction__10BeatenDrum
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -37918,10 +37918,10 @@ _vt.10BeatenDrum::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -37950,7 +37950,7 @@ _vt.13WailingGuitar.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC734
+	.4byte _._13WailingGuitar
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -37997,7 +37997,7 @@ _vt.13WailingGuitar::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC734
+	.4byte _._13WailingGuitar
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -38015,13 +38015,13 @@ _vt.13WailingGuitar::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -38258,7 +38258,7 @@ _vt.13WailingGuitar::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC704
+	.4byte calcAction__13WailingGuitar
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -38372,10 +38372,10 @@ _vt.13WailingGuitar::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -38404,7 +38404,7 @@ _vt.10StickySlug.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC7C8
+	.4byte _._10StickySlug
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -38451,7 +38451,7 @@ _vt.10StickySlug::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC7C8
+	.4byte _._10StickySlug
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -38469,13 +38469,13 @@ _vt.10StickySlug::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -38712,7 +38712,7 @@ _vt.10StickySlug::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC7A0
+	.4byte calcAction__10StickySlug
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -38721,7 +38721,7 @@ _vt.10StickySlug::
 	.4byte onRoundBegin__7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC750
+	.4byte onRoundEnd__10StickySlug
 	.2byte 0
 	.2byte 0
 	.4byte scaledExperience__14DefaultMonster
@@ -38826,10 +38826,10 @@ _vt.10StickySlug::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -38858,7 +38858,7 @@ _vt.8Pigtunia.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC834
+	.4byte _._8Pigtunia
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -38905,7 +38905,7 @@ _vt.8Pigtunia::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC834
+	.4byte _._8Pigtunia
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -38923,13 +38923,13 @@ _vt.8Pigtunia::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -39166,7 +39166,7 @@ _vt.8Pigtunia::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC7E4
+	.4byte calcAction__8Pigtunia
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -39280,10 +39280,10 @@ _vt.8Pigtunia::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -39312,7 +39312,7 @@ _vt.11Cattlesnake.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AC8CC
+	.4byte _._11Cattlesnake
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -39359,7 +39359,7 @@ _vt.11Cattlesnake::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC8CC
+	.4byte _._11Cattlesnake
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -39377,13 +39377,13 @@ _vt.11Cattlesnake::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -39620,7 +39620,7 @@ _vt.11Cattlesnake::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC850
+	.4byte calcAction__11Cattlesnake
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -39734,10 +39734,10 @@ _vt.11Cattlesnake::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -39766,7 +39766,7 @@ _vt.10StickyGlop.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ACA74
+	.4byte _._10StickyGlop
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -39813,7 +39813,7 @@ _vt.10StickyGlop::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACA74
+	.4byte _._10StickyGlop
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -39831,13 +39831,13 @@ _vt.10StickyGlop::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -40074,7 +40074,7 @@ _vt.10StickyGlop::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC9D4
+	.4byte calcAction__10StickyGlop
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -40188,10 +40188,10 @@ _vt.10StickyGlop::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC928
+	.4byte monster_3f8__10StickyGlopP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -40215,13 +40215,13 @@ _vt.10StickyGlop::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC9A8
+	.4byte sub_080AC9A8__10StickyGlop
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC954
+	.4byte sub_080AC954__10StickyGlop
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AC8E8
+	.4byte sub_080AC8E8__10StickyGlop
 
 _vt.10SandLizard.10UnitObject::
 	.2byte -32
@@ -40229,7 +40229,7 @@ _vt.10SandLizard.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ACAD0
+	.4byte _._10SandLizard
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -40276,7 +40276,7 @@ _vt.10SandLizard::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACAD0
+	.4byte _._10SandLizard
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -40294,13 +40294,13 @@ _vt.10SandLizard::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -40537,7 +40537,7 @@ _vt.10SandLizard::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACA90
+	.4byte calcAction__10SandLizard
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -40651,10 +40651,10 @@ _vt.10SandLizard::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -40683,7 +40683,7 @@ _vt.8PorkTank.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ACCE4
+	.4byte _._8PorkTank
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -40730,7 +40730,7 @@ _vt.8PorkTank::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACCE4
+	.4byte _._8PorkTank
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -40748,13 +40748,13 @@ _vt.8PorkTank::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -40991,7 +40991,7 @@ _vt.8PorkTank::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACC04
+	.4byte calcAction__8PorkTank
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -41105,10 +41105,10 @@ _vt.8PorkTank::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACAEC
+	.4byte monster_3f8__8PorkTankP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -41132,13 +41132,13 @@ _vt.8PorkTank::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACCA4
+	.4byte sub_080ACCA4__8PorkTank
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACBD4
+	.4byte sub_080ACBD4__8PorkTank
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACB58
+	.4byte sub_080ACB58__8PorkTank
 
 _vt.11PorkSoldier.10UnitObject::
 	.2byte -32
@@ -41146,7 +41146,7 @@ _vt.11PorkSoldier.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080ACF20
+	.4byte _._11PorkSoldier
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -41193,7 +41193,7 @@ _vt.11PorkSoldier::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACF20
+	.4byte _._11PorkSoldier
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -41211,13 +41211,13 @@ _vt.11PorkSoldier::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -41232,7 +41232,7 @@ _vt.11PorkSoldier::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACD84
+	.4byte onAction__11PorkSoldierP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -41250,7 +41250,7 @@ _vt.11PorkSoldier::
 	.4byte onActionReceive__14DefaultMonsterP6Action
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACD00
+	.4byte unit_a0__11PorkSoldierP6Action
 	.2byte 0
 	.2byte 0
 	.4byte nullsub_106__4Unit
@@ -41454,7 +41454,7 @@ _vt.11PorkSoldier::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACE64
+	.4byte calcAction__11PorkSoldier
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -41568,10 +41568,10 @@ _vt.11PorkSoldier::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -41600,7 +41600,7 @@ _vt.8Pseudoor.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD074
+	.4byte _._8Pseudoor
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -41647,7 +41647,7 @@ _vt.8Pseudoor::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD074
+	.4byte _._8Pseudoor
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -41665,13 +41665,13 @@ _vt.8Pseudoor::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -41686,7 +41686,7 @@ _vt.8Pseudoor::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080ACF3C
+	.4byte onAction__8PseudoorP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -41908,7 +41908,7 @@ _vt.8Pseudoor::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD004
+	.4byte calcAction__8Pseudoor
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -42022,10 +42022,10 @@ _vt.8Pseudoor::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -42054,7 +42054,7 @@ _vt.12RockingGhost.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD198
+	.4byte _._12RockingGhost
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -42101,7 +42101,7 @@ _vt.12RockingGhost::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD198
+	.4byte _._12RockingGhost
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -42119,13 +42119,13 @@ _vt.12RockingGhost::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -42362,10 +42362,10 @@ _vt.12RockingGhost::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD10C
+	.4byte calcAction__12RockingGhost
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD090
+	.4byte monster_2c8__12RockingGhostP6Action
 	.2byte 0
 	.2byte 0
 	.4byte onRoundBegin__7Monster
@@ -42476,10 +42476,10 @@ _vt.12RockingGhost::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -42508,7 +42508,7 @@ _vt.8Arachnid.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD304
+	.4byte _._8Arachnid
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -42555,7 +42555,7 @@ _vt.8Arachnid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD304
+	.4byte _._8Arachnid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -42573,13 +42573,13 @@ _vt.8Arachnid::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -42594,7 +42594,7 @@ _vt.8Arachnid::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD204
+	.4byte onAction__8ArachnidP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -42816,7 +42816,7 @@ _vt.8Arachnid::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD2C8
+	.4byte calcAction__8Arachnid
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -42825,7 +42825,7 @@ _vt.8Arachnid::
 	.4byte onRoundBegin__7Monster
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD1B4
+	.4byte onRoundEnd__8Arachnid
 	.2byte 0
 	.2byte 0
 	.4byte scaledExperience__14DefaultMonster
@@ -42930,10 +42930,10 @@ _vt.8Arachnid::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -42962,7 +42962,7 @@ _vt.11MobileGrave.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD364
+	.4byte _._11MobileGrave
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -43009,7 +43009,7 @@ _vt.11MobileGrave::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD364
+	.4byte _._11MobileGrave
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -43027,13 +43027,13 @@ _vt.11MobileGrave::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -43270,7 +43270,7 @@ _vt.11MobileGrave::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD320
+	.4byte calcAction__11MobileGrave
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -43384,10 +43384,10 @@ _vt.11MobileGrave::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -43416,7 +43416,7 @@ _vt.9OhSoSnake.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte sub_080AD694
+	.4byte _._9OhSoSnake
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -43463,7 +43463,7 @@ _vt.9OhSoSnake::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD694
+	.4byte _._9OhSoSnake
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -43481,13 +43481,13 @@ _vt.9OhSoSnake::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -43502,7 +43502,7 @@ _vt.9OhSoSnake::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD3E4
+	.4byte onAction__9OhSoSnakeP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -43646,7 +43646,7 @@ _vt.9OhSoSnake::
 	.4byte kindness__C4Unit
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD380
+	.4byte getElementWeakness__C9OhSoSnakeUi
 	.2byte 0
 	.2byte 0
 	.4byte getStatusWeakness__C4UnitUs
@@ -43724,7 +43724,7 @@ _vt.9OhSoSnake::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD5D0
+	.4byte calcAction__9OhSoSnake
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -43838,10 +43838,10 @@ _vt.9OhSoSnake::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -43865,16 +43865,16 @@ _vt.9OhSoSnake::
 	.4byte getHealthPercent__14DefaultMonsteri
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD568
+	.4byte sub_080AD568__9OhSoSnake
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD51C
+	.4byte sub_080AD51C__9OhSoSnake
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD4E8
+	.4byte sub_080AD4E8__9OhSoSnake
 	.2byte 0
 	.2byte 0
-	.4byte sub_080AD3A4
+	.4byte sub_080AD3A4__9OhSoSnake
 
 _vt.7Clayman.10UnitObject::
 	.2byte -32
@@ -43947,13 +43947,13 @@ _vt.7Clayman::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -44304,10 +44304,10 @@ _vt.7Clayman::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__7Clayman
+	.4byte monster_3f0__7ClaymanP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -44413,13 +44413,13 @@ _vt.9MrPassion::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -44770,10 +44770,10 @@ _vt.9MrPassion::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__9MrPassion
+	.4byte monster_3f0__9MrPassionP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -44876,13 +44876,13 @@ _vt.4Tree::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -45233,10 +45233,10 @@ _vt.4Tree::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -45330,13 +45330,13 @@ _vt.12BaldingEagle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -45687,10 +45687,10 @@ _vt.12BaldingEagle::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -45713,7 +45713,7 @@ _vt.12BaldingEagle::
 	.2byte 0
 	.4byte getHealthPercent__14DefaultMonsteri
 
-_vt.11WalkingBush.10UnitObject::
+_vt.13WalkingBushie.10UnitObject::
 	.2byte -32
 	.2byte 0
 	.4byte 0
@@ -45760,7 +45760,7 @@ _vt.11WalkingBush.10UnitObject::
 	.2byte 0
 	.4byte sub_08081994
 
-_vt.11WalkingBush::
+_vt.13WalkingBushie::
 	.2byte 0
 	.2byte 0
 	.4byte 0
@@ -45784,13 +45784,13 @@ _vt.11WalkingBush::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -46141,10 +46141,10 @@ _vt.11WalkingBush::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -46238,13 +46238,13 @@ _vt.9PotatoBug::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -46595,10 +46595,10 @@ _vt.9PotatoBug::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -46692,13 +46692,13 @@ _vt.12SootDumpling::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -47049,10 +47049,10 @@ _vt.12SootDumpling::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -47081,7 +47081,7 @@ _vt.15BakedYammonster.10UnitObject::
 	.4byte 0
 	.2byte -32
 	.2byte 0
-	.4byte _._17BakedYammomonster
+	.4byte _._15BakedYammonster
 	.2byte -32
 	.2byte 0
 	.4byte sub_08081BE4
@@ -47128,7 +47128,7 @@ _vt.15BakedYammonster::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte _._17BakedYammomonster
+	.4byte _._15BakedYammonster
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7Monster
@@ -47146,13 +47146,13 @@ _vt.15BakedYammonster::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -47167,7 +47167,7 @@ _vt.15BakedYammonster::
 	.4byte dispStatusMsg__4Unit
 	.2byte 0
 	.2byte 0
-	.4byte onAction__17BakedYammomonsterP6Action
+	.4byte onAction__15BakedYammonsterP6Action
 	.2byte 0
 	.2byte 0
 	.4byte unit_78__4UnitP6Action
@@ -47389,7 +47389,7 @@ _vt.15BakedYammonster::
 	.4byte getStatusTypeCount__4UnitUs
 	.2byte 0
 	.2byte 0
-	.4byte calcAction__17BakedYammomonster
+	.4byte calcAction__15BakedYammonster
 	.2byte 0
 	.2byte 0
 	.4byte monster_2c8__7MonsterP6Action
@@ -47503,10 +47503,10 @@ _vt.15BakedYammonster::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -47600,13 +47600,13 @@ _vt.10MechaDrago::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -47957,10 +47957,10 @@ _vt.10MechaDrago::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -48057,13 +48057,13 @@ _vt.20ReconstructedCaribou::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -48414,10 +48414,10 @@ _vt.20ReconstructedCaribou::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -48511,13 +48511,13 @@ _vt.14DefaultMonster::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -48868,10 +48868,10 @@ _vt.14DefaultMonster::
 	.4byte sub_08081A08
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f0__14DefaultMonster
+	.4byte monster_3f0__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
-	.4byte monster_3f8__14DefaultMonster
+	.4byte monster_3f8__14DefaultMonsterP4Unit
 	.2byte 0
 	.2byte 0
 	.4byte isBackTurned__14DefaultMonster
@@ -48900,7 +48900,7 @@ _vt.14CallForHelp6th::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp6th
+	.4byte _._14CallForHelp6th
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -48918,13 +48918,13 @@ _vt.14CallForHelp6th::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -49160,7 +49160,7 @@ _vt.17FireflyBuzzAround::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17FireflyBuzzAround
+	.4byte _._17FireflyBuzzAround
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -49178,13 +49178,13 @@ _vt.17FireflyBuzzAround::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -49420,7 +49420,7 @@ _vt.13SoundAlarm3rd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13SoundAlarm3rd
+	.4byte _._13SoundAlarm3rd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -49438,13 +49438,13 @@ _vt.13SoundAlarm3rd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -49680,7 +49680,7 @@ _vt.22MiracleFassadEmitLight::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__22MiracleFassadEmitLight
+	.4byte _._22MiracleFassadEmitLight
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -49698,13 +49698,13 @@ _vt.22MiracleFassadEmitLight::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -49940,7 +49940,7 @@ _vt.15MonsterSkill237::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15MonsterSkill237
+	.4byte _._15MonsterSkill237
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -49958,13 +49958,13 @@ _vt.15MonsterSkill237::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -50200,7 +50200,7 @@ _vt.17MechaStartBeeping::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MechaStartBeeping
+	.4byte _._17MechaStartBeeping
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -50218,13 +50218,13 @@ _vt.17MechaStartBeeping::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -50460,7 +50460,7 @@ _vt.16TLCTreeBabyBirds::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16TLCTreeBabyBirds
+	.4byte _._16TLCTreeBabyBirds
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -50478,13 +50478,13 @@ _vt.16TLCTreeBabyBirds::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -50720,7 +50720,7 @@ _vt.17StrikeBarrierPose::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StrikeBarrierPose
+	.4byte _._17StrikeBarrierPose
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -50738,13 +50738,13 @@ _vt.17StrikeBarrierPose::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -50980,7 +50980,7 @@ _vt.19BarrierTrioDropPose::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19BarrierTrioDropPose
+	.4byte _._19BarrierTrioDropPose
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -50998,13 +50998,13 @@ _vt.19BarrierTrioDropPose::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -51240,7 +51240,7 @@ _vt.18BarrierPoseCrushed::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18BarrierPoseCrushed
+	.4byte _._18BarrierPoseCrushed
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -51258,13 +51258,13 @@ _vt.18BarrierPoseCrushed::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -51500,7 +51500,7 @@ _vt.20MagmanEruptPyreflies::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20MagmanEruptPyreflies
+	.4byte _._20MagmanEruptPyreflies
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -51518,13 +51518,13 @@ _vt.20MagmanEruptPyreflies::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -51760,7 +51760,7 @@ _vt.20PigmaskCaptainRunOff::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20PigmaskCaptainRunOff
+	.4byte _._20PigmaskCaptainRunOff
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -51778,13 +51778,13 @@ _vt.20PigmaskCaptainRunOff::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -52020,7 +52020,7 @@ _vt.14ShortCircuited::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14ShortCircuited
+	.4byte _._14ShortCircuited
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -52038,13 +52038,13 @@ _vt.14ShortCircuited::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -52280,7 +52280,7 @@ _vt.13SoundAlarm2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13SoundAlarm2nd
+	.4byte _._13SoundAlarm2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -52298,13 +52298,13 @@ _vt.13SoundAlarm2nd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -52540,7 +52540,7 @@ _vt.23MrGenetorFinishCharging::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__23MrGenetorFinishCharging
+	.4byte _._23MrGenetorFinishCharging
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -52558,13 +52558,13 @@ _vt.23MrGenetorFinishCharging::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -52800,7 +52800,7 @@ _vt.24MissMarshmallowTickedOff::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__24MissMarshmallowTickedOff
+	.4byte _._24MissMarshmallowTickedOff
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -52818,13 +52818,13 @@ _vt.24MissMarshmallowTickedOff::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -53060,7 +53060,7 @@ _vt.25FiercePorkTrooperAngerMax::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__25FiercePorkTrooperAngerMax
+	.4byte _._25FiercePorkTrooperAngerMax
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -53078,13 +53078,13 @@ _vt.25FiercePorkTrooperAngerMax::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -53320,7 +53320,7 @@ _vt.14CallForHelp5th::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp5th
+	.4byte _._14CallForHelp5th
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -53338,13 +53338,13 @@ _vt.14CallForHelp5th::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -53580,7 +53580,7 @@ _vt.14CallForHelp4th::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp4th
+	.4byte _._14CallForHelp4th
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -53598,13 +53598,13 @@ _vt.14CallForHelp4th::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -53840,7 +53840,7 @@ _vt.14MarchingAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MarchingAttack
+	.4byte _._14MarchingAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -53858,13 +53858,13 @@ _vt.14MarchingAttack::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -54100,7 +54100,7 @@ _vt.24MonsterSixteenBeatAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__24MonsterSixteenBeatAttack
+	.4byte _._24MonsterSixteenBeatAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -54118,13 +54118,13 @@ _vt.24MonsterSixteenBeatAttack::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -54360,7 +54360,7 @@ _vt.14MonsterSkill94::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterSkill94
+	.4byte _._14MonsterSkill94
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -54378,13 +54378,13 @@ _vt.14MonsterSkill94::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -54620,7 +54620,7 @@ _vt.19MonsterLookOtherWay::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19MonsterLookOtherWay
+	.4byte _._19MonsterLookOtherWay
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -54638,13 +54638,13 @@ _vt.19MonsterLookOtherWay::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -54880,7 +54880,7 @@ _vt.16MonsterPkFreezeG::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16MonsterPkFreezeG
+	.4byte _._16MonsterPkFreezeG
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -54898,13 +54898,13 @@ _vt.16MonsterPkFreezeG::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -55140,7 +55140,7 @@ _vt.16PigtuniaSowSeeds::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16PigtuniaSowSeeds
+	.4byte _._16PigtuniaSowSeeds
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -55158,13 +55158,13 @@ _vt.16PigtuniaSowSeeds::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -55400,7 +55400,7 @@ _vt.14CallForHelp3rd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp3rd
+	.4byte _._14CallForHelp3rd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -55418,13 +55418,13 @@ _vt.14CallForHelp3rd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -55660,7 +55660,7 @@ _vt.20SquawkingStickSqueak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20SquawkingStickSqueak
+	.4byte _._20SquawkingStickSqueak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -55678,13 +55678,13 @@ _vt.20SquawkingStickSqueak::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -55920,7 +55920,7 @@ _vt.15MonsterSkill156::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15MonsterSkill156
+	.4byte _._15MonsterSkill156
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -55938,13 +55938,13 @@ _vt.15MonsterSkill156::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -56180,7 +56180,7 @@ _vt.13GooeyGooSplit::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13GooeyGooSplit
+	.4byte _._13GooeyGooSplit
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -56198,13 +56198,13 @@ _vt.13GooeyGooSplit::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -56443,7 +56443,7 @@ _vt.23SandLizardEatDungBeetle::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__23SandLizardEatDungBeetle
+	.4byte _._23SandLizardEatDungBeetle
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -56461,13 +56461,13 @@ _vt.23SandLizardEatDungBeetle::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -56703,7 +56703,7 @@ _vt.15OhSoSnakeEmerge::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15OhSoSnakeEmerge
+	.4byte _._15OhSoSnakeEmerge
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -56721,13 +56721,13 @@ _vt.15OhSoSnakeEmerge::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -56963,7 +56963,7 @@ _vt.10SoundAlarm::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10SoundAlarm
+	.4byte _._10SoundAlarm
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -56981,13 +56981,13 @@ _vt.10SoundAlarm::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -57223,7 +57223,7 @@ _vt.12MonsterGetUp::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12MonsterGetUp
+	.4byte _._12MonsterGetUp
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -57241,13 +57241,13 @@ _vt.12MonsterGetUp::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -57483,7 +57483,7 @@ _vt.17PseudoorShutDoors::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17PseudoorShutDoors
+	.4byte _._17PseudoorShutDoors
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -57501,13 +57501,13 @@ _vt.17PseudoorShutDoors::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -57743,7 +57743,7 @@ _vt.15DropFromCeiling::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15DropFromCeiling
+	.4byte _._15DropFromCeiling
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -57761,13 +57761,13 @@ _vt.15DropFromCeiling::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -58003,7 +58003,7 @@ _vt.11CallForHelp::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11CallForHelp
+	.4byte _._11CallForHelp
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -58021,13 +58021,13 @@ _vt.11CallForHelp::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -58263,7 +58263,7 @@ _vt.21WalkingBushieGreeting::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21WalkingBushieGreeting
+	.4byte _._21WalkingBushieGreeting
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -58281,13 +58281,13 @@ _vt.21WalkingBushieGreeting::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -58523,7 +58523,7 @@ _vt.14CallForHelp2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14CallForHelp2nd
+	.4byte _._14CallForHelp2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -58541,13 +58541,13 @@ _vt.14CallForHelp2nd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -58783,7 +58783,7 @@ _vt.14MonsterSkillF1::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterSkillF1
+	.4byte _._14MonsterSkillF1
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -58801,13 +58801,13 @@ _vt.14MonsterSkillF1::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -59043,7 +59043,7 @@ _vt.17MonsterTurnAround::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterTurnAround
+	.4byte _._17MonsterTurnAround
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -59061,13 +59061,13 @@ _vt.17MonsterTurnAround::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -59303,7 +59303,7 @@ _vt.12ShieldKiller::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12ShieldKiller
+	.4byte _._12ShieldKiller
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -59321,13 +59321,13 @@ _vt.12ShieldKiller::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -59563,7 +59563,7 @@ _vt.14PaleGreenLight::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14PaleGreenLight
+	.4byte _._14PaleGreenLight
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -59581,13 +59581,13 @@ _vt.14PaleGreenLight::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -59829,7 +59829,7 @@ _vt.15MonsterHealingA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15MonsterHealingA
+	.4byte _._15MonsterHealingA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -59847,13 +59847,13 @@ _vt.15MonsterHealingA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -60089,7 +60089,7 @@ _vt.20PigmaskMajorTimeBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20PigmaskMajorTimeBomb
+	.4byte _._20PigmaskMajorTimeBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -60107,13 +60107,13 @@ _vt.20PigmaskMajorTimeBomb::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -60349,7 +60349,7 @@ _vt.10PorkyCough::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10PorkyCough
+	.4byte _._10PorkyCough
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -60367,13 +60367,13 @@ _vt.10PorkyCough::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -60609,7 +60609,7 @@ _vt.13PowerUpSystem::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13PowerUpSystem
+	.4byte _._13PowerUpSystem
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -60627,13 +60627,13 @@ _vt.13PowerUpSystem::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -60869,7 +60869,7 @@ _vt.17MonsterPkFlash2nd::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterPkFlash2nd
+	.4byte _._17MonsterPkFlash2nd
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -60887,13 +60887,13 @@ _vt.17MonsterPkFlash2nd::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -61129,7 +61129,7 @@ _vt.18MonsterPsiCounterA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18MonsterPsiCounterA
+	.4byte _._18MonsterPsiCounterA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -61147,13 +61147,13 @@ _vt.18MonsterPsiCounterA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -61389,7 +61389,7 @@ _vt.17MonsterPsiShieldA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterPsiShieldA
+	.4byte _._17MonsterPsiShieldA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -61407,13 +61407,13 @@ _vt.17MonsterPsiShieldA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -61649,7 +61649,7 @@ _vt.15MonsterCounterA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15MonsterCounterA
+	.4byte _._15MonsterCounterA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -61667,13 +61667,13 @@ _vt.15MonsterCounterA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -61909,7 +61909,7 @@ _vt.14MonsterPkFlash::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterPkFlash
+	.4byte _._14MonsterPkFlash
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -61927,13 +61927,13 @@ _vt.14MonsterPkFlash::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -62169,7 +62169,7 @@ _vt.14MonsterShieldA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterShieldA
+	.4byte _._14MonsterShieldA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -62187,13 +62187,13 @@ _vt.14MonsterShieldA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -62429,7 +62429,7 @@ _vt.23CarpetMonsterYankCarpet::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__23CarpetMonsterYankCarpet
+	.4byte _._23CarpetMonsterYankCarpet
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -62447,13 +62447,13 @@ _vt.23CarpetMonsterYankCarpet::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -62689,7 +62689,7 @@ _vt.14BatteryManJump::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14BatteryManJump
+	.4byte _._14BatteryManJump
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -62707,13 +62707,13 @@ _vt.14BatteryManJump::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -62949,7 +62949,7 @@ _vt.14MonsterPkLoveO::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterPkLoveO
+	.4byte _._14MonsterPkLoveO
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -62967,13 +62967,13 @@ _vt.14MonsterPkLoveO::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -63209,7 +63209,7 @@ _vt.14MonsterPkLoveA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14MonsterPkLoveA
+	.4byte _._14MonsterPkLoveA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -63227,13 +63227,13 @@ _vt.14MonsterPkLoveA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -63469,7 +63469,7 @@ _vt.17MonsterPkThunderA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterPkThunderA
+	.4byte _._17MonsterPkThunderA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -63487,13 +63487,13 @@ _vt.17MonsterPkThunderA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -63729,7 +63729,7 @@ _vt.17MonsterPsiMagnetA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17MonsterPsiMagnetA
+	.4byte _._17MonsterPsiMagnetA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -63747,13 +63747,13 @@ _vt.17MonsterPsiMagnetA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -63989,7 +63989,7 @@ _vt.26NewFassadMusicalHornAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__26NewFassadMusicalHornAttack
+	.4byte _._26NewFassadMusicalHornAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -64007,13 +64007,13 @@ _vt.26NewFassadMusicalHornAttack::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -64249,7 +64249,7 @@ _vt.22MaskedManLightningBolt::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__22MaskedManLightningBolt
+	.4byte _._22MaskedManLightningBolt
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -64267,13 +64267,13 @@ _vt.22MaskedManLightningBolt::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -64509,7 +64509,7 @@ _vt.13MonsterAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13MonsterAttack
+	.4byte _._13MonsterAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -64527,13 +64527,13 @@ _vt.13MonsterAttack::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -64769,7 +64769,7 @@ _vt.19RhinocerocketCharge::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19RhinocerocketCharge
+	.4byte _._19RhinocerocketCharge
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -64787,13 +64787,13 @@ _vt.19RhinocerocketCharge::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -65029,7 +65029,7 @@ _vt.21FiercePorkTrooperJump::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21FiercePorkTrooperJump
+	.4byte _._21FiercePorkTrooperJump
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -65047,13 +65047,13 @@ _vt.21FiercePorkTrooperJump::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -65289,7 +65289,7 @@ _vt.22JealousBassJamSessionB::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__22JealousBassJamSessionB
+	.4byte _._22JealousBassJamSessionB
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -65307,13 +65307,13 @@ _vt.22JealousBassJamSessionB::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -65549,7 +65549,7 @@ _vt.22JealousBassJamSessionA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__22JealousBassJamSessionA
+	.4byte _._22JealousBassJamSessionA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -65567,13 +65567,13 @@ _vt.22JealousBassJamSessionA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -65809,7 +65809,7 @@ _vt.16ClaymanCrashDown::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16ClaymanCrashDown
+	.4byte _._16ClaymanCrashDown
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -65827,13 +65827,13 @@ _vt.16ClaymanCrashDown::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -66069,7 +66069,7 @@ _vt.26LordPassionThrowEverything::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__26LordPassionThrowEverything
+	.4byte _._26LordPassionThrowEverything
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -66087,13 +66087,13 @@ _vt.26LordPassionThrowEverything::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -66329,7 +66329,7 @@ _vt.18MonsterComboAttack::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18MonsterComboAttack
+	.4byte _._18MonsterComboAttack
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -66347,13 +66347,13 @@ _vt.18MonsterComboAttack::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -66589,7 +66589,7 @@ _vt.24NKCyborgEndOfCenturyBeam::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__24NKCyborgEndOfCenturyBeam
+	.4byte _._24NKCyborgEndOfCenturyBeam
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -66607,13 +66607,13 @@ _vt.24NKCyborgEndOfCenturyBeam::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -66849,7 +66849,7 @@ _vt.21PigmaskMajorThrowBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21PigmaskMajorThrowBomb
+	.4byte _._21PigmaskMajorThrowBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -66867,13 +66867,13 @@ _vt.21PigmaskMajorThrowBomb::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -67109,7 +67109,7 @@ _vt.14ExplosiveBlast::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14ExplosiveBlast
+	.4byte _._14ExplosiveBlast
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -67127,13 +67127,13 @@ _vt.14ExplosiveBlast::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -67369,7 +67369,7 @@ _vt.19MasterEddyWhirlpool::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19MasterEddyWhirlpool
+	.4byte _._19MasterEddyWhirlpool
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -67387,13 +67387,13 @@ _vt.19MasterEddyWhirlpool::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -67629,7 +67629,7 @@ _vt.19FishRoeManLeapMouth::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19FishRoeManLeapMouth
+	.4byte _._19FishRoeManLeapMouth
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -67647,13 +67647,13 @@ _vt.19FishRoeManLeapMouth::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -67889,7 +67889,7 @@ _vt.21MrGenetorDischargeZap::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21MrGenetorDischargeZap
+	.4byte _._21MrGenetorDischargeZap
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -67907,13 +67907,13 @@ _vt.21MrGenetorDischargeZap::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -68149,7 +68149,7 @@ _vt.8HPSucker::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8HPSucker
+	.4byte _._8HPSucker
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -68167,13 +68167,13 @@ _vt.8HPSucker::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -68409,7 +68409,7 @@ _vt.21MechaTurtleMachineGun::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21MechaTurtleMachineGun
+	.4byte _._21MechaTurtleMachineGun
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -68427,13 +68427,13 @@ _vt.21MechaTurtleMachineGun::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -68669,7 +68669,7 @@ _vt.18PorkTankFireCannon::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18PorkTankFireCannon
+	.4byte _._18PorkTankFireCannon
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -68687,13 +68687,13 @@ _vt.18PorkTankFireCannon::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -68932,7 +68932,7 @@ _vt.18OhSoSnakeDiveWater::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18OhSoSnakeDiveWater
+	.4byte _._18OhSoSnakeDiveWater
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -68950,13 +68950,13 @@ _vt.18OhSoSnakeDiveWater::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -69192,7 +69192,7 @@ _vt.19SpinSomethingAround::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19SpinSomethingAround
+	.4byte _._19SpinSomethingAround
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -69210,13 +69210,13 @@ _vt.19SpinSomethingAround::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -69452,7 +69452,7 @@ _vt.9BloodSuck::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9BloodSuck
+	.4byte _._9BloodSuck
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -69470,13 +69470,13 @@ _vt.9BloodSuck::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -69712,7 +69712,7 @@ _vt.11ShootFlames::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11ShootFlames
+	.4byte _._11ShootFlames
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -69730,13 +69730,13 @@ _vt.11ShootFlames::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -69972,7 +69972,7 @@ _vt.19DefaultMonsterSkill::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19DefaultMonsterSkill
+	.4byte _._19DefaultMonsterSkill
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__12MonsterSkill
@@ -69990,13 +69990,13 @@ _vt.19DefaultMonsterSkill::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -70232,7 +70232,7 @@ _vt.11StatusNoExp::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11StatusNoExp
+	.4byte _._11StatusNoExp
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70250,13 +70250,13 @@ _vt.11StatusNoExp::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -70357,7 +70357,7 @@ _vt.12StatusSmelly::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusSmelly
+	.4byte _._12StatusSmelly
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70375,13 +70375,13 @@ _vt.12StatusSmelly::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -70482,7 +70482,7 @@ _vt.13StatusStrange::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13StatusStrange
+	.4byte _._13StatusStrange
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70500,13 +70500,13 @@ _vt.13StatusStrange::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -70607,7 +70607,7 @@ _vt.20StatusMonkeyDanceIQ2::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20StatusMonkeyDanceIQ2
+	.4byte _._20StatusMonkeyDanceIQ2
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70625,13 +70625,13 @@ _vt.20StatusMonkeyDanceIQ2::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -70772,7 +70772,7 @@ _vt.20StatusMonkeyDanceIQ2::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -70783,7 +70783,7 @@ _vt.20StatusMonkeyDanceSP2::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20StatusMonkeyDanceSP2
+	.4byte _._20StatusMonkeyDanceSP2
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70801,13 +70801,13 @@ _vt.20StatusMonkeyDanceSP2::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -70948,7 +70948,7 @@ _vt.20StatusMonkeyDanceSP2::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -70959,7 +70959,7 @@ _vt.21StatusMonkeyDanceDef2::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21StatusMonkeyDanceDef2
+	.4byte _._21StatusMonkeyDanceDef2
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -70977,13 +70977,13 @@ _vt.21StatusMonkeyDanceDef2::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -71124,7 +71124,7 @@ _vt.21StatusMonkeyDanceDef2::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71135,7 +71135,7 @@ _vt.21StatusMonkeyDanceOff2::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__21StatusMonkeyDanceOff2
+	.4byte _._21StatusMonkeyDanceOff2
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71153,13 +71153,13 @@ _vt.21StatusMonkeyDanceOff2::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -71300,7 +71300,7 @@ _vt.21StatusMonkeyDanceOff2::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71311,7 +71311,7 @@ _vt.19StatusMonkeyDanceIQ::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19StatusMonkeyDanceIQ
+	.4byte _._19StatusMonkeyDanceIQ
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71329,13 +71329,13 @@ _vt.19StatusMonkeyDanceIQ::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -71476,7 +71476,7 @@ _vt.19StatusMonkeyDanceIQ::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71487,7 +71487,7 @@ _vt.19StatusMonkeyDanceSP::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19StatusMonkeyDanceSP
+	.4byte _._19StatusMonkeyDanceSP
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71505,13 +71505,13 @@ _vt.19StatusMonkeyDanceSP::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -71652,7 +71652,7 @@ _vt.19StatusMonkeyDanceSP::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71663,7 +71663,7 @@ _vt.20StatusMonkeyDanceDef::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20StatusMonkeyDanceDef
+	.4byte _._20StatusMonkeyDanceDef
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71681,13 +71681,13 @@ _vt.20StatusMonkeyDanceDef::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -71828,7 +71828,7 @@ _vt.20StatusMonkeyDanceDef::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -71839,7 +71839,7 @@ _vt.20StatusMonkeyDanceOff::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__20StatusMonkeyDanceOff
+	.4byte _._20StatusMonkeyDanceOff
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -71857,13 +71857,13 @@ _vt.20StatusMonkeyDanceOff::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -72004,7 +72004,7 @@ _vt.20StatusMonkeyDanceOff::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72015,7 +72015,7 @@ _vt.16StatusParamsDown::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusParamsDown
+	.4byte _._16StatusParamsDown
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72033,13 +72033,13 @@ _vt.16StatusParamsDown::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -72180,7 +72180,7 @@ _vt.16StatusParamsDown::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72191,7 +72191,7 @@ _vt.14StatusParamsUp::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusParamsUp
+	.4byte _._14StatusParamsUp
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72209,13 +72209,13 @@ _vt.14StatusParamsUp::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -72356,7 +72356,7 @@ _vt.14StatusParamsUp::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72367,7 +72367,7 @@ _vt.17StatusDefUpStrong::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StatusDefUpStrong
+	.4byte _._17StatusDefUpStrong
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72385,13 +72385,13 @@ _vt.17StatusDefUpStrong::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -72532,7 +72532,7 @@ _vt.17StatusDefUpStrong::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72543,7 +72543,7 @@ _vt.14StatusDefUpMid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusDefUpMid
+	.4byte _._14StatusDefUpMid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72561,13 +72561,13 @@ _vt.14StatusDefUpMid::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -72708,7 +72708,7 @@ _vt.14StatusDefUpMid::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72719,7 +72719,7 @@ _vt.15StatusDefUpWeak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15StatusDefUpWeak
+	.4byte _._15StatusDefUpWeak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72737,13 +72737,13 @@ _vt.15StatusDefUpWeak::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -72884,7 +72884,7 @@ _vt.15StatusDefUpWeak::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -72895,7 +72895,7 @@ _vt.17StatusOffUpStrong::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StatusOffUpStrong
+	.4byte _._17StatusOffUpStrong
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -72913,13 +72913,13 @@ _vt.17StatusOffUpStrong::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -73060,7 +73060,7 @@ _vt.17StatusOffUpStrong::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73071,7 +73071,7 @@ _vt.14StatusOffUpMid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusOffUpMid
+	.4byte _._14StatusOffUpMid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73089,13 +73089,13 @@ _vt.14StatusOffUpMid::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -73236,7 +73236,7 @@ _vt.14StatusOffUpMid::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73247,7 +73247,7 @@ _vt.15StatusOffUpWeak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15StatusOffUpWeak
+	.4byte _._15StatusOffUpWeak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73265,13 +73265,13 @@ _vt.15StatusOffUpWeak::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -73412,7 +73412,7 @@ _vt.15StatusOffUpWeak::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73423,7 +73423,7 @@ _vt.19StatusDefDownStrong::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19StatusDefDownStrong
+	.4byte _._19StatusDefDownStrong
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73441,13 +73441,13 @@ _vt.19StatusDefDownStrong::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -73588,7 +73588,7 @@ _vt.19StatusDefDownStrong::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73599,7 +73599,7 @@ _vt.16StatusDefDownMid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusDefDownMid
+	.4byte _._16StatusDefDownMid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73617,13 +73617,13 @@ _vt.16StatusDefDownMid::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -73764,7 +73764,7 @@ _vt.16StatusDefDownMid::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73775,7 +73775,7 @@ _vt.17StatusDefDownWeak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StatusDefDownWeak
+	.4byte _._17StatusDefDownWeak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73793,13 +73793,13 @@ _vt.17StatusDefDownWeak::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -73940,7 +73940,7 @@ _vt.17StatusDefDownWeak::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -73951,7 +73951,7 @@ _vt.19StatusOffDownStrong::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__19StatusOffDownStrong
+	.4byte _._19StatusOffDownStrong
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -73969,13 +73969,13 @@ _vt.19StatusOffDownStrong::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -74116,7 +74116,7 @@ _vt.19StatusOffDownStrong::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74127,7 +74127,7 @@ _vt.16StatusOffDownMid::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusOffDownMid
+	.4byte _._16StatusOffDownMid
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74145,13 +74145,13 @@ _vt.16StatusOffDownMid::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -74292,7 +74292,7 @@ _vt.16StatusOffDownMid::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74303,7 +74303,7 @@ _vt.17StatusOffDownWeak::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__17StatusOffDownWeak
+	.4byte _._17StatusOffDownWeak
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74321,13 +74321,13 @@ _vt.17StatusOffDownWeak::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -74468,7 +74468,7 @@ _vt.17StatusOffDownWeak::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74479,7 +74479,7 @@ _vt.12StatusDefend::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusDefend
+	.4byte _._12StatusDefend
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74497,13 +74497,13 @@ _vt.12StatusDefend::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -74644,7 +74644,7 @@ _vt.12StatusDefend::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74655,7 +74655,7 @@ _vt.11StatusFleas::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11StatusFleas
+	.4byte _._11StatusFleas
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74673,13 +74673,13 @@ _vt.11StatusFleas::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -74820,7 +74820,7 @@ _vt.11StatusFleas::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -74831,7 +74831,7 @@ _vt.12StatusCrying::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusCrying
+	.4byte _._12StatusCrying
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -74849,13 +74849,13 @@ _vt.12StatusCrying::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -74996,7 +74996,7 @@ _vt.12StatusCrying::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -75007,7 +75007,7 @@ _vt.14StatusParamMod::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusParamMod
+	.4byte _._14StatusParamMod
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75025,13 +75025,13 @@ _vt.14StatusParamMod::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -75172,7 +75172,7 @@ _vt.14StatusParamMod::
 	.4byte kindnessChange__14StatusParamMod
 	.2byte 0
 	.2byte 0
-	.4byte replaceStatus__14StatusParamMod
+	.4byte replaceStatus__14StatusParamModUsUs
 	.2byte 0
 	.2byte 0
 	.4byte dispelStatus__14StatusParamModUs
@@ -75183,7 +75183,7 @@ _vt.18StatusNoBackSprite::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18StatusNoBackSprite
+	.4byte _._18StatusNoBackSprite
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75201,13 +75201,13 @@ _vt.18StatusNoBackSprite::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -75308,7 +75308,7 @@ _vt.13StatusStapled::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13StatusStapled
+	.4byte _._13StatusStapled
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75326,13 +75326,13 @@ _vt.13StatusStapled::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -75433,7 +75433,7 @@ _vt.10StatusFell::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10StatusFell
+	.4byte _._10StatusFell
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75451,13 +75451,13 @@ _vt.10StatusFell::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -75558,7 +75558,7 @@ _vt.10StatusDCMC::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10StatusDCMC
+	.4byte _._10StatusDCMC
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75576,13 +75576,13 @@ _vt.10StatusDCMC::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -75683,7 +75683,7 @@ _vt.11StatusDance::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11StatusDance
+	.4byte _._11StatusDance
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75701,13 +75701,13 @@ _vt.11StatusDance::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -75808,7 +75808,7 @@ _vt.14StatusLaughing::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusLaughing
+	.4byte _._14StatusLaughing
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75826,13 +75826,13 @@ _vt.14StatusLaughing::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -75933,7 +75933,7 @@ _vt.16StatusApologetic::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusApologetic
+	.4byte _._16StatusApologetic
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -75951,13 +75951,13 @@ _vt.16StatusApologetic::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -76058,7 +76058,7 @@ _vt.12StatusFrozen::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusFrozen
+	.4byte _._12StatusFrozen
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76076,13 +76076,13 @@ _vt.12StatusFrozen::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -76183,7 +76183,7 @@ _vt.14StatusNauseous::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusNauseous
+	.4byte _._14StatusNauseous
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76201,13 +76201,13 @@ _vt.14StatusNauseous::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -76308,7 +76308,7 @@ _vt.15StatusForgetful::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15StatusForgetful
+	.4byte _._15StatusForgetful
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76326,13 +76326,13 @@ _vt.15StatusForgetful::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -76433,7 +76433,7 @@ _vt.11StatusSleep::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11StatusSleep
+	.4byte _._11StatusSleep
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76451,13 +76451,13 @@ _vt.11StatusSleep::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -76558,7 +76558,7 @@ _vt.10StatusNumb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10StatusNumb
+	.4byte _._10StatusNumb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76576,13 +76576,13 @@ _vt.10StatusNumb::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -76683,7 +76683,7 @@ _vt.13StatusRefresh::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13StatusRefresh
+	.4byte _._13StatusRefresh
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76701,13 +76701,13 @@ _vt.13StatusRefresh::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -76808,7 +76808,7 @@ _vt.12StatusEndure::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusEndure
+	.4byte _._12StatusEndure
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76826,13 +76826,13 @@ _vt.12StatusEndure::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -76933,7 +76933,7 @@ _vt.14StatusTimeBomb::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__14StatusTimeBomb
+	.4byte _._14StatusTimeBomb
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -76951,13 +76951,13 @@ _vt.14StatusTimeBomb::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -77058,7 +77058,7 @@ _vt.16StatusPsiCounter::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__16StatusPsiCounter
+	.4byte _._16StatusPsiCounter
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77076,13 +77076,13 @@ _vt.16StatusPsiCounter::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -77183,7 +77183,7 @@ _vt.15StatusPsiShield::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__15StatusPsiShield
+	.4byte _._15StatusPsiShield
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77201,13 +77201,13 @@ _vt.15StatusPsiShield::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -77308,7 +77308,7 @@ _vt.18StatusElectrocuted::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__18StatusElectrocuted
+	.4byte _._18StatusElectrocuted
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77326,13 +77326,13 @@ _vt.18StatusElectrocuted::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -77433,7 +77433,7 @@ _vt.13StatusCounter::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13StatusCounter
+	.4byte _._13StatusCounter
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77451,13 +77451,13 @@ _vt.13StatusCounter::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -77558,7 +77558,7 @@ _vt.12StatusShield::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusShield
+	.4byte _._12StatusShield
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77576,13 +77576,13 @@ _vt.12StatusShield::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -77683,7 +77683,7 @@ _vt.12StatusOnFire::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusOnFire
+	.4byte _._12StatusOnFire
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77701,13 +77701,13 @@ _vt.12StatusOnFire::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -77808,7 +77808,7 @@ _vt.12StatusPoison::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__12StatusPoison
+	.4byte _._12StatusPoison
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77826,13 +77826,13 @@ _vt.12StatusPoison::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -77933,7 +77933,7 @@ _vt.13DefaultStatus::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__13DefaultStatus
+	.4byte _._13DefaultStatus
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__4Base
@@ -77951,13 +77951,13 @@ _vt.13DefaultStatus::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -78058,7 +78058,7 @@ _vt.9HealingGO::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9HealingGO
+	.4byte _._9HealingGO
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -78076,13 +78076,13 @@ _vt.9HealingGO::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -78321,7 +78321,7 @@ _vt.8HealingB::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8HealingB
+	.4byte _._8HealingB
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -78339,13 +78339,13 @@ _vt.8HealingB::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -78584,7 +78584,7 @@ _vt.8HealingA::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8HealingA
+	.4byte _._8HealingA
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -78602,13 +78602,13 @@ _vt.8HealingA::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -78847,7 +78847,7 @@ _vt.10PsiCounter::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10PsiCounter
+	.4byte _._10PsiCounter
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -78865,13 +78865,13 @@ _vt.10PsiCounter::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -79110,7 +79110,7 @@ _vt.9PsiShield::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9PsiShield
+	.4byte _._9PsiShield
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -79128,13 +79128,13 @@ _vt.9PsiShield::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -79373,7 +79373,7 @@ _vt.7Counter::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__7Counter
+	.4byte _._7Counter
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -79391,13 +79391,13 @@ _vt.7Counter::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -79636,7 +79636,7 @@ _vt.6Shield::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__6Shield
+	.4byte _._6Shield
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -79654,13 +79654,13 @@ _vt.6Shield::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -79899,7 +79899,7 @@ _vt.7PkFlash::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__7PkFlash
+	.4byte _._7PkFlash
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -79917,13 +79917,13 @@ _vt.7PkFlash::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -80165,7 +80165,7 @@ _vt.7LifeupG::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__7LifeupG
+	.4byte _._7LifeupG
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -80183,13 +80183,13 @@ _vt.7LifeupG::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -80428,7 +80428,7 @@ _vt.9PsiMagnet::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__9PsiMagnet
+	.4byte _._9PsiMagnet
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -80446,13 +80446,13 @@ _vt.9PsiMagnet::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -80691,7 +80691,7 @@ _vt.8PkGround::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__8PkGround
+	.4byte _._8PkGround
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -80709,13 +80709,13 @@ _vt.8PkGround::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -80954,7 +80954,7 @@ _vt.11PkThunderGO::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11PkThunderGO
+	.4byte _._11PkThunderGO
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -80972,13 +80972,13 @@ _vt.11PkThunderGO::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -81217,7 +81217,7 @@ _vt.11PkThunderAB::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__11PkThunderAB
+	.4byte _._11PkThunderAB
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -81235,13 +81235,13 @@ _vt.11PkThunderAB::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -81480,7 +81480,7 @@ _vt.10DefaultPsi::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__10DefaultPsi
+	.4byte _._10DefaultPsi
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__3Psi
@@ -81498,13 +81498,13 @@ _vt.10DefaultPsi::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -81761,13 +81761,13 @@ _vt.5Goods::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -81983,13 +81983,13 @@ _vt.5Goods::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -82041,13 +82041,13 @@ _vt.11TriviaCard4::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -82263,13 +82263,13 @@ _vt.11TriviaCard4::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -82319,13 +82319,13 @@ _vt.11TriviaCard3::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -82541,13 +82541,13 @@ _vt.11TriviaCard3::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -82597,13 +82597,13 @@ _vt.11TriviaCard2::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -82819,13 +82819,13 @@ _vt.11TriviaCard2::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -82875,13 +82875,13 @@ _vt.11TriviaCard1::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -83097,13 +83097,13 @@ _vt.11TriviaCard1::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -83153,13 +83153,13 @@ _vt.9DragoFang::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -83375,13 +83375,13 @@ _vt.9DragoFang::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -83431,13 +83431,13 @@ _vt.14ShieldSnatcher::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -83653,13 +83653,13 @@ _vt.14ShieldSnatcher::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -83709,13 +83709,13 @@ _vt.16CupOfLifenoodles::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -83931,13 +83931,13 @@ _vt.16CupOfLifenoodles::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -83987,13 +83987,13 @@ _vt.10SecretHerb::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -84209,13 +84209,13 @@ _vt.10SecretHerb::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -84265,13 +84265,13 @@ _vt.8PaperFan::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -84487,13 +84487,13 @@ _vt.8PaperFan::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -84543,13 +84543,13 @@ _vt.11MadeYouLook::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -84765,13 +84765,13 @@ _vt.11MadeYouLook::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -84821,13 +84821,13 @@ _vt.15AttackAttractor::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -85043,13 +85043,13 @@ _vt.15AttackAttractor::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -85099,13 +85099,13 @@ _vt.15EnemyWimperizer::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -85321,13 +85321,13 @@ _vt.15EnemyWimperizer::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -85377,13 +85377,13 @@ _vt.15EnemyBufferizer::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -85599,13 +85599,13 @@ _vt.15EnemyBufferizer::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -85655,13 +85655,13 @@ _vt.9LottoMeal::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -85877,13 +85877,13 @@ _vt.9LottoMeal::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -85933,13 +85933,13 @@ _vt.9DoggyFood::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -86155,13 +86155,13 @@ _vt.9DoggyFood::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -86211,13 +86211,13 @@ _vt.14PeculiarCheese::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -86433,13 +86433,13 @@ _vt.14PeculiarCheese::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -86489,13 +86489,13 @@ _vt.8BugSpray::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -86711,13 +86711,13 @@ _vt.8BugSpray::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -86767,13 +86767,13 @@ _vt.13AncientBanana::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -86989,13 +86989,13 @@ _vt.13AncientBanana::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -87045,13 +87045,13 @@ _vt.11HoneyShower::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -87267,13 +87267,13 @@ _vt.11HoneyShower::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -87323,13 +87323,13 @@ _vt.12SaltwaterGun::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -87545,13 +87545,13 @@ _vt.12SaltwaterGun::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -87601,13 +87601,13 @@ _vt.15NewYearsEveBomb::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -87823,13 +87823,13 @@ _vt.15NewYearsEveBomb::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -87882,13 +87882,13 @@ _vt.12DefaultGoods::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88104,13 +88104,13 @@ _vt.12DefaultGoods::
 	.4byte redirectable__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_288__5Goods
+	.4byte userAttackSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_290__5Goods
+	.4byte userCritSfx__C5Goods
 	.2byte 0
 	.2byte 0
-	.4byte action_298__5Goods
+	.4byte userMissSfx__C5Goods
 	.2byte 0
 	.2byte 0
 	.4byte goods_2a0__C5Goods
@@ -88160,13 +88160,13 @@ vt_09F7DC80::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88267,13 +88267,13 @@ vt_09F7DD98::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88374,13 +88374,13 @@ vt_09F7DEB0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88442,13 +88442,13 @@ vt_09F7DF60::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88582,13 +88582,13 @@ vt_09F7E0D0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88748,13 +88748,13 @@ _vt.6SndMon::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88815,13 +88815,13 @@ vt_09F7E328::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88889,13 +88889,13 @@ vt_09F7E3E8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -88933,13 +88933,13 @@ vt_09F7E458::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89019,13 +89019,13 @@ vt_09F7E538::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89132,13 +89132,13 @@ vt_09F7E660::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89227,13 +89227,13 @@ vt_09F7E758::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89346,13 +89346,13 @@ vt_09F7E890::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89441,13 +89441,13 @@ vt_09F7E988::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89555,13 +89555,13 @@ _vt.4Base::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89604,13 +89604,13 @@ _vt.3Irc::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89656,13 +89656,13 @@ _vt.5Clock::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89708,13 +89708,13 @@ _vt.12PostSysClock::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89760,13 +89760,13 @@ _vt.12PostAppClock::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89812,13 +89812,13 @@ _vt.8AppClock::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89864,13 +89864,13 @@ _vt.11PreAppClock::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89916,13 +89916,13 @@ _vt.8SysClock::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89968,13 +89968,13 @@ _vt.11PreSysClock::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -89996,7 +89996,7 @@ _vt.15PreSysClockRTTI::
 	.2byte 0
 	.4byte init__15PreSysClockRTTI
 
-_vt.Q211BattleFader1A::
+_vt.11BattleFader::
 	.2byte 0
 	.2byte 0
 	.4byte 0
@@ -90010,7 +90010,7 @@ _vt.7GEngine::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte dt__7GEngine
+	.4byte _._7GEngine
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__7GEngine
@@ -90028,13 +90028,13 @@ _vt.7GEngine::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90080,13 +90080,13 @@ _vt.8BGEngine::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90132,13 +90132,13 @@ _vt.9ObjEngine::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90166,7 +90166,7 @@ _vt.10ObjChrPool::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806C51C
+	.4byte _._10ObjChrPool
 	.2byte 0
 	.2byte 0
 	.4byte getRTTI__10ObjChrPool
@@ -90184,13 +90184,13 @@ _vt.10ObjChrPool::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90236,13 +90236,13 @@ _vt.10ObjPltPool::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90288,13 +90288,13 @@ _vt.18SelectKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90340,13 +90340,13 @@ _vt.14SelectKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90392,13 +90392,13 @@ _vt.17StartKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90444,13 +90444,13 @@ _vt.13StartKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90496,13 +90496,13 @@ _vt.13RKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90548,13 +90548,13 @@ _vt.9RKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90600,13 +90600,13 @@ _vt.13LKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90652,13 +90652,13 @@ _vt.9LKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90704,13 +90704,13 @@ _vt.13BKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90756,13 +90756,13 @@ _vt.9BKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90808,13 +90808,13 @@ _vt.13AKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90860,13 +90860,13 @@ _vt.9AKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90912,13 +90912,13 @@ _vt.17RightKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -90964,13 +90964,13 @@ _vt.13RightKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91016,13 +91016,13 @@ _vt.16LeftKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91068,13 +91068,13 @@ _vt.12LeftKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91120,13 +91120,13 @@ _vt.16DownKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91172,13 +91172,13 @@ _vt.12DownKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91224,13 +91224,13 @@ _vt.14UpKeyLongPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91276,13 +91276,13 @@ _vt.10UpKeyPress::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91328,13 +91328,13 @@ _vt.6KeyPad::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91396,13 +91396,13 @@ _vt.11Unk0806D64C::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91473,13 +91473,13 @@ vt_09F7FD18::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91568,13 +91568,13 @@ vt_09F7FE10::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91692,13 +91692,13 @@ _vt.9FntSystem::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91750,13 +91750,13 @@ vt_09F7FFE0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91812,10 +91812,10 @@ _vt.9RasSystem::
 	.4byte 0
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED00
+	.4byte _._9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte getRTTI_9RasSystem
+	.4byte getRTTI__9RasSystem
 	.2byte 0
 	.2byte 0
 	.4byte base_1c__4Base
@@ -91830,13 +91830,13 @@ _vt.9RasSystem::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91848,25 +91848,25 @@ _vt.9RasSystem::
 	.4byte clearNullOutgoing__4Base
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED2C
+	.4byte init__9RasSystemRC11ResPtrSizedR6ResPtr
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED94
+	.4byte getMasterEntryCount__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806ED98
+	.4byte getMasterEntry__9RasSystemi
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDA4
+	.4byte getLayerEntryCount__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDA8
+	.4byte getLayerEntry__9RasSystemi
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDB4
+	.4byte type__9RasSystem
 	.2byte 0
 	.2byte 0
-	.4byte sub_0806EDC0
+	.4byte loadEntry__9RasSystemUi
 
 _vt.16RasSystemManager::
 	.2byte 0
@@ -91903,13 +91903,13 @@ vt_09F80168::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -91983,13 +91983,13 @@ vt_09F80238::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92084,13 +92084,13 @@ vt_09F80340::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92143,13 +92143,13 @@ vt_09F803D8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92202,13 +92202,13 @@ vt_09F80470::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92261,13 +92261,13 @@ _vt.9EfcSystem::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92340,13 +92340,13 @@ _vt.9SndSystem::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92410,13 +92410,13 @@ _vt.5Sound::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92502,13 +92502,13 @@ vt_09F80770::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92552,13 +92552,13 @@ _vt.5Combo::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92692,13 +92692,13 @@ _vt.9ComboRoot::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92832,13 +92832,13 @@ vt_09F80AD0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -92918,13 +92918,13 @@ vt_09F80BB0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93001,13 +93001,13 @@ vt_09F80C88::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93057,13 +93057,13 @@ vt_09F80D18::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93152,13 +93152,13 @@ vt_09F80E10::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93247,13 +93247,13 @@ vt_09F80F08::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93342,13 +93342,13 @@ vt_09F81000::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93437,13 +93437,13 @@ _vt.10KeyFocuser::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93478,13 +93478,13 @@ _vt.15KeyFocusManager::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93502,7 +93502,7 @@ _vt.15KeyFocusManager::
 	.4byte sub_0807248C
 	.2byte 0
 	.2byte 0
-	.4byte sub_080724F8
+	.4byte getLastFocuser__15KeyFocusManager
 
 _vt.22KeyFocusManagerManager::
 	.2byte 0
@@ -93539,13 +93539,13 @@ _vt.9RhythmOut::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93591,13 +93591,13 @@ _vt.8RhythmIn::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93643,13 +93643,13 @@ _vt.9RhythmBgm::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -93802,13 +93802,13 @@ _vt.4Unit::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94068,13 +94068,13 @@ _vt.7UnitDie::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94120,13 +94120,13 @@ _vt.10UnitEscape::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94172,13 +94172,13 @@ _vt.10UnitRevive::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94224,13 +94224,13 @@ _vt.8UnitJoin::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94276,13 +94276,13 @@ _vt.6Resume::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94328,13 +94328,13 @@ _vt.7Suspend::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94427,13 +94427,13 @@ _vt.10UnitTarget::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94540,13 +94540,13 @@ _vt.16UnitTargetChoice::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -94724,13 +94724,13 @@ _vt.6Action::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -95025,13 +95025,13 @@ _vt.6Player::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -95361,7 +95361,7 @@ _vt.6Player::
 	.4byte sub_0807BD64
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BDB4
+	.4byte player_3b8__6Playeri
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BE24
@@ -95379,7 +95379,7 @@ _vt.6Player::
 	.4byte sub_0807BF10
 	.2byte 0
 	.2byte 0
-	.4byte sub_0807BF70
+	.4byte player_3e8__6Player
 	.2byte 0
 	.2byte 0
 	.4byte sub_0807BF7C
@@ -95455,13 +95455,13 @@ vt_09F82558::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -95547,13 +95547,13 @@ vt_09F82648::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -95597,13 +95597,13 @@ vt_09F826C8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -95683,13 +95683,13 @@ vt_09F827A8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -95775,13 +95775,13 @@ vt_09F82898::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -95870,13 +95870,13 @@ vt_09F82990::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -95929,13 +95929,13 @@ _vt.11PlayerSkill::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -96151,7 +96151,7 @@ _vt.11PlayerSkill::
 	.4byte redirectable__C11PlayerSkill
 	.2byte 0
 	.2byte 0
-	.4byte userAttackSfx__C11PlayerSkillP4Unit
+	.4byte userAttackSfx__C11PlayerSkill
 	.2byte 0
 	.2byte 0
 	.4byte userCritSfx__C11PlayerSkill
@@ -96194,13 +96194,13 @@ _vt.10GuestSkill::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -96416,13 +96416,13 @@ _vt.10GuestSkill::
 	.4byte redirectable__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_288__10GuestSkill
+	.4byte userAttackSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_290__10GuestSkill
+	.4byte userCritSfx__C10GuestSkill
 	.2byte 0
 	.2byte 0
-	.4byte action_298__10GuestSkill
+	.4byte userMissSfx__C10GuestSkill
 
 _vt.14GuestSkillRTTI::
 	.2byte 0
@@ -96506,13 +96506,13 @@ _vt.7Monster::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -96897,13 +96897,13 @@ _vt.12BattleSprite::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -97013,13 +97013,13 @@ _vt.12MonsterSkill::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -97284,13 +97284,13 @@ _vt.6Status::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -97409,13 +97409,13 @@ _vt.3Psi::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -97683,13 +97683,13 @@ vt_09F83C28::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -97781,13 +97781,13 @@ vt_09F83D28::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -97834,13 +97834,13 @@ vt_09F83DB0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -97890,13 +97890,13 @@ vt_09F83E40::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -97976,13 +97976,13 @@ vt_09F83F20::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98065,13 +98065,13 @@ vt_09F84008::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98115,13 +98115,13 @@ vt_09F84088::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98165,13 +98165,13 @@ vt_09F84108::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98305,13 +98305,13 @@ vt_09F84278::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98445,13 +98445,13 @@ _vt.11RhythmCombo::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98585,13 +98585,13 @@ vt_09F84558::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98725,13 +98725,13 @@ vt_09F846C8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98865,13 +98865,13 @@ vt_09F84838::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -98969,13 +98969,13 @@ vt_09F84948::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99034,13 +99034,13 @@ vt_09F849F0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99129,13 +99129,13 @@ vt_09F84AE8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99262,13 +99262,13 @@ vt_09F84C40::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99373,13 +99373,13 @@ vt_09F84D58::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99414,13 +99414,13 @@ vt_09F84DC0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99536,13 +99536,13 @@ vt_09F84F00::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99715,13 +99715,13 @@ vt_09F850A8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99774,13 +99774,13 @@ vt_09F85140::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99833,13 +99833,13 @@ vt_09F851D8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99934,13 +99934,13 @@ vt_09F852E0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -99993,13 +99993,13 @@ vt_09F85378::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100052,13 +100052,13 @@ vt_09F85410::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100111,13 +100111,13 @@ vt_09F854A8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100170,13 +100170,13 @@ vt_09F85540::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100229,13 +100229,13 @@ vt_09F855D8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100288,13 +100288,13 @@ vt_09F85670::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100347,13 +100347,13 @@ vt_09F85708::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100406,13 +100406,13 @@ vt_09F857A0::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100492,13 +100492,13 @@ vt_09F85880::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100563,13 +100563,13 @@ vt_09F85938::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100658,13 +100658,13 @@ vt_09F85A30::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100753,13 +100753,13 @@ vt_09F85B28::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100854,13 +100854,13 @@ vt_09F85C30::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100946,13 +100946,13 @@ vt_09F85D20::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -100999,13 +100999,13 @@ vt_09F85DA8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base
@@ -101113,13 +101113,13 @@ vt_09F85EC8::
 	.4byte base_34__4Base
 	.2byte 0
 	.2byte 0
-	.4byte listen__4BasePvRC4BaseG9ClockData
+	.4byte listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte base_44__4Base
 	.2byte 0
 	.2byte 0
-	.4byte base_4c__4BasePvRC4BaseG9ClockData
+	.4byte base_4c__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	.2byte 0
 	.2byte 0
 	.4byte emit__4BaseRC4Base

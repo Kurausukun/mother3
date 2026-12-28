@@ -38,7 +38,7 @@ _08098916:
 _08098926:
 	adds r0, r4, #0
 	adds r1, r5, #0
-	bl dt__6Battle
+	bl _._6Battle
 	pop {r4, r5}
 	pop {r0}
 	bx r0

@@ -3,8 +3,7 @@
 
 #include "base.h"
 #include "gba/types.h"
-
-class Unit;
+#include "battle.h"
 
 struct StatusData {
     u8 type;
@@ -27,6 +26,12 @@ public:
     virtual ~Status();
 
     Msg tell(s32 type);
+
+    void cbRoundBegin(RoundBegin& event);
+    void cbUnitTurnBegin(UnitTurnBegin& event);
+    void cbUnitTurnEnd(UnitTurnEnd& event);
+    void cbRoundEnd(RoundEnd& event);
+
     /* 0x68 */ virtual bool onRoundBegin();
     /* 0x70 */ virtual bool onUnitTurnBegin(Unit* unit);
     /* 0x78 */ virtual void onUnitTurnEnd(Unit* unit);

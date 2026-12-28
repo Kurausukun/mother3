@@ -82,13 +82,13 @@ extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BD64.inc", void sub_0807BD6
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BD74.inc", void attackSfx__6Player());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BD98.inc", void critSfx__6Player());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BD9C.inc", void missSfx__6Player());
-extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BDB4.inc", void sub_0807BDB4());
+ASM_FUNC("asm/non_matching/player/sub_0807BDB4.inc", void Player::player_3b8(s32));
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BE24.inc", void sub_0807BE24());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BE84.inc", void sub_0807BE84());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BE90.inc", void sub_0807BE90());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BEA0.inc", void sub_0807BEA0());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BF10.inc", void sub_0807BF10());
-extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BF70.inc", void sub_0807BF70());
+ASM_FUNC("asm/non_matching/player/sub_0807BF70.inc", s32 Player::player_3e8());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BF7C.inc", void sub_0807BF7C());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BF8C.inc", void sub_0807BF8C());
 extern "C" ASM_FUNC("asm/non_matching/player/sub_0807BFC8.inc", void sub_0807BFC8());

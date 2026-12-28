@@ -2,9 +2,6 @@
 #include "battle/clock.h"
 #include "gba/gba.h"
 
-extern ClockData callback_update__6KeyPadP5Clock;
-extern ClockData callback_emitNewKeys__6KeyPad;
-
 RTTI_IMPL(UpKeyPress);
 RTTI_IMPL(UpKeyLongPress);
 RTTI_IMPL(DownKeyPress);
@@ -33,8 +30,8 @@ KeyPad::KeyPad() : keys(0), new_keys(0), long_keys(0) {
     _22 = 0x8;  // START_BUTTON?
 
     CpuFill16(0, hold_timers, sizeof(hold_timers));
-    listen(ClockManager::get(), SysClock(), callback_update__6KeyPadP5Clock);
-    listen(ClockManager::get(), AppClock(), callback_emitNewKeys__6KeyPad);
+    listen(ClockManager::get(), SysClock(), (Callback)&KeyPad::update);
+    listen(ClockManager::get(), AppClock(), (Callback)&KeyPad::emitNewKeys);
 }
 
 KeyPad::~KeyPad() {}

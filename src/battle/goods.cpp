@@ -6,59 +6,6 @@ extern "C" u16* get_misctext_msg(u32, u32);
 extern "C" u16 get_misctext_len(u32);
 extern "C" u16* misctext_get_goods_description(u16);
 
-extern "C" ASM_FUNC("asm/non_matching/goods/MonsterInfo_ct.inc", void MonsterInfo_ct());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08062448.inc", void sub_08062448());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080625A4.inc", void sub_080625A4());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080626D4.inc", void sub_080626D4());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080627A4.inc", void sub_080627A4());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08062818.inc", void sub_08062818());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08062894.inc", void sub_08062894());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08062910.inc", void sub_08062910());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_0806298C.inc", void sub_0806298C());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08062A08.inc", void sub_08062A08());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08062AD0.inc", void sub_08062AD0());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08062DB0.inc", void sub_08062DB0());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08062E7C.inc", void sub_08062E7C());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080630D8.inc", void sub_080630D8());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080632E4.inc", void sub_080632E4());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063478.inc", void sub_08063478());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063710.inc", void sub_08063710());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080638BC.inc", void sub_080638BC());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080638D8.inc", void sub_080638D8());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080638DC.inc", void sub_080638DC());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080638E8.inc", void sub_080638E8());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080638F0.inc", void sub_080638F0());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080638FC.inc", void sub_080638FC());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063904.inc", void sub_08063904());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_0806390C.inc", void sub_0806390C());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063914.inc", void sub_08063914());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_0806391C.inc", void sub_0806391C());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063924.inc", void sub_08063924());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_0806392C.inc", void sub_0806392C());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063934.inc", void sub_08063934());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_0806393C.inc", void sub_0806393C());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063944.inc", void sub_08063944());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_0806395C.inc", void sub_0806395C());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063960.inc", void sub_08063960());
-extern "C" ASM_FUNC("asm/non_matching/goods/__15struct_08063998.inc", void __15struct_08063998());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080639A8.inc", void sub_080639A8());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080639D4.inc", void sub_080639D4());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080639D8.inc", void sub_080639D8());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_080639FC.inc", void sub_080639FC());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063A90.inc", void sub_08063A90());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063AD0.inc", void init__14MonsterFactory());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063EB4.inc", void put__14MonsterFactoryUsUs_Pv());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063EC4.inc", void create__14MonsterFactoryUsUs());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08063EE4.inc", void init__19MonsterSkillFactory());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08064564.inc", void put__19MonsterSkillFactoryUsP4Unit_Pv());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08064574.inc", void create__19MonsterSkillFactoryUsP4Unit());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08064590.inc", void init__13StatusFactory());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08064808.inc", void put__13StatusFactoryUsP4Unit_Pv());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08064818.inc", void create__13StatusFactoryUsP4Unit());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08064834.inc", void init__10PsiFactory());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08064940.inc", void put__10PsiFactoryUsPFUsP4Unit_Pv());
-extern "C" ASM_FUNC("asm/non_matching/goods/sub_08064950.inc", void create__10PsiFactoryUsP4Unit());
-
 RTTI_IMPL(Goods);
 
 Msg Goods::getName(u16 idx) {
@@ -241,15 +188,15 @@ bool Goods::redirectable() const {
     return mInfo->action.redirectable != 0;
 }
 
-u32 Goods::action_288() {
+u16 Goods::userAttackSfx() const {
     return 0;
 }
 
-u32 Goods::action_290() {
+u16 Goods::userCritSfx() const {
     return 0;
 }
 
-u32 Goods::action_298() {
+u16 Goods::userMissSfx() const {
     return 0;
 }
 

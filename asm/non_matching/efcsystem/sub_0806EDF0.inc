@@ -22,7 +22,7 @@ _0806EE0C:
 	bne _0806EE0C
 	movs r4, #0
 	strh r6, [r5, #0x2c]
-	bl sub_0806EC08
+	bl get__16RasSystemManager
 	ldr r1, [r0, #0x1c]
 	adds r1, #0x78
 	movs r3, #0

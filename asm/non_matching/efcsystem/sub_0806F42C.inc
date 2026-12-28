@@ -17,7 +17,7 @@ sub_0806F42C:
 	bl get__15BGEngineManager
 	adds r1, r0, #0
 	mov r0, sp
-	bl sub_0806BAEC
+	bl get_28__8BGEngine
 	ldr r5, [sp]
 	adds r5, r5, r4
 	lsls r5, r5, #0x18
@@ -30,7 +30,7 @@ sub_0806F42C:
 	bl get__15BGEngineManager
 	adds r1, r0, #0
 	add r0, sp, #4
-	bl sub_0806BAEC
+	bl get_28__8BGEngine
 	ldr r2, [sp, #4]
 	asrs r2, r2, #0x10
 	adds r2, r2, r4

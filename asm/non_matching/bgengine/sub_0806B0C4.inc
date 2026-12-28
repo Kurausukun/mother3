@@ -149,13 +149,13 @@ _0806B1E0:
 	bge _0806B14C
 	bl makeInstance__14GEngineManager
 	adds r4, r0, #0
-	bl sub_0806AFF0
+	bl getDispCnt__7GEngine
 	lsls r0, r0, #0x10
 	ldr r1, _0806B248
 	ands r1, r0
 	lsrs r1, r1, #0x10
 	adds r0, r4, #0
-	bl sub_0806AF2C
+	bl setDispCnt__7GEngineUs
 	bl get__12ClockManager
 	adds r5, r0, #0
 	add r0, sp, #4
@@ -170,7 +170,7 @@ _0806B1E0:
 	adds r0, r7, #0
 	adds r1, r5, #0
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	str r6, [sp, #0x20]
 	add r0, sp, #4
 	movs r1, #2
@@ -189,5 +189,5 @@ _0806B244: .4byte _vt.8BGEngine
 _0806B248: .4byte 0xFFF80000
 _0806B24C: .4byte _vt.5Event
 _0806B250: .4byte _vt.8SysClock
-_0806B254: .4byte callback_bgengine_updateScrollHorizontal
+_0806B254: .4byte callback_update__8BGEngineP5Clock
 	.syntax divided

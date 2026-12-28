@@ -6,11 +6,11 @@ sub_08066444:
 	bl get__15BGEngineManager
 	movs r1, #1
 	movs r2, #0
-	bl sub_0806BA38
+	bl setFader__8BGEngineUsP11BattleFader
 	bl get__15BGEngineManager
 	movs r1, #2
 	movs r2, #0
-	bl sub_0806BA38
+	bl setFader__8BGEngineUsP11BattleFader
 	mov r0, sp
 	bl sub_08066584
 	mov r0, sp

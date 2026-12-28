@@ -25,7 +25,7 @@ extern "C" vt_09F80770* sub_080725C8() {
 }
 
 extern "C" bool sub_080725E8() {
-    return BattleManager::get()->battle_160();
+    return BattleManager::get()->isOverworldFight();
 }
 
 extern "C" Struct160* sub_08072608() {
@@ -33,11 +33,11 @@ extern "C" Struct160* sub_08072608() {
 }
 
 extern "C" bool IsBossBattle() {
-    return BattleManager::get()->isFightBoss();
+    return BattleManager::get()->isBattleGroupFight();
 }
 
 extern "C" bool sub_08072648(u16 value) {
-    return BattleManager::get()->isFightBoss() && BattleManager::get()->battle_138() == value;
+    return BattleManager::get()->isBattleGroupFight() && BattleManager::get()->battle_138() == value;
 }
 
 extern "C" BattleGroup* getCurrentBattleGroup() {
@@ -45,7 +45,7 @@ extern "C" BattleGroup* getCurrentBattleGroup() {
 }
 
 extern "C" bool sub_080726B8() {
-    return BattleManager::get()->battle_180();
+    return BattleManager::get()->isBattleMemoryFight();
 }
 
 extern "C" Struct160* sub_080726D8() {

@@ -26,7 +26,7 @@ extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083B88.inc", void sub_08083B88
 extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083B8C.inc", void sub_08083B8C());
 extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083B94.inc", void sub_08083B94());
 extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083BA4.inc", void sub_08083BA4());
-extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083BBC.inc", void sub_08083BBC());
+extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083BBC.inc", void __12TextAccessor());
 extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083CF4.inc", void sub_08083CF4());
 extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083D14.inc", void sub_08083D14());
 extern "C" ASM_FUNC("asm/non_matching/rom2d/sub_08083D20.inc", void sub_08083D20());

@@ -106,10 +106,28 @@ public:
     u16 critSfx() override;
     u16 missSfx() override;
 
+    void object_8(s32 r0) override;
+    void object_10() override;
+    void object_18() override;
+    void object_20() override;
+    void object_28() override;
+    u32 object_30() override;
+    UnitObject_s16r2 object_38() override;
+    void object_40() override;
+    u32 object_48() override;
+    UnitObject_s16r2 object_50() override;
+    u32 object_58() override;
+    void object_60() override;
+    void object_68() override;
+
     virtual Action* calcAction();
     virtual bool monster_2c8(Action*);
     virtual void onRoundBegin();
     virtual void onRoundEnd();
+
+    void cbRoundBegin(RoundBegin& event);
+    void cbRoundEnd(RoundEnd& event);
+    
     virtual u32 scaledExperience();
     virtual u32 calcItemDrop();
     virtual u32 scaledMoney();

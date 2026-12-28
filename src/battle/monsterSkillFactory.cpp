@@ -1,0 +1,140 @@
+#include "battle/monsterSkillFactory.h"
+
+extern void* (*sMonsterSkillSpawners[])(u16 id, Unit* user);
+
+void MonsterSkillFactory::init() {
+    for (u32 i = 0; i <= 0x289; i++) {
+        put(i, DefaultMonsterSkillFactory::create);
+    }
+    put(0x0F0, CallForHelpFactory::create);
+    put(0x132, ShootFlamesFactory::create);
+    put(0x096, ShootFlamesFactory::create);
+    put(0x078, BloodSuckFactory::create);
+    put(0x07B, SpinSomethingAroundFactory::create);
+    put(0x141, OhSoSnakeDiveWaterFactory::create);
+    put(0x153, PorkTankFireCannonFactory::create);
+    put(0x1B2, BloodSuckFactory::create);
+    put(0x101, MechaTurtleMachineGunFactory::create);
+    put(0x264, PorkTankFireCannonFactory::create);
+    put(0x079, HPSuckerFactory::create);
+    put(0x170, MrGenetorDischargeZapFactory::create);
+    put(0x114, FishRoeManLeapMouthFactory::create);
+    put(0x215, MasterEddyWhirlpoolFactory::create);
+    put(0x22A, PigmaskMajorThrowBombFactory::create);
+    put(0x19C, ExplosiveBlastFactory::create);
+    put(0x057, ShootFlamesFactory::create);
+    put(0x1A6, NKCyborgEndOfCenturyBeamFactory::create);
+    put(0x1D6, ShootFlamesFactory::create);
+    put(0x26B, HPSuckerFactory::create);
+    put(0x003, MonsterComboAttackFactory::create);
+    put(0x162, MonsterComboAttackFactory::create);
+    put(0x13C, MonsterComboAttackFactory::create);
+    put(0x139, LordPassionThrowEverythingFactory::create);
+    put(0x147, ClaymanCrashDownFactory::create);
+    put(0x10F, MonsterComboAttackFactory::create);
+    put(0x15D, JealousBassJamSessionAFactory::create);
+    put(0x15E, JealousBassJamSessionBFactory::create);
+    put(0x1DD, FiercePorkTrooperJumpFactory::create);
+    put(0x1E5, FiercePorkTrooperJumpFactory::create);
+    put(0x125, RhinocerocketChargeFactory::create);
+    put(0x168, MonsterComboAttackFactory::create);
+    put(0x117, MonsterAttackFactory::create);
+    put(0x19B, ExplosiveBlastFactory::create);
+    put(0x202, ExplosiveBlastFactory::create);
+    put(0x203, ExplosiveBlastFactory::create);
+    put(0x204, ExplosiveBlastFactory::create);
+    put(0x205, ExplosiveBlastFactory::create);
+    put(0x279, MaskedManLightningBoltFactory::create);
+    put(0x27A, MaskedManLightningBoltFactory::create);
+    put(0x1EE, NewFassadMusicalHornAttackFactory::create);
+    put(0x242, NewFassadMusicalHornAttackFactory::create);
+    put(0x07C, MonsterPsiMagnetAFactory::create);
+    put(0x062, MonsterPkThunderAFactory::create);
+    put(0x063, MonsterPkThunderAFactory::create);
+    put(0x064, MonsterPkThunderAFactory::create);
+    put(0x065, MonsterPkThunderAFactory::create);
+    put(0x197, MonsterPkLoveAFactory::create);
+    put(0x198, MonsterPkLoveAFactory::create);
+    put(0x195, MonsterPkLoveAFactory::create);
+    put(0x1BA, MonsterPkLoveAFactory::create);
+    put(0x1BB, MonsterPkLoveAFactory::create);
+    put(0x1BC, MonsterPkLoveAFactory::create);
+    put(0x1BD, MonsterPkLoveOFactory::create);
+    put(0x122, BatteryManJumpFactory::create);
+    put(0x069, CarpetMonsterYankCarpetFactory::create);
+    put(0x0AE, MonsterShieldAFactory::create);
+    put(0x066, MonsterPkFlashFactory::create);
+    put(0x0AF, MonsterShieldAFactory::create);
+    put(0x18F, MonsterCounterAFactory::create);
+    put(0x190, MonsterCounterAFactory::create);
+    put(0x0B5, MonsterPsiShieldAFactory::create);
+    put(0x0B6, MonsterPsiShieldAFactory::create);
+    put(0x0B9, MonsterPsiCounterAFactory::create);
+    put(0x0BA, MonsterPsiCounterAFactory::create);
+    put(0x1F4, MonsterShieldAFactory::create);
+    put(0x1A5, MonsterCounterAFactory::create);
+    put(0x241, MonsterPsiShieldAFactory::create);
+    put(0x235, MonsterShieldAFactory::create);
+    put(0x1A9, MonsterPsiCounterAFactory::create);
+    put(0x278, MonsterPkFlash2ndFactory::create);
+    put(0x1A4, PowerUpSystemFactory::create);
+    put(0x26E, PorkyCoughFactory::create);
+    put(0x18E, PorkyCoughFactory::create);
+    put(0x08C, PorkyCoughFactory::create);
+    put(0x050, PigmaskMajorTimeBombFactory::create);
+    put(0x208, MonsterHealingAFactory::create);
+    put(0x092, PaleGreenLightFactory::create);
+    put(0x090, ShieldKillerFactory::create);
+    put(0x093, PaleGreenLightFactory::create);
+    put(0x001, MonsterTurnAroundFactory::create);
+    put(0x0F1, MonsterSkillF1Factory::create);
+    put(0x0C3, CallForHelp2ndFactory::create);
+    put(0x209, WalkingBushieGreetingFactory::create);
+    put(0x045, DropFromCeilingFactory::create);
+    put(0x103, PseudoorShutDoorsFactory::create);
+    put(0x14A, MonsterGetUpFactory::create);
+    put(0x0DE, SoundAlarmFactory::create);
+    put(0x144, OhSoSnakeEmergeFactory::create);
+    put(0x0F2, SandLizardEatDungBeetleFactory::create);
+    put(0x14D, GooeyGooSplitFactory::create);
+    put(0x156, MonsterSkill156Factory::create);
+    put(0x051, SquawkingStickSqueakFactory::create);
+    put(0x20E, CallForHelp3rdFactory::create);
+    put(0x0C4, PigtuniaSowSeedsFactory::create);
+    put(0x0B7, MonsterPkFreezeGFactory::create);
+    put(0x0D2, MonsterLookOtherWayFactory::create);
+    put(0x094, MonsterSkill94Factory::create);
+    put(0x11D, MonsterSixteenBeatAttackFactory::create);
+    put(0x11E, MarchingAttackFactory::create);
+    put(0x12A, CallForHelp4thFactory::create);
+    put(0x12B, CallForHelp5thFactory::create);
+    put(0x1E7, FiercePorkTrooperAngerMaxFactory::create);
+    put(0x16A, MissMarshmallowTickedOffFactory::create);
+    put(0x172, MrGenetorFinishChargingFactory::create);
+    put(0x0E0, SoundAlarm2ndFactory::create);
+    put(0x043, ShortCircuitedFactory::create);
+    put(0x1D2, PigmaskCaptainRunOffFactory::create);
+    put(0x166, MagmanEruptPyrefliesFactory::create);
+    put(0x20D, WalkingBushieGreetingFactory::create);
+    put(0x188, BarrierPoseCrushedFactory::create);
+    put(0x189, BarrierTrioDropPoseFactory::create);
+    put(0x1FB, StrikeBarrierPoseFactory::create);
+    put(0x1FC, StrikeBarrierPoseFactory::create);
+    put(0x1FD, StrikeBarrierPoseFactory::create);
+    put(0x23B, WalkingBushieGreetingFactory::create);
+    put(0x10D, TLCTreeBabyBirdsFactory::create);
+    put(0x20C, MechaStartBeepingFactory::create);
+    put(0x237, MonsterSkill237Factory::create);
+    put(0x243, MiracleFassadEmitLightFactory::create);
+    put(0x23A, SoundAlarm3rdFactory::create);
+    put(0x26C, FireflyBuzzAroundFactory::create);
+    put(0x26D, CallForHelp6thFactory::create);
+}
+
+void MonsterSkillFactory::put(u16 id, void* (*spawn)(u16 id, Unit* user)) {
+    sMonsterSkillSpawners[id] = spawn;
+}
+
+void* MonsterSkillFactory::create(u16 id, Unit* user) {
+    return sMonsterSkillSpawners[id](id, user);
+}

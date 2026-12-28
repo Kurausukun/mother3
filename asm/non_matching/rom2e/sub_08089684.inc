@@ -26,7 +26,7 @@ sub_08089684:
 	strh r0, [r1]
 	bl get__15BGEngineManager
 	movs r1, #1
-	bl sub_0806BB20
+	bl getPriority__8BGEngineUs
 	str r0, [r5, #0x48]
 	bl get__12ClockManager
 	adds r6, r0, #0
@@ -43,7 +43,7 @@ sub_08089684:
 	adds r0, r5, #0
 	adds r1, r6, #0
 	add r2, sp, #4
-	bl listen__4BasePvRC4BaseG9ClockData
+	bl listen__4BasePvRC4BasePM4BaseFP4BaseR4Base_v
 	mov r0, r8
 	str r0, [sp, #0x20]
 	add r0, sp, #4

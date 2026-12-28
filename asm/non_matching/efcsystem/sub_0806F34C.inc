@@ -16,7 +16,7 @@ sub_0806F34C:
 	str r5, [sp]
 	adds r2, r6, #0
 	mov r3, r8
-	bl sub_0806B9C0
+	bl copyPalettes__8BGEngineUsiiPC11PaletteBank
 	add sp, #4
 	pop {r3}
 	mov r8, r3

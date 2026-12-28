@@ -36,7 +36,7 @@ _08089756:
 	bl get__15BGEngineManager
 	ldr r2, [r6, #0x48]
 	movs r1, #1
-	bl sub_0806BACC
+	bl setPriority__8BGEngineUsi
 	ldr r0, [r6, #0x3c]
 	cmp r0, #0
 	beq _0808976C

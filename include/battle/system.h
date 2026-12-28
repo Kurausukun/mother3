@@ -2,6 +2,7 @@
 #define BATTLE_SYSTEM_H
 
 #include "base.h"
+#include "clock.h"
 #include "singleton.h"
 #include "battle/archive.h"
 
@@ -20,6 +21,7 @@ public:
     virtual u32 getGameProgression();
     virtual int sub_0805D6F8(int);
 
+    void update(AppClock& event);
     void checkResetKeys();
 
     SARHandle* mHandle;

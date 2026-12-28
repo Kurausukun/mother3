@@ -6,11 +6,7 @@
 
 struct BattleFader {
     BattleFader();
-    ~BattleFader();
-
-    struct A {
-        virtual ~A() {}
-    };
+    virtual ~BattleFader();
 
     void set(u32 r0);
     void set2(u32 r0);
@@ -42,7 +38,6 @@ struct BattleFader {
     u8 _4c[0x40];
     u8 _8c[0x40];
     u8 _cc;
-    A _d0;
 };
 
 #endif  // BATTLE_FADER_H

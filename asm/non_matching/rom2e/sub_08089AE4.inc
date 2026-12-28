@@ -28,7 +28,7 @@ _08089B08:
 	adds r5, r0, #0
 	bl get__15BGEngineManager
 	movs r1, #3
-	bl sub_0806BA4C
+	bl getFader__8BGEngineUs
 	adds r4, r0, #0
 	cmp r4, #0
 	beq _08089B3E

@@ -19,78 +19,78 @@ sub_080868A0:
 	adds r0, r5, #0
 	movs r1, #1
 	adds r2, r7, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r6, r0, #0
 	adds r2, r7, #0
 	adds r2, #0x20
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r2, r7, #0
 	adds r2, #0x40
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	ldr r4, _08086984
 	adds r0, r5, #0
 	movs r1, #1
 	adds r2, r4, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r2, r7, #0
 	adds r2, #0x60
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r2, r7, #0
 	adds r2, #0x80
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r2, r7, #0
 	adds r2, #0xa0
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r0, r5, #0
 	movs r1, #1
 	adds r2, r4, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r2, r7, #0
 	adds r2, #0xc0
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r2, r7, #0
 	adds r2, #0xe0
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	movs r0, #0x80
 	lsls r0, r0, #1
 	adds r2, r7, r0
 	adds r0, r5, #0
 	movs r1, #1
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r0, r5, #0
 	movs r1, #1
 	adds r2, r4, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r0, r5, #0
 	movs r1, #1
 	adds r2, r4, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r0, r5, #0
 	movs r1, #1
 	adds r2, r4, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r0, r5, #0
 	movs r1, #1
 	adds r2, r4, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r0, r5, #0
 	movs r1, #1
 	adds r2, r4, #0
-	bl sub_0806C0B4
+	bl addTiles__9ObjEngineUsPC6BgTile
 	adds r0, r6, #0
 	pop {r4, r5, r6, r7}
 	pop {r1}

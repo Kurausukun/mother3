@@ -29,11 +29,11 @@ _0806554A:
 	mov r0, r8
 	adds r1, r4, #0
 	movs r2, #1
-	bl sub_0806BFB0
+	bl allocOam__9ObjEngineii
 	adds r2, r0, #0
 	mov r0, r8
 	adds r1, r4, #0
-	bl sub_0806C010
+	bl getOam__9ObjEngineii
 	movs r1, #0
 	ldrsh r2, [r5, r1]
 	subs r2, #8

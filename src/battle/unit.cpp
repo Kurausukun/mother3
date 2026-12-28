@@ -1,3 +1,4 @@
+#define BATTLE_UNIT_LINKONCE_HACK  // see unit.h
 #include "battle/unit.h"
 #include "battle.h"
 #include "battle/action.h"

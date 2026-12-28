@@ -34,7 +34,7 @@ _0806E7E8:
 	movs r1, #0
 	movs r2, #0
 	movs r3, #1
-	bl sub_0806B970
+	bl fillPalettes__8BGEngineUsiiPC11PaletteBank
 	add sp, #0x24
 	pop {r4, r5}
 	pop {r0}

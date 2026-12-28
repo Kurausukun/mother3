@@ -166,7 +166,7 @@
 . = 0x00002950; gUnknown_02002950 = .;
 . = 0x00002970; gUnknown_02002970 = .;
 . = 0x00002978; sMonsterSkillSpawners = .;
-. = 0x000033A0; gUnknown_020033A0 = .;
+. = 0x000033A0; sStatusSpawners = .;
 . = 0x000034A0; sPsiRTTI = .;
 . = 0x000034B0; sPsiSpawners = .;
 . = 0x000038B0; sGoodsRTTI = .;

@@ -41,6 +41,7 @@ public:
     virtual Action* action_1c0();
     virtual u16 id() const;
     virtual Msg name() const;
+    virtual Msg action_1d8() const;
     virtual u32 action_1e0();
     virtual u32 effect() const;
     virtual u32 element() const;
@@ -62,9 +63,9 @@ public:
     virtual s32 hitChance() const;
     virtual s32 critChance() const;
     virtual bool redirectable() const;
-    virtual u16 userAttackSfx(Unit*) const;
-    virtual u16 userCritSfx() const;
-    virtual u16 userMissSfx() const;
+    u16 userAttackSfx() const override;
+    u16 userCritSfx() const override;
+    u16 userMissSfx() const override;
 
 private:
     const PlayerSkillInfo* mInfo;

@@ -72,55 +72,50 @@ const_classname_Clock:
 const_classname_GEngine:
     .incbin "baserom.gba", 0x000FF134, 0x68
 
-    .global callback_sub_0806AC48
-callback_sub_0806AC48:
-    .4byte 0xFFFF0000
-    .4byte sub_0806AC48+1
+
+    @ gengine.o(.rodata) goes here
+    .section .rodata.after_gengine
+
     .incbin "baserom.gba", 0x000FF1A4, 0xD4
 
     .global const_classname_BGEngine
 const_classname_BGEngine:
     .incbin "baserom.gba", 0x000FF278, 0x54
 
-    .global callback_bgengine_updateScrollHorizontal
-callback_bgengine_updateScrollHorizontal:
+    .global callback_update__8BGEngineP5Clock
+callback_update__8BGEngineP5Clock:
     .4byte 0xFFFF0000
-    .4byte bgengine_updateScrollHorizontal+1
+    .4byte update__8BGEngineP5Clock+1
     .incbin "baserom.gba", 0x000FF2D4, 0xEC
 
     .global const_classname_ObjEngine
 const_classname_ObjEngine:
     .incbin "baserom.gba", 0x000FF3C0, 0x3C
 
-    .global callback_sub_0806C1D8
-callback_sub_0806C1D8:
-    .4byte 0xFFFF0000
-    .4byte sub_0806C1D8+1
 
-    .global callback_sub_0806C3DC
-callback_sub_0806C3DC:
-    .4byte 0xFFFF0000
-    .4byte sub_0806C3DC+1
+    @ objengine.o(.rodata) goes here
+    .section .rodata.after_objengine
+
     .incbin "baserom.gba", 0x000FF40C, 0x104
 
     .global const_classname_ObjChrPool
 const_classname_ObjChrPool:
     .incbin "baserom.gba", 0x000FF510, 0x24
 
-    .global callback_sub_0806C738
-callback_sub_0806C738:
-    .4byte 0xFFFF0000
-    .4byte sub_0806C738+1
+
+    @ objchrpool.o(.rodata) goes here
+    .section .rodata.after_objchrpool
+
     .incbin "baserom.gba", 0x000FF53C, 0x11C
 
     .global const_classname_ObjPltPool
 const_classname_ObjPltPool:
     .incbin "baserom.gba", 0x000FF658, 0xC
 
-    .global callback_clear__10ObjPltPool
-callback_clear__10ObjPltPool:
-    .4byte 0xFFFF0000
-    .4byte clear__10ObjPltPool+1
+
+    @ objpltpool.o(.rodata) goes here
+    .section .rodata.after_objpltpool
+
     .incbin "baserom.gba", 0x000FF66C, 0xC0
 
     .global const_classname_KeyPad
@@ -209,21 +204,16 @@ const_classname_SelectKeyPress:
 const_classname_SelectKeyLongPress:
     .incbin "baserom.gba", 0x000FF9A0, 0x14
 
-    .global callback_update__6KeyPadP5Clock
-callback_update__6KeyPadP5Clock:
-    .4byte 0xFFFF0000
-    .4byte update__6KeyPadP5Clock+1
 
-    .global callback_emitNewKeys__6KeyPad
-callback_emitNewKeys__6KeyPad:
-    .4byte 0xFFFF0000
-    .4byte emitNewKeys__6KeyPad+1
+    @ keypad.o(.rodata) goes here
+    .section .rodata.after_keypad
+
     .incbin "baserom.gba", 0x000FF9C4, 0x378
 
-    .global callback_sub_0806D878
-callback_sub_0806D878:
-    .4byte 0xFFFF0000
-    .4byte sub_0806D878+1
+
+    @ fntsystem.o(.rodata) goes here
+    .section .rodata.after_fntsystem
+
     .incbin "baserom.gba", 0x000FFD44, 0x128
 
     .global callback_sub_0806DBF8
@@ -322,10 +312,10 @@ callback_sub_080705A4:
     .4byte sub_080705A4+1
     .incbin "baserom.gba", 0x00101E74, 0xC28
 
-    .global callback_sub_080710B0
-callback_sub_080710B0:
-    .4byte 0xFFFF0000
-    .4byte sub_080710B0+1
+
+    @ sound_misc.o(.rodata) goes here
+    .section .rodata.after_sound_misc
+
     .incbin "baserom.gba", 0x00102AA4, 0x830
 
     .global callback_sub_080714E4
@@ -379,10 +369,10 @@ callback_sub_08071F38:
 const_classname_KeyFocusManager:
     .incbin "baserom.gba", 0x00104FB8, 0x10
 
-    .global callback_sub_08072518
-callback_sub_08072518:
-    .4byte 0xFFFF0000
-    .4byte sub_08072518+1
+
+    @ keyfocusmanager.o(.rodata) goes here
+    .section .rodata.after_keyfocusmanager
+
     .incbin "baserom.gba", 0x00104FD0, 0xBA4
 
     .global const_classname_RhythmBgm
@@ -402,10 +392,10 @@ callback_sub_0807489C:
     .4byte 0xFFFF0000
     .4byte sub_0807489C__9RhythmBgm+1
 
-    .global callback_sub_080748C8
-callback_sub_080748C8:
-    .4byte 0xFFFF0000
-    .4byte sub_080748C8__9RhythmBgm+1
+
+    @ rhythm.o(.rodata) goes here
+    .section .rodata.after_rhythm
+
     .incbin "baserom.gba", 0x00105CE0, 0x568
 
     .global const_classname_Suspend
@@ -436,56 +426,16 @@ const_classname_UnitDie:
 gUnknown_08106360:
     .incbin "baserom.gba", 0x00106360, 0xD10
 
-    .global callback_sub_080775E8
-callback_sub_080775E8:
-    .4byte 0xFFFF0000
-    .4byte sub_080775E8+1
 
-    .global callback_sub_0807762C
-callback_sub_0807762C:
-    .4byte 0xFFFF0000
-    .4byte sub_0807762C+1
+    @ unitTarget.o(.rodata) goes here
+    .section .rodata.after_unitTarget
 
-    .global callback_sub_08077670
-callback_sub_08077670:
-    .4byte 0xFFFF0000
-    .4byte sub_08077670+1
-
-    .global callback_sub_080776AC
-callback_sub_080776AC:
-    .4byte 0xFFFF0000
-    .4byte sub_080776AC+1
-
-    .global callback_sub_080776E8
-callback_sub_080776E8:
-    .4byte 0xFFFF0000
-    .4byte sub_080776E8+1
-
-    .global callback_sub_08077704
-callback_sub_08077704:
-    .4byte 0xFFFF0000
-    .4byte sub_08077704+1
-
-    .global callback_sub_08077898
-callback_sub_08077898:
-    .4byte 0xFFFF0000
-    .4byte sub_08077898+1
-
-    .global callback_sub_08077A48
-callback_sub_08077A48:
-    .4byte 0xFFFF0000
-    .4byte sub_08077A48+1
     .incbin "baserom.gba", 0x001070B0, 0xD00
 
-    .global callback_unit_join_callback
-callback_unit_join_callback:
-    .4byte 0xFFFF0000
-    .4byte unit_join_callback+1
 
-    .global callback_unit_leave_callback
-callback_unit_leave_callback:
-    .4byte 0xFFFF0000
-    .4byte unit_leave_callback+1
+    @ action.o(.rodata) goes here
+    .section .rodata.after_action
+
     .incbin "baserom.gba", 0x00107DC0, 0x5F8
 
     .global const_classname_Player
@@ -624,40 +574,18 @@ const_classname_GuestSkill:
 const_classname_Monster:
     .incbin "baserom.gba", 0x0010B240, 0x38
 
-    .global callback_sub_08081790
-callback_sub_08081790:
-    .4byte 0xFFFF0000
-    .4byte sub_08081790+1
+    @ monster.o(.rodata) goes here
+    .section .rodata.after_monster
 
-    .global callback_sub_080817B0
-callback_sub_080817B0:
-        .4byte 0xFFFF0000
-        .4byte sub_080817B0+1
     .incbin "baserom.gba", 0x0010B288, 0xCE0
 
     .global const_classname_MonsterSkill
 const_classname_MonsterSkill:
     .incbin "baserom.gba", 0x0010BF68, 0x6A0
 
-    .global callback_status_roundBeginCallback__FP6Status
-callback_status_roundBeginCallback__FP6Status:
-    .4byte 0xFFFF0000
-    .4byte status_roundBeginCallback__FP6Status+1
+    @ status.o(.rodata) goes here
+    .section .rodata.after_status
 
-    .global callback_status_unitTurnBeginCallback__FP6StatusR13UnitTurnBegin
-callback_status_unitTurnBeginCallback__FP6StatusR13UnitTurnBegin:
-    .4byte 0xFFFF0000
-    .4byte status_unitTurnBeginCallback__FP6StatusR13UnitTurnBegin+1
-
-    .global callback_status_unitTurnEndCallback__FP6StatusR11UnitTurnEnd
-callback_status_unitTurnEndCallback__FP6StatusR11UnitTurnEnd:
-    .4byte 0xFFFF0000
-    .4byte status_unitTurnEndCallback__FP6StatusR11UnitTurnEnd+1
-
-    .global callback_status_roundEndCallback__FP6Status
-callback_status_roundEndCallback__FP6Status:
-    .4byte 0xFFFF0000
-    .4byte status_roundEndCallback__FP6Status+1
     .incbin "baserom.gba", 0x0010C628, 0x5DC
 
     .global const_classname_Psi
