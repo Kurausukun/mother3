@@ -62,7 +62,7 @@ void Sound::play(s32 fade) {
         m4aSongNumStart(idx);
         m4aMPlayImmInit(player->info);
         m4aMPlayVolumeControl(player->info, TRACKS_ALL, 0);
-        MPlayStop(player->info);
+        m4aMPlayStop(player->info);
         m4aMPlayFadeIn(player->info, fixFade(fade));
     }
 
@@ -74,7 +74,7 @@ void Sound::stop(s32 fade) {
         return;
 
     if (fade <= 0) {
-        MPlayStop(player->info);
+        m4aMPlayStop(player->info);
         return;
     }
 
@@ -98,7 +98,7 @@ void Sound::clear(s32 fade) {
         return;
 
     if (fade <= 0) {
-        MPlayStop(player->info);
+        m4aMPlayStop(player->info);
     } else {
         m4aMPlayFadeOutTemporarily(player->info, fixFade(fade));
     }

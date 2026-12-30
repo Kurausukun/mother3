@@ -107,9 +107,6 @@ $(C_BUILDDIR)/agb_sram.o: CC1FLAGS := -O1 -mthumb-interwork
 $(C_BUILDDIR)/test.o: CC1FLAGS := -O0 -mthumb-interwork
 $(C_BUILDDIR)/sub_801E0EC.o: CC1FLAGS := -O0 -mthumb-interwork -g
 
-$(C_BUILDDIR)/m4a_2.o: CC1FLAGS := -mthumb-interwork -O1
-$(C_BUILDDIR)/m4a_4.o: CC1FLAGS := -mthumb-interwork -O1
-
 #### Main Rules ####
 
 # Available targets

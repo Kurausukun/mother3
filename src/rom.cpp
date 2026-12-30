@@ -896,8 +896,8 @@ extern "C" void startSong_battle(u16 song) {
         gMPlayTrackTable[1] = SFX_NULL;
         gMPlayVolumeTable[0] = 0x100;
         gMPlayVolumeTable[1] = 0x100;
-        MPlayStop(gMPlayTable[0].info);
-        MPlayStop(gMPlayTable[1].info);
+        m4aMPlayStop(gMPlayTable[0].info);
+        m4aMPlayStop(gMPlayTable[1].info);
         return;
     }
 
@@ -1036,7 +1036,7 @@ extern "C" void musicPlayerStop_bgm(u16 uidx) {
     if (mpIndex < 0)
         return;
 
-    MPlayStop(gMPlayTable[mpIndex].info);
+    m4aMPlayStop(gMPlayTable[mpIndex].info);
     gMPlayPrevTrackTable[mpIndex] = gMPlayTrackTable[mpIndex];
     gMPlayTrackTable[mpIndex] = 0;
     gMPlayVolumeTable[mpIndex] = 0x100;
@@ -1051,7 +1051,7 @@ extern "C" void musicPlayerStop_sfx(u16 uidx) {
     if (mpIndex < two)
         return;
 
-    MPlayStop(gMPlayTable[mpIndex].info);
+    m4aMPlayStop(gMPlayTable[mpIndex].info);
     gMPlayPrevTrackTable[mpIndex] = gMPlayTrackTable[mpIndex];
     gMPlayTrackTable[mpIndex] = 0;
     gMPlayVolumeTable[mpIndex] = 0x100;
@@ -1065,7 +1065,7 @@ extern "C" void musicPlayerPause_bgm(u16 uidx) {
     if (mpIndex < 0)
         return;
 
-    MPlayStop(gMPlayTable[mpIndex].info);
+    m4aMPlayStop(gMPlayTable[mpIndex].info);
 }
 
 extern "C" void musicPlayerContinue_bgm(u16 uidx) {

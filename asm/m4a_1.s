@@ -3,7 +3,8 @@
 	.include "asm/constants/m4a_constants.inc"
 
 	.syntax unified
-	.section .text
+
+	.text
 
 	thumb_func_start umul3232H32
 umul3232H32:
@@ -18,9 +19,9 @@ __umul3232H32:
 
 	thumb_func_start SoundMain
 SoundMain:
-	ldr r0, lt_SOUND_INFO_PTR
+	ldr r0, .i_SOUND_AREA_ADR
 	ldr r0, [r0]
-	ldr r2, lt_ID_NUMBER
+	ldr r2, .i_ID_NUMBER
 	ldr r3, [r0, o_SoundInfo_ident]
 	cmp r2, r3
 	beq SoundMain_1
@@ -38,7 +39,7 @@ SoundMain_1:
 	ldrb r1, [r0, o_SoundInfo_maxLines]
 	cmp r1, 0 @ if maxLines is 0, there is no maximum
 	beq SoundMain_3
-	ldr r2, lt_REG_VCOUNT
+	ldr r2, .is_REG_VCOUNT
 	ldrb r2, [r2]
 	cmp r2, VCOUNT_VBLANK
 	bhs SoundMain_2
@@ -47,19 +48,19 @@ SoundMain_2:
 	adds r1, r2
 SoundMain_3:
 	str r1, [sp, 0x14]
-	ldr r3, [r0, o_SoundInfo_func]
+	ldr r3, [r0, o_SoundInfo_MPlayMainHead]
 	cmp r3, 0
 	beq SoundMain_4
-	ldr r0, [r0, o_SoundInfo_intp]
-	bl call_r3
+	ldr r0, [r0, o_SoundInfo_musicPlayerHead]
+	bl .call_r3
 	ldr r0, [sp, 0x18]
 SoundMain_4:
 	ldr r3, [r0, o_SoundInfo_CgbSound]
-	bl call_r3
+	bl .call_r3
 	ldr r0, [sp, 0x18]
 	ldr r3, [r0, o_SoundInfo_pcmSamplesPerVBlank]
 	mov r8, r3
-	ldr r5, lt_o_SoundInfo_pcmBuffer
+	ldr r5, .i_o_SA_pcmbuf
 	adds r5, r0
 	ldrb r4, [r0, o_SoundInfo_pcmDmaCounter]
 	subs r7, r4, 1
@@ -71,17 +72,17 @@ SoundMain_4:
 	adds r5, r2
 SoundMain_5:
 	str r5, [sp, 0x8]
-	ldr r6, lt_PCM_DMA_BUF_SIZE
-	ldr r3, lt_SoundMainRAM_Buffer
+	ldr r6, .i_PCM_DMA_BUF
+	ldr r3, .i_SoundMainRAM
 	bx r3
 
 	.align 2, 0
-lt_SOUND_INFO_PTR:        .word SOUND_INFO_PTR
-lt_ID_NUMBER:             .word ID_NUMBER
-lt_SoundMainRAM_Buffer:   .word SoundMainRAM_Buffer + 1
-lt_REG_VCOUNT:            .word REG_VCOUNT
-lt_o_SoundInfo_pcmBuffer: .word o_SoundInfo_pcmBuffer
-lt_PCM_DMA_BUF_SIZE:      .word PCM_DMA_BUF_SIZE
+.i_SOUND_AREA_ADR: .word SOUND_INFO_PTR
+.i_ID_NUMBER:      .word ID_NUMBER
+.i_SoundMainRAM:   .word SoundMainRAM_Buffer + 1
+.is_REG_VCOUNT:    .word REG_VCOUNT
+.i_o_SA_pcmbuf:    .word o_SoundInfo_pcmBuffer
+.i_PCM_DMA_BUF:    .word PCM_DMA_BUF_SIZE
 	thumb_func_end SoundMain
 
 	thumb_func_start SoundMainRAM
@@ -89,10 +90,10 @@ SoundMainRAM:
 	ldrb r3, [r0, o_SoundInfo_reverb]
 	cmp r3, 0
 	beq SoundMainRAM_NoReverb
-	adr r1, SoundMainRAM_Reverb
+	adr r1, .toArm010
 	bx r1
 	.arm
-SoundMainRAM_Reverb:
+.toArm010:
 	cmp r4, 0x2
 	addeq r7, r0, o_SoundInfo_pcmBuffer
 	addne r7, r5, r8
@@ -113,7 +114,7 @@ _080AE314:
 	strb r0, [r5], 0x1
 	subs r4, r4, 0x1
 	bgt _080AE314
-	add r0, pc, 0x2F
+	adr r0, .toThumb010 + 1 @ plus 1 because THUMB
 	bx r0
 	.thumb
 SoundMainRAM_NoReverb:
@@ -140,14 +141,15 @@ SoundMainRAM_NoReverb_Loop:
 	stm r6!, {r0}
 	stm r5!, {r0}
 	stm r6!, {r0}
-	subs r1, 0x1
+	subs r1, 1
 	bgt SoundMainRAM_NoReverb_Loop
-_080AE386:
+.toThumb010:
 	ldr r4, [sp, 0x18]
 	ldr r0, [r4, o_SoundInfo_divFreq]
 	mov r12, r0
 	ldrb r0, [r4, o_SoundInfo_maxChans]
 	adds r4, o_SoundInfo_chans
+
 SoundMainRAM_ChanLoop:
 	str r0, [sp, 0x4]
 	ldr r3, [r4, o_SoundChannel_wav]
@@ -161,57 +163,57 @@ SoundMainRAM_ChanLoop:
 	adds r1, TOTAL_SCANLINES
 _080AE3A4:
 	cmp r1, r0
-	bcc _080AE3B0
+	blo _080AE3B0
 	b _080AE682
 
 	.pool
 
 _080AE3B0:
 	ldrb r6, [r4, o_SoundChannel_statusFlags]
-	movs r0, 0xC7
+	movs r0, SOUND_CHANNEL_SF_ON
 	tst r0, r6
 	bne _080AE3BA
-	b _080AE678
+	b .toThumb020
 _080AE3BA:
-	movs r0, 0x80
+	movs r0, SOUND_CHANNEL_SF_START
 	tst r0, r6
 	beq _080AE3EA
-	movs r0, 0x40
+	movs r0, SOUND_CHANNEL_SF_STOP
 	tst r0, r6
 	bne _080AE3FA
-	movs r6, 0x3
+	movs r6, SOUND_CHANNEL_SF_ENV_ATTACK
 	strb r6, [r4, o_SoundChannel_statusFlags]
 	adds r0, r3, 0
-	adds r0, 0x10
+	adds r0, o_WaveData_data
 	str r0, [r4, o_SoundChannel_currentPointer]
-	ldr r0, [r3, 0xC]
+	ldr r0, [r3, o_WaveData_size]
 	str r0, [r4, o_SoundChannel_count]
 	movs r5, 0
 	strb r5, [r4, o_SoundChannel_envelopeVolume]
 	str r5, [r4, o_SoundChannel_fw]
-	ldrb r2, [r3, 0x3]
-	movs r0, 0xC0
+	ldrb r2, [r3, o_WaveData_flags]
+	movs r0, WAVE_DATA_FLAG_LOOP
 	tst r0, r2
 	beq _080AE442
-	movs r0, 0x10
+	movs r0, SOUND_CHANNEL_SF_LOOP
 	orrs r6, r0
 	strb r6, [r4, o_SoundChannel_statusFlags]
 	b _080AE442
 _080AE3EA:
 	ldrb r5, [r4, o_SoundChannel_envelopeVolume]
-	movs r0, 0x4
+	movs r0, SOUND_CHANNEL_SF_IEC
 	tst r0, r6
 	beq _080AE400
 	ldrb r0, [r4, o_SoundChannel_pseudoEchoLength]
-	subs r0, 0x1
+	subs r0, 1
 	strb r0, [r4, o_SoundChannel_pseudoEchoLength]
 	bhi _080AE450
 _080AE3FA:
 	movs r0, 0
 	strb r0, [r4, o_SoundChannel_statusFlags]
-	b _080AE678
+	b .toThumb020
 _080AE400:
-	movs r0, 0x40
+	movs r0, SOUND_CHANNEL_SF_STOP
 	tst r0, r6
 	beq _080AE420
 	ldrb r0, [r4, o_SoundChannel_release]
@@ -224,14 +226,14 @@ _080AE412:
 	ldrb r5, [r4, o_SoundChannel_pseudoEchoVolume]
 	cmp r5, 0
 	beq _080AE3FA
-	movs r0, 0x4
+	movs r0, SOUND_CHANNEL_SF_IEC
 	orrs r6, r0
 	strb r6, [r4, o_SoundChannel_statusFlags]
 	b _080AE450
 _080AE420:
-	movs r2, 0x3
+	movs r2, SOUND_CHANNEL_SF_ENV
 	ands r2, r6
-	cmp r2, 0x2
+	cmp r2, SOUND_CHANNEL_SF_ENV_DECAY
 	bne _080AE43E
 	ldrb r0, [r4, o_SoundChannel_decay]
 	muls r5, r0
@@ -245,7 +247,7 @@ _080AE420:
 	strb r6, [r4, o_SoundChannel_statusFlags]
 	b _080AE450
 _080AE43E:
-	cmp r2, 0x3
+	cmp r2, SOUND_CHANNEL_SF_ENV_ATTACK
 	bne _080AE450
 _080AE442:
 	ldrb r0, [r4, o_SoundChannel_attack]
@@ -270,33 +272,33 @@ _080AE450:
 	muls r0, r5
 	lsrs r0, 8
 	strb r0, [r4, o_SoundChannel_envelopeVolumeLeft]
-	movs r0, 0x10
+	movs r0, SOUND_CHANNEL_SF_LOOP
 	ands r0, r6
 	str r0, [sp, 0x10]
 	beq _080AE484
 	adds r0, r3, 0
-	adds r0, 0x10
-	ldr r1, [r3, 0x8]
+	adds r0, o_WaveData_data
+	ldr r1, [r3, o_WaveData_loopStart]
 	adds r0, r1
 	str r0, [sp, 0xC]
-	ldr r0, [r3, 0xC]
+	ldr r0, [r3, o_WaveData_size]
 	subs r0, r1
 	str r0, [sp, 0x10]
 _080AE484:
 	ldr r5, [sp, 0x8]
 	ldr r2, [r4, o_SoundChannel_count]
 	ldr r3, [r4, o_SoundChannel_currentPointer]
-	adr r0, _080AE490
+	adr r0, .toArm020
 	bx r0
 	.arm
-_080AE490:
+.toArm020:
 	str r8, [sp]
 	ldrb r10, [r4, o_SoundChannel_envelopeVolumeRight]
 	ldrb r11, [r4, o_SoundChannel_envelopeVolumeLeft]
 	mov r10, r10, lsl 16
 	mov r11, r11, lsl 16
 	ldrb r0, [r4, o_SoundChannel_type]
-	tst r0, 0x8
+	tst r0, TONEDATA_TYPE_FIX
 	beq _080AE5D0
 _080AE4B0:
 	cmp r2, 0x4
@@ -312,7 +314,7 @@ _080AE4B0:
 	moveq r2, 0x4
 _080AE4DC:
 	ldr r6, [r5]
-	ldr r7, [r5, 0x630]
+	ldr r7, [r5, PCM_DMA_BUF_SIZE]
 _080AE4E4:
 	ldrsb r0, [r3], 0x1
 	mul r1, r10, r0
@@ -323,7 +325,7 @@ _080AE4E4:
 	add r7, r1, r7, ror 8
 	adds r5, r5, 0x40000000
 	bcc _080AE4E4
-	str r7, [r5, 0x630]
+	str r7, [r5, PCM_DMA_BUF_SIZE]
 	str r6, [r5], 0x4
 	subs r8, r8, 0x4
 	bgt _080AE4DC
@@ -331,7 +333,7 @@ _080AE4E4:
 	beq _080AE664
 _080AE520:
 	ldr r6, [r5]
-	ldr r7, [r5, 0x630]
+	ldr r7, [r5, PCM_DMA_BUF_SIZE]
 _080AE528:
 	ldrsb r0, [r3], 0x1
 	mul r1, r10, r0
@@ -345,7 +347,7 @@ _080AE528:
 _080AE54C:
 	adds r5, r5, 0x40000000
 	bcc _080AE528
-	str r7, [r5, 0x630]
+	str r7, [r5, PCM_DMA_BUF_SIZE]
 	str r6, [r5], 0x4
 	subs r8, r8, 0x4
 	bgt _080AE4B0
@@ -362,7 +364,7 @@ _080AE57C:
 	sub r9, r9, r0
 	b _080AE57C
 _080AE58C:
-	ldmia sp!, {r4,r12}
+	pop {r4,r12}
 	mov r2, 0
 	b _080AE5A8
 _080AE598:
@@ -378,11 +380,11 @@ _080AE5A8:
 	mov r0, r0, lsl 3
 	mov r6, r6, ror r0
 	mov r7, r7, ror r0
-	str r7, [r5, 0x630]
+	str r7, [r5, PCM_DMA_BUF_SIZE]
 	str r6, [r5], 0x4
 	b _080AE66C
 _080AE5D0:
-	stmdb sp!, {r4,r12}
+	push {r4,r12}
 	ldr lr, [r4, o_SoundChannel_fw]
 	ldr r1, [r4, o_SoundChannel_frequency]
 	mul r4, r12, r1
@@ -391,7 +393,7 @@ _080AE5D0:
 	sub r1, r1, r0
 _080AE5EC:
 	ldr r6, [r5]
-	ldr r7, [r5, 0x630]
+	ldr r7, [r5, PCM_DMA_BUF_SIZE]
 _080AE5F4:
 	mul r9, lr, r1
 	add r9, r0, r9, asr 23
@@ -416,24 +418,24 @@ _080AE634:
 _080AE640:
 	adds r5, r5, 0x40000000
 	bcc _080AE5F4
-	str r7, [r5, 0x630]
+	str r7, [r5, PCM_DMA_BUF_SIZE]
 	str r6, [r5], 0x4
 	subs r8, r8, 0x4
 	bgt _080AE5EC
 	sub r3, r3, 0x1
-	ldmia sp!, {r4,r12}
+	pop {r4,r12}
 	str lr, [r4, o_SoundChannel_fw]
 _080AE664:
 	str r2, [r4, o_SoundChannel_count]
 	str r3, [r4, o_SoundChannel_currentPointer]
 _080AE66C:
 	ldr r8, [sp]
-	add r0, pc, 0x1
+	adr r0, .toThumb020 + 1
 	bx r0
 	.thumb
-_080AE678:
+.toThumb020:
 	ldr r0, [sp, 0x4]
-	subs r0, 0x1
+	subs r0, 1
 	ble _080AE682
 	adds r4, SoundChannel_size
 	b SoundMainRAM_ChanLoop
@@ -448,12 +450,12 @@ _080AE682:
 	mov r10, r2
 	mov r11, r3
 	pop {r3}
-
-call_r3:
+.call_r3:
 	bx r3
 	.pool
 	thumb_func_end SoundMainRAM
 
+@ Not present in GBA SDK 3.0
 	thumb_func_start SoundMainBTM
 SoundMainBTM:
 	mov r12, r4
@@ -471,24 +473,24 @@ SoundMainBTM:
 
 	thumb_func_start RealClearChain
 RealClearChain:
-	ldr r3, [r0, 0x2C]
+	ldr r3, [r0, o_SoundChannel_track]
 	cmp r3, 0
 	beq _080AE6D2
-	ldr r1, [r0, 0x34]
-	ldr r2, [r0, 0x30]
+	ldr r1, [r0, o_SoundChannel_nextChannelPointer]
+	ldr r2, [r0, o_SoundChannel_prevChannelPointer]
 	cmp r2, 0
 	beq _080AE6C6
-	str r1, [r2, 0x34]
+	str r1, [r2, o_SoundChannel_nextChannelPointer]
 	b _080AE6C8
 _080AE6C6:
-	str r1, [r3, 0x20]
+	str r1, [r3, o_MusicPlayerTrack_chan]
 _080AE6C8:
 	cmp r1, 0
 	beq _080AE6CE
-	str r2, [r1, 0x30]
+	str r2, [r1, o_SoundChannel_prevChannelPointer]
 _080AE6CE:
 	movs r1, 0
-	str r1, [r0, 0x2C]
+	str r1, [r0, o_SoundChannel_track]
 _080AE6D2:
 	bx lr
 	thumb_func_end RealClearChain
@@ -499,30 +501,31 @@ ply_fine:
 	adds r5, r1, 0
 	ldr r4, [r5, o_MusicPlayerTrack_chan]
 	cmp r4, 0
-	beq _0808F18A
+	beq ply_fine_done
 ply_fine_loop:
-	ldrb r1, [r4]
-	movs r0, 0xC7
+	ldrb r1, [r4, o_SoundChannel_statusFlags]
+	movs r0, SOUND_CHANNEL_SF_ON
 	tst r0, r1
 	beq ply_fine_ok
-	movs r0, 0x40
+	movs r0, SOUND_CHANNEL_SF_STOP
 	orrs r1, r0
-	strb r1, [r4]
+	strb r1, [r4, o_SoundChannel_statusFlags]
 ply_fine_ok:
 	adds r0, r4, 0
 	bl RealClearChain
-	ldr r1, [r4, #0x34]
+	@ Unlink a channel that points to itself, or this loop would never end.
+	ldr r1, [r4, o_SoundChannel_nextChannelPointer]
 	cmp r1, r4
-	bne ply_fine_done
-	movs r1, #0
-	str r1, [r4, #0x34]
-ply_fine_done:
-	adds r4, r1, #0
-	cmp r4, #0
+	bne 1f
+	movs r1, 0
+	str r1, [r4, o_SoundChannel_nextChannelPointer]
+1:
+	adds r4, r1, 0
+	cmp r4, 0
 	bne ply_fine_loop
-_0808F18A:
+ply_fine_done:
 	movs r0, 0
-	strb r0, [r5]
+	strb r0, [r5, o_MusicPlayerTrack_flags]
 	pop {r4,r5}
 	pop {r0}
 	bx r0
@@ -531,8 +534,8 @@ _0808F18A:
 	thumb_func_start MPlayJumpTableCopy
 MPlayJumpTableCopy:
 	mov r12, lr
-	movs r1, 0x24
-	ldr r2, lt_MPlayJumpTableTemplate
+	movs r1, MPLYJMPTBLSIZ
+	ldr r2, .i_MPlyJmpTbl
 MPlayJumpTableCopy_Loop:
 	ldr r3, [r2]
 	bl chk_adr_r2
@@ -548,30 +551,34 @@ MPlayJumpTableCopy_Loop:
 ldrb_r3_r2:
 	ldrb r3, [r2]
 
+@ This attempts to protect against reading anything from the BIOS ROM
+@ besides the jump table template.
+@ It assumes that the jump table template is located at the end of the ROM.
 	.thumb_func
 chk_adr_r2:
 	push {r0}
 	lsrs r0, r2, 25
-	bne chk_adr_r2_done 
-	ldr r0, lt_MPlayJumpTableTemplate
+	bne chk_adr_r2_done @ if adr >= 0x2000000 (i.e. not in BIOS ROM), accept it
+	ldr r0, .i_MPlyJmpTbl
 	cmp r2, r0
-	bcc chk_adr_r2_reject
+	blo chk_adr_r2_reject @ if adr < gMPlayJumpTableTemplate, reject it
 	lsrs r0, r2, 14
-	beq chk_adr_r2_done 
+	beq chk_adr_r2_done @ if adr < 0x40000 (i.e. in BIOS ROM), accept it
 chk_adr_r2_reject:
 	movs r3, 0
 chk_adr_r2_done:
 	pop {r0}
 	bx lr
+
 	.align 2, 0
-lt_MPlayJumpTableTemplate: .word gMPlayJumpTableTemplate
+.i_MPlyJmpTbl: .word gMPlayJumpTableTemplate
 
 	thumb_func_start ld_r3_tp_adr_i
 ld_r3_tp_adr_i:
-	ldr r2, [r1, 0x40]
-_080AE73A:
+	ldr r2, [r1, o_MusicPlayerTrack_cmdPtr]
+ld_r3_r2_i_sub:
 	adds r3, r2, 0x1
-	str r3, [r1, 0x40]
+	str r3, [r1, o_MusicPlayerTrack_cmdPtr]
 	ldrb r3, [r2]
 	b chk_adr_r2
 	thumb_func_end ld_r3_tp_adr_i
@@ -579,7 +586,7 @@ _080AE73A:
 	thumb_func_start ply_goto
 ply_goto:
 	push {lr}
-ply_goto_1:
+ply_goto_01:
 	ldr r2, [r1, o_MusicPlayerTrack_cmdPtr]
 	ldrb r0, [r2, 0x3]
 	lsls r0, 8
@@ -599,18 +606,18 @@ ply_goto_1:
 	thumb_func_start ply_patt
 ply_patt:
 	ldrb r2, [r1, o_MusicPlayerTrack_patternLevel]
-	cmp r2, 0x3
-	bcs _080AE77C
+	cmp r2, MTRACK_PATSIZ
+	bhs ply_patt_done
 	lsls r2, 2
 	adds r3, r1, r2
 	ldr r2, [r1, o_MusicPlayerTrack_cmdPtr]
 	adds r2, 0x4
 	str r2, [r3, o_MusicPlayerTrack_patternStack]
 	ldrb r2, [r1, o_MusicPlayerTrack_patternLevel]
-	adds r2, 0x1
+	adds r2, 1
 	strb r2, [r1, o_MusicPlayerTrack_patternLevel]
 	b ply_goto
-_080AE77C:
+ply_patt_done:
 	b ply_fine
 	thumb_func_end ply_patt
 
@@ -638,7 +645,7 @@ ply_rept:
 	bne ply_rept_1
 	adds r2, 1
 	str r2, [r1, o_MusicPlayerTrack_cmdPtr]
-	b ply_goto_1
+	b ply_goto_01
 ply_rept_1:
 	ldrb r3, [r1, o_MusicPlayerTrack_repN]
 	adds r3, 1
@@ -647,7 +654,7 @@ ply_rept_1:
 	bl ld_r3_tp_adr_i
 	cmp r12, r3
 	bhs ply_rept_2
-	b ply_goto_1
+	b ply_goto_01
 ply_rept_2:
 	movs r3, 0
 	strb r3, [r1, o_MusicPlayerTrack_repN]
@@ -702,13 +709,13 @@ ply_voice:
 	lsls r2, 2
 	ldr r3, [r0, o_MusicPlayerInfo_tone]
 	adds r2, r3
-	ldr r3, [r2]
+	ldr r3, [r2, o_ToneData_type]
 	bl chk_adr_r2
 	str r3, [r1, o_MusicPlayerTrack_ToneData_type]
-	ldr r3, [r2, 0x4]
+	ldr r3, [r2, o_ToneData_wav]
 	bl chk_adr_r2
 	str r3, [r1, o_MusicPlayerTrack_ToneData_wav]
-	ldr r3, [r2, 0x8]
+	ldr r3, [r2, o_ToneData_attack]
 	bl chk_adr_r2
 	str r3, [r1, o_MusicPlayerTrack_ToneData_attack]
 	bx r12
@@ -720,7 +727,7 @@ ply_vol:
 	bl ld_r3_tp_adr_i
 	strb r3, [r1, o_MusicPlayerTrack_vol]
 	ldrb r3, [r1, o_MusicPlayerTrack_flags]
-	movs r2, 0x3
+	movs r2, MPT_FLG_VOLCHG
 	orrs r3, r2
 	strb r3, [r1, o_MusicPlayerTrack_flags]
 	bx r12
@@ -730,10 +737,10 @@ ply_vol:
 ply_pan:
 	mov r12, lr
 	bl ld_r3_tp_adr_i
-	subs r3, 0x40
+	subs r3, C_V
 	strb r3, [r1, o_MusicPlayerTrack_pan]
 	ldrb r3, [r1, o_MusicPlayerTrack_flags]
-	movs r2, 0x3
+	movs r2, MPT_FLG_VOLCHG
 	orrs r3, r2
 	strb r3, [r1, o_MusicPlayerTrack_flags]
 	bx r12
@@ -743,10 +750,10 @@ ply_pan:
 ply_bend:
 	mov r12, lr
 	bl ld_r3_tp_adr_i
-	subs r3, 0x40
+	subs r3, C_V
 	strb r3, [r1, o_MusicPlayerTrack_bend]
 	ldrb r3, [r1, o_MusicPlayerTrack_flags]
-	movs r2, 0xC
+	movs r2, MPT_FLG_PITCHG
 	orrs r3, r2
 	strb r3, [r1, o_MusicPlayerTrack_flags]
 	bx r12
@@ -758,7 +765,7 @@ ply_bendr:
 	bl ld_r3_tp_adr_i
 	strb r3, [r1, o_MusicPlayerTrack_bendRange]
 	ldrb r3, [r1, o_MusicPlayerTrack_flags]
-	movs r2, 0xC
+	movs r2, MPT_FLG_PITCHG
 	orrs r3, r2
 	strb r3, [r1, o_MusicPlayerTrack_flags]
 	bx r12
@@ -781,7 +788,7 @@ ply_modt:
 	beq _080AE89A
 	strb r3, [r1, o_MusicPlayerTrack_modT]
 	ldrb r3, [r1, o_MusicPlayerTrack_flags]
-	movs r2, 0xF
+	movs r2, MPT_FLG_VOLCHG | MPT_FLG_PITCHG
 	orrs r3, r2
 	strb r3, [r1, o_MusicPlayerTrack_flags]
 _080AE89A:
@@ -792,10 +799,10 @@ _080AE89A:
 ply_tune:
 	mov r12, lr
 	bl ld_r3_tp_adr_i
-	subs r3, 0x40
+	subs r3, C_V
 	strb r3, [r1, o_MusicPlayerTrack_tune]
 	ldrb r3, [r1, o_MusicPlayerTrack_flags]
-	movs r2, 0xC
+	movs r2, MPT_FLG_PITCHG
 	orrs r3, r2
 	strb r3, [r1, o_MusicPlayerTrack_flags]
 	bx r12
@@ -806,10 +813,10 @@ ply_port:
 	mov r12, lr
 	ldr r2, [r1, o_MusicPlayerTrack_cmdPtr]
 	ldrb r3, [r2]
-	adds r2, 0x1
+	adds r2, 1
 	ldr r0, =REG_SOUND1CNT_L @ sound register base address
 	adds r0, r3
-	bl _080AE73A
+	bl ld_r3_r2_i_sub
 	strb r3, [r0]
 	bx r12
 	.pool
@@ -817,7 +824,7 @@ ply_port:
 
 	thumb_func_start MPlayMain
 MPlayMain:
-	ldr r2, lt2_ID_NUMBER
+	ldr r2, .i2_ID_NUMBER
 	ldr r3, [r0, o_MusicPlayerInfo_ident]
 	cmp r2, r3
 	beq _080AE91E
@@ -830,7 +837,7 @@ _080AE91E:
 	cmp r3, 0
 	beq _080AE930
 	ldr r0, [r0, o_MusicPlayerInfo_intp]
-	bl call_r3_2
+	bl .call_r3_rev
 _080AE930:
 	pop {r0}
 	push {r4-r7}
@@ -843,9 +850,9 @@ _080AE930:
 	ldr r0, [r7, o_MusicPlayerInfo_status]
 	cmp r0, 0
 	bge _080AE948
-	b _080AEB5C
+	b .pause
 _080AE948:
-	ldr r0, lt2_SOUND_INFO_PTR
+	ldr r0, .i2_SOUND_AREA_ADR
 	ldr r0, [r0]
 	mov r8, r0
 	adds r0, r7, 0
@@ -853,7 +860,7 @@ _080AE948:
 	ldr r0, [r7, o_MusicPlayerInfo_status]
 	cmp r0, 0
 	bge _080AE95C
-	b _080AEB5C
+	b .pause
 _080AE95C:
 	ldrh r0, [r7, o_MusicPlayerInfo_tempoC]
 	ldrh r1, [r7, o_MusicPlayerInfo_tempoI]
@@ -865,8 +872,8 @@ _080AE964:
 	movs r3, 0x1
 	movs r4, 0
 _080AE96C:
-	ldrb r0, [r5]
-	movs r1, 0x80
+	ldrb r0, [r5, o_MusicPlayerTrack_flags]
+	movs r1, MPT_FLG_EXIST
 	tst r1, r0
 	bne _080AE976
 	b _080AEA88
@@ -878,42 +885,43 @@ _080AE976:
 	cmp r4, 0
 	beq _0808F3F8
 _080AE982:
-	ldrb r1, [r4]
-	movs r0, 0xC7
+	ldrb r1, [r4, o_SoundChannel_statusFlags]
+	movs r0, SOUND_CHANNEL_SF_ON
 	tst r0, r1
 	beq _0808F3E2
-	ldrb r0, [r4, 0x10]
+	ldrb r0, [r4, o_SoundChannel_gateTime]
 	cmp r0, 0
 	beq _0808F3E8
 	subs r0, 0x1
-	strb r0, [r4, 0x10]
+	strb r0, [r4, o_SoundChannel_gateTime]
 	bne _0808F3E8
-	movs r0, 0x40
+	movs r0, SOUND_CHANNEL_SF_STOP
 	orrs r1, r0
-	strb r1, [r4]
+	strb r1, [r4, o_SoundChannel_statusFlags]
 	b _0808F3E8
 _0808F3E2:
-	adds r0, r4, #0
+	adds r0, r4, 0
 	bl ClearChain
 _0808F3E8:
-	ldr r1, [r4, #0x34]
+	@ Unlink a channel that points to itself, or this loop would never end.
+	ldr r1, [r4, o_SoundChannel_nextChannelPointer]
 	cmp r1, r4
-	bne _0808F3F2
-	movs r1, #0
-	str r1, [r4, #0x34]
-_0808F3F2:
-	adds r4, r1, #0
-	cmp r4, #0
+	bne 1f
+	movs r1, 0
+	str r1, [r4, o_SoundChannel_nextChannelPointer]
+1:
+	adds r4, r1, 0
+	cmp r4, 0
 	bne _080AE982
 _0808F3F8:
-	ldrb r3, [r5]
-	movs r0, #0x40
+	ldrb r3, [r5, o_MusicPlayerTrack_flags]
+	movs r0, MPT_FLG_START
 	tst r0, r3
 	beq _080AEA28
 	adds r0, r5, 0
 	bl Clear64byte
-	movs r0, 0x80
-	strb r0, [r5]
+	movs r0, MPT_FLG_EXIST
+	strb r0, [r5, o_MusicPlayerTrack_flags]
 	movs r0, 0x2
 	strb r0, [r5, o_MusicPlayerTrack_bendRange]
 	movs r0, 0x40
@@ -927,32 +935,32 @@ _0808F3F8:
 _080AE9D0:
 	ldr r2, [r5, o_MusicPlayerTrack_cmdPtr]
 	ldrb r1, [r2]
-	cmp r1, #0x80
+	cmp r1, W00
 	bhs _0808F42A
-	ldrb r1, [r5, #7]
+	ldrb r1, [r5, o_MusicPlayerTrack_runningStatus]
 	b _0808F434
 _0808F42A:
-	adds r2, #1
-	str r2, [r5, #0x40]
-	cmp r1, #0xbd
-	blo _0808F434
-	strb r1, [r5, #7]
+	adds r2, 0x1
+	str r2, [r5, o_MusicPlayerTrack_cmdPtr]
+	cmp r1, RUNSTT
+	bcc _0808F434
+	strb r1, [r5, o_MusicPlayerTrack_runningStatus]
 _0808F434:
-	cmp r1, #0xcf
-	blo _0808F44A
+	cmp r1, TIE
+	bcc _0808F44A
 	mov r0, r8
 	ldr r3, [r0, o_SoundInfo_plynote]
 	adds r0, r1, 0
-	subs r0, 0xCF
+	subs r0, TIE
 	adds r1, r7, 0
 	adds r2, r5, 0
-	bl call_r3_2
+	bl .call_r3_rev
 	b _080AEA28
 _0808F44A:
-	cmp r1, 0xB0
+	cmp r1, W96
 	bls _080AEA1E
 	adds r0, r1, 0
-	subs r0, 0xB1
+	subs r0, W96 + 1
 	strb r0, [r7, o_MusicPlayerInfo_cmd]
 	mov r3, r8
 	ldr r3, [r3, o_SoundInfo_MPlayJumpTable]
@@ -960,14 +968,14 @@ _0808F44A:
 	ldr r3, [r3, r0]
 	adds r0, r7, 0
 	adds r1, r5, 0
-	bl call_r3_2
+	bl .call_r3_rev
 	ldrb r0, [r5, o_MusicPlayerTrack_flags]
 	cmp r0, 0
-	beq _080AEA84
+	beq .next_trk
 	b _080AEA28
 _080AEA1E:
-	ldr r0, lt_gClockTable
-	subs r1, 0x80
+	ldr r0, .i_clock_tbl
+	subs r1, W00
 	adds r1, r0
 	ldrb r0, [r1]
 	strb r0, [r5, o_MusicPlayerTrack_wait]
@@ -979,16 +987,16 @@ _080AEA28:
 	strb r0, [r5, o_MusicPlayerTrack_wait]
 	ldrb r1, [r5, o_MusicPlayerTrack_lfoSpeed]
 	cmp r1, 0
-	beq _080AEA84
+	beq .next_trk
 	ldrb r0, [r5, o_MusicPlayerTrack_mod]
 	cmp r0, 0
-	beq _080AEA84
+	beq .next_trk
 	ldrb r0, [r5, o_MusicPlayerTrack_lfoDelayC]
 	cmp r0, 0
 	beq _080AEA4A
 	subs r0, 0x1
 	strb r0, [r5, o_MusicPlayerTrack_lfoDelayC]
-	b _080AEA84
+	b .next_trk
 _080AEA4A:
 	ldrb r0, [r5, o_MusicPlayerTrack_lfoSpeedC]
 	adds r0, r1
@@ -1010,26 +1018,26 @@ _080AEA62:
 	ldrb r0, [r5, o_MusicPlayerTrack_modM]
 	eors r0, r2
 	lsls r0, 24
-	beq _080AEA84
+	beq .next_trk
 	strb r2, [r5, o_MusicPlayerTrack_modM]
 	ldrb r0, [r5]
 	ldrb r1, [r5, o_MusicPlayerTrack_modT]
-	cmp r1, 0
+	cmp r1, MOD_VIB
 	bne _080AEA7E
-	movs r1, 0xC
+	movs r1, MPT_FLG_PITCHG
 	b _080AEA80
 _080AEA7E:
-	movs r1, 0x3
+	movs r1, MPT_FLG_VOLCHG
 _080AEA80:
 	orrs r0, r1
 	strb r0, [r5, o_MusicPlayerTrack_flags]
-_080AEA84:
+.next_trk:
 	mov r3, r10
 	mov r4, r11
 _080AEA88:
 	subs r6, 0x1
 	ble _080AEA94
-	movs r0, 0x50
+	movs r0, MusicPlayerTrack_size
 	adds r5, r0
 	lsls r3, 1
 	b _080AE96C
@@ -1039,17 +1047,17 @@ _080AEA94:
 	str r0, [r7, o_MusicPlayerInfo_clock]
 	cmp r4, 0
 	bne _080AEAA6
-	movs r0, 0x80
+	movs r0, MUSICPLAYER_STATUS_PAUSE >> 24
 	lsls r0, 24
 	str r0, [r7, o_MusicPlayerInfo_status]
-	b _080AEB5C
+	b .pause
 _080AEAA6:
 	str r4, [r7, o_MusicPlayerInfo_status]
 	ldrh r0, [r7, o_MusicPlayerInfo_tempoC]
-	subs r0, 0x96
+	subs r0, TEMPOBASE
 _080AEAAC:
 	strh r0, [r7, o_MusicPlayerInfo_tempoC]
-	cmp r0, 0x96
+	cmp r0, TEMPOBASE
 	bcc _080AEAB4
 	b _080AE964
 _080AEAB4:
@@ -1057,10 +1065,10 @@ _080AEAB4:
 	ldr r5, [r7, o_MusicPlayerInfo_tracks]
 _080AEAB8:
 	ldrb r0, [r5, o_MusicPlayerTrack_flags]
-	movs r1, 0x80
+	movs r1, MPT_FLG_EXIST
 	tst r1, r0
 	beq _080AEB52
-	movs r1, 0xF
+	movs r1, MPT_FLG_VOLCHG | MPT_FLG_PITCHG
 	tst r1, r0
 	beq _080AEB52
 	mov r9, r2
@@ -1072,7 +1080,7 @@ _080AEAB8:
 	beq _0808F5A0
 _080AEAD6:
 	ldrb r1, [r4, o_SoundChannel_statusFlags]
-	movs r0, 0xC7
+	movs r0, SOUND_CHANNEL_SF_ON
 	tst r0, r1
 	bne _080AEAE6
 	adds r0, r4, 0
@@ -1080,26 +1088,26 @@ _080AEAD6:
 	b _080AEB42
 _080AEAE6:
 	ldrb r0, [r4, o_SoundChannel_type]
-	movs r6, 0x7
+	movs r6, TONEDATA_TYPE_CGB
 	ands r6, r0
 	ldrb r3, [r5, o_MusicPlayerTrack_flags]
-	movs r0, 0x3
+	movs r0, MPT_FLG_VOLCHG
 	tst r0, r3
 	beq _080AEB04
 	bl ChnVolSetAsm
 	cmp r6, 0
 	beq _080AEB04
 	ldrb r0, [r4, o_CgbChannel_modify]
-	movs r1, 0x1
+	movs r1, CGB_CHANNEL_MO_VOL
 	orrs r0, r1
 	strb r0, [r4, o_CgbChannel_modify]
 _080AEB04:
 	ldrb r3, [r5, o_MusicPlayerTrack_flags]
-	movs r0, 0xC
+	movs r0, MPT_FLG_PITCHG
 	tst r0, r3
 	beq _080AEB42
 	ldrb r1, [r4, o_SoundChannel_key]
-	movs r0, 0x8
+	movs r0, o_MusicPlayerTrack_keyM
 	ldrsb r0, [r5, r0]
 	adds r2, r1, r0
 	bpl _080AEB18
@@ -1112,10 +1120,10 @@ _080AEB18:
 	adds r1, r2, 0
 	ldrb r2, [r5, o_MusicPlayerTrack_pitM]
 	adds r0, r6, 0
-	bl call_r3_2
+	bl .call_r3_rev
 	str r0, [r4, o_CgbChannel_frequency]
 	ldrb r0, [r4, o_CgbChannel_modify]
-	movs r1, 0x2
+	movs r1, CGB_CHANNEL_MO_PIT
 	orrs r0, r1
 	strb r0, [r4, o_CgbChannel_modify]
 	b _080AEB42
@@ -1126,29 +1134,30 @@ _080AEB36:
 	bl MidiKeyToFreq
 	str r0, [r4, o_SoundChannel_frequency]
 _080AEB42:
-	ldr r1, [r4, #0x34]
+	@ Unlink a channel that points to itself, or this loop would never end.
+	ldr r1, [r4, o_SoundChannel_nextChannelPointer]
 	cmp r1, r4
-	bne _0808F59A
-	movs r1, #0
-	str r1, [r4, #0x34]
-_0808F59A:
-	adds r4, r1, #0
-	cmp r4, #0
+	bne 1f
+	movs r1, 0
+	str r1, [r4, o_SoundChannel_nextChannelPointer]
+1:
+	adds r4, r1, 0
+	cmp r4, 0
 	bne _080AEAD6
 _0808F5A0:
-	ldrb r0, [r5]
-	movs r1, #0xf0
+	ldrb r0, [r5, o_MusicPlayerTrack_flags]
+	movs r1, 0xF0
 	ands r0, r1
 	strb r0, [r5, o_MusicPlayerTrack_flags]
 	mov r2, r9
 _080AEB52:
 	subs r2, 0x1
-	ble _080AEB5C
-	movs r0, 0x50
+	ble .pause
+	movs r0, MusicPlayerTrack_size
 	adds r5, r0
 	bgt _080AEAB8
-_080AEB5C:
-	ldr r0, lt2_ID_NUMBER
+.pause:
+	ldr r0, .i2_ID_NUMBER
 	str r0, [r7, o_MusicPlayerInfo_ident]
 	pop {r0-r7}
 	mov r8, r0
@@ -1156,13 +1165,14 @@ _080AEB5C:
 	mov r10, r2
 	mov r11, r3
 	pop {r3}
-call_r3_2:
-	bx r3
-	.align 2, 0
 
-lt_gClockTable:     .word gClockTable
-lt2_SOUND_INFO_PTR: .word SOUND_INFO_PTR
-lt2_ID_NUMBER:      .word ID_NUMBER
+.call_r3_rev:
+	bx r3
+
+	.align 2, 0
+.i_clock_tbl:       .word gClockTable
+.i2_SOUND_AREA_ADR: .word SOUND_INFO_PTR
+.i2_ID_NUMBER:      .word ID_NUMBER
 	thumb_func_end MPlayMain
 
 	thumb_func_start TrackStop
@@ -1170,7 +1180,7 @@ TrackStop:
 	push {r4-r6,lr}
 	adds r5, r1, 0
 	ldrb r1, [r5, o_MusicPlayerTrack_flags]
-	movs r0, 0x80
+	movs r0, MPT_FLG_EXIST
 	tst r0, r1
 	beq TrackStop_Done
 	ldr r4, [r5, o_MusicPlayerTrack_chan]
@@ -1182,24 +1192,25 @@ TrackStop_Loop:
 	cmp r0, 0
 	beq TrackStop_2
 	ldrb r0, [r4, o_SoundChannel_type]
-	movs r3, 0x7
+	movs r3, TONEDATA_TYPE_CGB
 	ands r0, r3
 	beq TrackStop_1
 	ldr r3, =SOUND_INFO_PTR
 	ldr r3, [r3]
 	ldr r3, [r3, o_SoundInfo_CgbOscOff]
-	bl call_r3_2
+	bl .call_r3_rev
 TrackStop_1:
 	strb r6, [r4, o_SoundChannel_statusFlags]
 TrackStop_2:
 	str r6, [r4, o_SoundChannel_track]
+	@ Unlink a channel that points to itself, or this loop would never end.
 	ldr r0, [r4, o_SoundChannel_nextChannelPointer]
 	cmp r0, r4
-	bne _0808F60E
-	movs r0, #0
-	str r0, [r4, #0x34]
-_0808F60E:
-	adds r4, r0, #0
+	bne 1f
+	movs r0, 0
+	str r0, [r4, o_SoundChannel_nextChannelPointer]
+1:
+	adds r4, r0, 0
 	cmp r4, 0
 	bne TrackStop_Loop
 TrackStop_3:
@@ -1213,31 +1224,31 @@ TrackStop_Done:
 
 	thumb_func_start ChnVolSetAsm
 ChnVolSetAsm:
-	ldrb r1, [r4, 0x12]
-	movs r0, 0x14
+	ldrb r1, [r4, o_SoundChannel_velocity]
+	movs r0, o_SoundChannel_rhythmPan
 	ldrsb r2, [r4, r0]
 	movs r3, 0x80
 	adds r3, r2
 	muls r3, r1
-	ldrb r0, [r5, 0x10]
+	ldrb r0, [r5, o_MusicPlayerTrack_volMR]
 	muls r0, r3
 	asrs r0, 14
 	cmp r0, 0xFF
 	bls _080AEBD8
 	movs r0, 0xFF
 _080AEBD8:
-	strb r0, [r4, 0x2]
+	strb r0, [r4, o_SoundChannel_rightVolume]
 	movs r3, 0x7F
 	subs r3, r2
 	muls r3, r1
-	ldrb r0, [r5, 0x11]
+	ldrb r0, [r5, o_MusicPlayerTrack_volML]
 	muls r0, r3
 	asrs r0, 14
 	cmp r0, 0xFF
 	bls _080AEBEC
 	movs r0, 0xFF
 _080AEBEC:
-	strb r0, [r4, 0x3]
+	strb r0, [r4, o_SoundChannel_leftVolume]
 	bx lr
 	thumb_func_end ChnVolSetAsm
 
@@ -1261,18 +1272,18 @@ ply_note:
 	strb r0, [r5, o_MusicPlayerTrack_gateTime]
 	ldr r3, [r5, o_MusicPlayerTrack_cmdPtr]
 	ldrb r0, [r3]
-	cmp r0, 0x80
-	bcs _080AEC36
+	cmp r0, W00
+	bhs _080AEC36
 	strb r0, [r5, o_MusicPlayerTrack_key]
 	adds r3, 0x1
 	ldrb r0, [r3]
-	cmp r0, 0x80
-	bcs _080AEC34
+	cmp r0, W00
+	bhs _080AEC34
 	strb r0, [r5, o_MusicPlayerTrack_velocity]
 	adds r3, 0x1
 	ldrb r0, [r3]
-	cmp r0, 0x80
-	bcs _080AEC34
+	cmp r0, W00
+	bhs _080AEC34
 	ldrb r1, [r5, o_MusicPlayerTrack_gateTime]
 	adds r1, r0
 	strb r1, [r5, o_MusicPlayerTrack_gateTime]
@@ -1307,32 +1318,32 @@ _080AEC58:
 	mov r9, r1
 	mov r6, r9
 	ldrb r1, [r6]
-	movs r0, 0xC0
+	movs r0, TONEDATA_TYPE_SPL | TONEDATA_TYPE_RHY
 	tst r0, r1
 	beq _080AEC70
-	b _080AEDD6
+	b .NoTone
 _080AEC70:
-	movs r0, 0x80
+	movs r0, TONEDATA_TYPE_RHY
 	tst r0, r2
 	beq _080AEC8C
-	ldrb r1, [r6, 0x3]
+	ldrb r1, [r6, o_ToneData_pan_sweep]
 	movs r0, 0x80
 	tst r0, r1
 	beq _080AEC84
-	subs r1, 0xC0
+	subs r1, TONEDATA_P_S_PAN
 	lsls r1, 1
 	str r1, [sp, 0x14]
 _080AEC84:
-	ldrb r3, [r6, 0x1]
+	ldrb r3, [r6, o_SoundChannel_type]
 	b _080AEC8C
 _080AEC88:
 	mov r9, r4
-	ldrb r3, [r5, 0x5]
+	ldrb r3, [r5, o_MusicPlayerTrack_key]
 _080AEC8C:
 	str r3, [sp, 0x8]
 	ldr r6, [sp]
-	ldrb r1, [r6, 0x9]
-	ldrb r0, [r5, 0x1D]
+	ldrb r1, [r6, o_MusicPlayerInfo_priority]
+	ldrb r0, [r5, o_MusicPlayerTrack_priority]
 	adds r0, r1
 	cmp r0, 0xFF
 	bls _080AEC9C
@@ -1340,103 +1351,103 @@ _080AEC8C:
 _080AEC9C:
 	str r0, [sp, 0x10]
 	mov r6, r9
-	ldrb r0, [r6]
-	movs r6, 0x7
+	ldrb r0, [r6, o_ToneData_type]
+	movs r6, TONEDATA_TYPE_CGB
 	ands r6, r0
 	str r6, [sp, 0xC]
 	beq _080AECDC
 	ldr r0, [sp, 0x4]
-	ldr r4, [r0, 0x1C]
+	ldr r4, [r0, o_SoundInfo_cgbChans]
 	cmp r4, 0
 	bne _080AECB4
-	b _080AEDD6
+	b .NoTone
 _080AECB4:
 	subs r6, 0x1
 	lsls r0, r6, 6
 	adds r4, r0
-	ldrb r1, [r4]
-	movs r0, 0xC7
+	ldrb r1, [r4, o_CgbChannel_statusFlags]
+	movs r0, SOUND_CHANNEL_SF_ON
 	tst r0, r1
-	beq _080AED30
-	movs r0, 0x40
+	beq .SetChn
+	movs r0, SOUND_CHANNEL_SF_STOP
 	tst r0, r1
-	bne _080AED30
-	ldrb r1, [r4, 0x13]
+	bne .SetChn
+	ldrb r1, [r4, o_CgbChannel_priority]
 	ldr r0, [sp, 0x10]
 	cmp r1, r0
-	bcc _080AED30
+	bcc .SetChn
 	beq _080AECD4
-	b _080AEDD6
+	b .NoTone
 _080AECD4:
-	ldr r0, [r4, 0x2C]
+	ldr r0, [r4, o_CgbChannel_track]
 	cmp r0, r5
-	bcs _080AED30
-	b _080AEDD6
+	bcs .SetChn
+	b .NoTone
 _080AECDC:
 	ldr r6, [sp, 0x10]
 	adds r7, r5, 0
 	movs r2, 0
 	mov r8, r2
 	ldr r4, [sp, 0x4]
-	ldrb r3, [r4, 0x6]
-	adds r4, 0x50
+	ldrb r3, [r4, o_SoundInfo_maxChans]
+	adds r4, o_SoundInfo_chans
 _080AECEA:
-	ldrb r1, [r4]
-	movs r0, 0xC7
+	ldrb r1, [r4, o_SoundChannel_statusFlags]
+	movs r0, SOUND_CHANNEL_SF_ON
 	tst r0, r1
-	beq _080AED30
-	movs r0, 0x40
+	beq .SetChn
+	movs r0, SOUND_CHANNEL_SF_STOP
 	tst r0, r1
 	beq _080AED04
 	cmp r2, 0
-	bne _080AED08
+	bne .ChkPrTp
 	adds r2, 0x1
-	ldrb r6, [r4, 0x13]
-	ldr r7, [r4, 0x2C]
-	b _080AED22
+	ldrb r6, [r4, o_SoundChannel_priority]
+	ldr r7, [r4, o_SoundChannel_track]
+	b .SetMinCp
 _080AED04:
 	cmp r2, 0
 	bne _080AED24
-_080AED08:
-	ldrb r0, [r4, 0x13]
+.ChkPrTp:
+	ldrb r0, [r4, o_SoundChannel_priority]
 	cmp r0, r6
 	bcs _080AED14
 	adds r6, r0, 0
-	ldr r7, [r4, 0x2C]
-	b _080AED22
+	ldr r7, [r4, o_SoundChannel_track]
+	b .SetMinCp
 _080AED14:
 	bhi _080AED24
-	ldr r0, [r4, 0x2C]
+	ldr r0, [r4, o_SoundChannel_track]
 	cmp r0, r7
 	bls _080AED20
 	adds r7, r0, 0
-	b _080AED22
+	b .SetMinCp
 _080AED20:
 	bcc _080AED24
-_080AED22:
+.SetMinCp:
 	mov r8, r4
 _080AED24:
-	adds r4, 0x40
+	adds r4, SoundChannel_size
 	subs r3, 0x1
 	bgt _080AECEA
 	mov r4, r8
 	cmp r4, 0
-	beq _080AEDD6
-_080AED30:
+	beq .NoTone
+.SetChn:
 	adds r0, r4, 0
 	bl ClearChain
 	movs r1, 0
-	str r1, [r4, 0x30]
-	ldr r3, [r5, 0x20]
-	str r3, [r4, 0x34]
+	str r1, [r4, o_SoundChannel_prevChannelPointer]
+	ldr r3, [r5, o_MusicPlayerTrack_chan]
+	str r3, [r4, o_SoundChannel_nextChannelPointer]
 	cmp r3, 0
 	beq _080AED44
-	str r4, [r3, 0x30]
+	str r4, [r3, o_SoundChannel_prevChannelPointer]
 _080AED44:
-	str r4, [r5, 0x20]
-	str r5, [r4, 0x2C]
-	ldrb r0, [r5, 0x1B]
-	strb r0, [r5, 0x1C]
+	str r4, [r5, o_MusicPlayerTrack_chan]
+	str r5, [r4, o_SoundChannel_track]
+	ldrb r0, [r5, o_MusicPlayerTrack_lfoDelay]
+	strb r0, [r5, o_MusicPlayerTrack_lfoDelayC]
 	cmp r0, r1
 	beq _080AED56
 	adds r1, r5, 0
@@ -1445,26 +1456,26 @@ _080AED56:
 	ldr r0, [sp]
 	adds r1, r5, 0
 	bl TrkVolPitSet
-	ldr r0, [r5, 0x4]
-	str r0, [r4, 0x10]
+	ldr r0, [r5, o_MusicPlayerTrack_gateTime]
+	str r0, [r4, o_SoundChannel_gateTime]
 	ldr r0, [sp, 0x10]
-	strb r0, [r4, 0x13]
+	strb r0, [r4, o_SoundChannel_priority]
 	ldr r0, [sp, 0x8]
-	strb r0, [r4, 0x8]
+	strb r0, [r4, o_SoundChannel_key]
 	ldr r0, [sp, 0x14]
-	strb r0, [r4, 0x14]
+	strb r0, [r4, o_SoundChannel_rhythmPan]
 	mov r6, r9
-	ldrb r0, [r6]
-	strb r0, [r4, 0x1]
-	ldr r7, [r6, 0x4]
-	str r7, [r4, 0x24]
-	ldr r0, [r6, 0x8]
-	str r0, [r4, 0x4]
-	ldrh r0, [r5, 0x1E]
-	strh r0, [r4, 0xC]
+	ldrb r0, [r6, o_ToneData_type]
+	strb r0, [r4, o_SoundChannel_type]
+	ldr r7, [r6, o_ToneData_wav]
+	str r7, [r4, o_SoundChannel_wav]
+	ldr r0, [r6, o_ToneData_attack]
+	str r0, [r4, o_SoundChannel_attack]
+	ldrh r0, [r5, o_MusicPlayerTrack_pseudoEchoVolume]
+	strh r0, [r4, o_SoundChannel_pseudoEchoVolume]
 	bl ChnVolSetAsm
-	ldrb r1, [r4, 0x8]
-	movs r0, 0x8
+	ldrb r1, [r4, o_SoundChannel_key]
+	movs r0, o_MusicPlayerTrack_keyM
 	ldrsb r0, [r5, r0]
 	adds r3, r1, r0
 	bpl _080AED90
@@ -1474,9 +1485,9 @@ _080AED90:
 	cmp r6, 0
 	beq _080AEDBE
 	mov r6, r9
-	ldrb r0, [r6, 0x2]
-	strb r0, [r4, 0x1E]
-	ldrb r1, [r6, 0x3]
+	ldrb r0, [r6, o_ToneData_length]
+	strb r0, [r4, o_CgbChannel_length]
+	ldrb r1, [r6, o_ToneData_pan_sweep]
 	movs r0, 0x80
 	tst r0, r1
 	bne _080AEDAA
@@ -1486,28 +1497,28 @@ _080AED90:
 _080AEDAA:
 	movs r1, 0x8
 _080AEDAC:
-	strb r1, [r4, 0x1F]
-	ldrb r2, [r5, 0x9]
+	strb r1, [r4, o_CgbChannel_sweep]
+	ldrb r2, [r5, o_MusicPlayerTrack_pitM]
 	adds r1, r3, 0
 	ldr r0, [sp, 0xC]
 	ldr r3, [sp, 0x4]
-	ldr r3, [r3, 0x30]
-	bl call_r3_2
+	ldr r3, [r3, o_SoundInfo_MidiKeyToCgbFreq]
+	bl .call_r3_rev
 	b _080AEDC8
 _080AEDBE:
-	ldrb r2, [r5, 0x9]
+	ldrb r2, [r5, o_MusicPlayerTrack_pitM]
 	adds r1, r3, 0
 	adds r0, r7, 0
 	bl MidiKeyToFreq
 _080AEDC8:
-	str r0, [r4, 0x20]
-	movs r0, 0x80
-	strb r0, [r4]
-	ldrb r1, [r5]
+	str r0, [r4, o_SoundChannel_frequency]
+	movs r0, SOUND_CHANNEL_SF_START
+	strb r0, [r4, o_SoundChannel_statusFlags]
+	ldrb r1, [r5, o_MusicPlayerTrack_flags]
 	movs r0, 0xF0
 	ands r0, r1
-	strb r0, [r5]
-_080AEDD6:
+	strb r0, [r5, o_MusicPlayerTrack_flags]
+.NoTone:
 	add sp, 0x18
 	pop {r0-r7}
 	mov r8, r0
@@ -1524,8 +1535,8 @@ ply_endtie:
 	push {r4,r5}
 	ldr r2, [r1, o_MusicPlayerTrack_cmdPtr]
 	ldrb r3, [r2]
-	cmp r3, 0x80
-	bcs _080AEE02
+	cmp r3, W00
+	bhs _080AEE02
 	strb r3, [r1, o_MusicPlayerTrack_key]
 	adds r2, 0x1
 	str r2, [r1, o_MusicPlayerTrack_cmdPtr]
@@ -1536,8 +1547,8 @@ _080AEE04:
 	ldr r1, [r1, o_MusicPlayerTrack_chan]
 	cmp r1, 0
 	beq _080AEE2C
-	movs r4, 0x83
-	movs r5, 0x40
+	movs r4, SOUND_CHANNEL_SF_START | SOUND_CHANNEL_SF_ENV
+	movs r5, SOUND_CHANNEL_SF_STOP
 _080AEE0E:
 	ldrb r2, [r1, o_SoundChannel_statusFlags]
 	tst r2, r4
@@ -1547,18 +1558,19 @@ _080AEE0E:
 	ldrb r0, [r1, o_SoundChannel_midiKey]
 	cmp r0, r3
 	bne _080AEE26
-	movs r0, 0x40
+	movs r0, SOUND_CHANNEL_SF_STOP
 	orrs r2, r0
 	strb r2, [r1, o_SoundChannel_statusFlags]
 	b _080AEE2C
 _080AEE26:
+	@ Unlink a channel that points to itself, or this loop would never end.
 	ldr r2, [r1, o_SoundChannel_nextChannelPointer]
 	cmp r2, r1
-	bne _0808F890
-	movs r2, #0
-	str r2, [r1, #0x34]
-_0808F890:
-	adds r1, r2, #0
+	bne 1f
+	movs r2, 0
+	str r2, [r1, o_SoundChannel_nextChannelPointer]
+1:
+	adds r1, r2, 0
 	cmp r1, 0
 	bne _080AEE0E
 _080AEE2C:
@@ -1574,10 +1586,10 @@ clear_modM:
 	ldrb r2, [r1, o_MusicPlayerTrack_modT]
 	cmp r2, 0
 	bne _080AEE40
-	movs r2, 0xC
+	movs r2, MPT_FLG_PITCHG
 	b _080AEE42
 _080AEE40:
-	movs r2, 0x3
+	movs r2, MPT_FLG_VOLCHG
 _080AEE42:
 	ldrb r3, [r1, o_MusicPlayerTrack_flags]
 	orrs r3, r2
@@ -1585,19 +1597,20 @@ _080AEE42:
 	bx lr
 	thumb_func_end clear_modM
 
-	thumb_func_start ld_r3_tp_adr_i_unchecked
-ld_r3_tp_adr_i_unchecked:
-	ldr r2, [r1, 0x40]
-	adds r3, r2, 0x1
-	str r3, [r1, 0x40]
+	thumb_func_start ld_r3_tp_adr_i_rev
+ld_r3_tp_adr_i_rev:
+	ldr r2, [r1, o_MusicPlayerTrack_cmdPtr]
+ld_r3_r2_i_sub_rev:
+	adds r3, r2, 1
+	str r3, [r1, o_MusicPlayerTrack_cmdPtr]
 	ldrb r3, [r2]
 	bx lr
-	thumb_func_end ld_r3_tp_adr_i_unchecked
+	thumb_func_end ld_r3_tp_adr_i_rev
 
 	thumb_func_start ply_lfos
 ply_lfos:
 	mov r12, lr
-	bl ld_r3_tp_adr_i_unchecked
+	bl ld_r3_tp_adr_i_rev
 	strb r3, [r1, o_MusicPlayerTrack_lfoSpeed]
 	cmp r3, 0
 	bne _080AEE68
@@ -1609,7 +1622,7 @@ _080AEE68:
 	thumb_func_start ply_mod
 ply_mod:
 	mov r12, lr
-	bl ld_r3_tp_adr_i_unchecked
+	bl ld_r3_tp_adr_i_rev
 	strb r3, [r1, o_MusicPlayerTrack_mod]
 	cmp r3, 0
 	bne _080AEE7C
